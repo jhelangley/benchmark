@@ -69,6 +69,26 @@ const mapHTML = `
     map.on('load', () => {
     log('map is ready');
 
+    map.addLayer({
+        id: '3d-buildings',
+        source: 'composite',
+        'source-layer': 'building',
+        type: 'fill-extrusion',
+        minzoom: 15,
+      
+        filter: ['==', 'extrude', 'true'],
+      
+        paint: {
+          'fill-extrusion-color': '#d4d0c8',
+      
+          'fill-extrusion-height': ['get', 'height'],
+      
+          'fill-extrusion-base': ['get', 'min_height'],
+      
+          'fill-extrusion-opacity': 1
+        }
+      });
+
     const shadeMap = new ShadeMap({
         date: new Date('2026-06-21T14:00:00+01:00'),
         color: '#01112f',
@@ -114,8 +134,11 @@ const mapHTML = `
           log('ShadeMap: ' + message);
         }
       }).addTo(map);
+      map.moveLayer('3d-buildings');
       
     })
+
+    
 
     log('ShadeMap initialised');
     shadeMap.on('idle', () => {
