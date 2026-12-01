@@ -4,6 +4,8 @@ import Screenheader from "@/components/screen-header";
 import ProfileAvatar from "@/components/profile-avatar";
 import MenuButton from "@/components/menu-button";
 import SectionHeading from "@/components/section-heading";
+import FaqSection from "@/components/faq-section";
+import RedeemCoins from "@/components/redeem-coins";
 import { useTheme } from "@/hooks/use-theme";
 
 const AvatarImage = require("../../../assets/images/profile_photo.jpg");
@@ -32,8 +34,8 @@ export default function ProfileScreen() {
             onPress={() => console.log("Places I have been to")}
             iconColor={t.pin}
           />
-          <MenuButton label="Redeem my coins" onPress={() => console.log("My coins")} />
-          <MenuButton label="FAQ" onPress={() => console.log("FAQ")} />
+          <RedeemCoins />
+          <FaqSection />
         </View>
         <SectionHeading title="My Profile Settings" />
         <View style={styles.group}>
@@ -42,7 +44,7 @@ export default function ProfileScreen() {
             onPress={() => console.log("HELP")}
           />
           <MenuButton
-            label="Edit my personal details"
+            label="Edit My Profile"
             onPress={() => console.log("Edit Details")}
           />
         </View>
