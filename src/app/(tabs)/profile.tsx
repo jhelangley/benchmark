@@ -1,5 +1,7 @@
 import { Text, View, StyleSheet } from 'react-native';
 
+const AvatarImage = require("../../../assets/images/profile_photo.jpg");
+
 export default function ProfileScreen() {
   return (
     <View style={styles.container}>
