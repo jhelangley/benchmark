@@ -4,13 +4,15 @@ import {
 } from "expo-router/build/native-tabs/common/elements.js";
 import { NativeTabs } from "expo-router/build/native-tabs/NativeTabs.js";
 import { NativeTabTrigger } from "expo-router/build/native-tabs/NativeTabTrigger.js";
+import { useTheme } from "@/hooks/use-theme";
 
 export default function TabLayout() {
+    const t = useTheme()
   return (
     <NativeTabs
-      tintColor="#006400"
-      indicatorColor="rgba(255, 211, 61, 0.2)"
-      rippleColor="rgba(255, 211, 61, 0.3)"
+      tintColor={t.tint}
+      iconColor={{default: t.mutedText, selected: t.tint }}
+      backgroundColor={t.surface}
     >
       <NativeTabTrigger name="index">
         <NativeTabsTriggerLabel>Home</NativeTabsTriggerLabel>

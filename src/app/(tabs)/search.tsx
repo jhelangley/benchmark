@@ -1,8 +1,10 @@
 import { Text, View, StyleSheet } from 'react-native';
+import { useTheme } from '@/hooks/use-theme';
 
 export default function SearchScreen() {
+  const t = useTheme()
   return (
-    <View style={styles.container}>
+    <View style={[styles.container, { backgroundColor: t.background}]}>
       <Text style={styles.text}>Search Screen</Text>
     </View>
   );
@@ -11,7 +13,6 @@ export default function SearchScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#25292e',
     justifyContent: 'center',
     alignItems: 'center',
   },

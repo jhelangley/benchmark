@@ -13,8 +13,8 @@ export default function ImageViewer({ imgSource }: Props) {
 
 const styles = StyleSheet.create({
     image: {
-        width: 750,
-        height: 650, 
+        width: 375,
+        height: 350, 
         borderRadius: 18,
     }
 })

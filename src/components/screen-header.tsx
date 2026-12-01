@@ -1,15 +1,17 @@
 import { View, Text, StyleSheet } from "react-native";
 import { MaterialCommunityIcons} from '@expo/vector-icons'
+import { useTheme } from "@/hooks/use-theme";
 
 type Props = {
     title: string;
 }
 
 export default function Screenheader({ title }: Props) {
+    const t = useTheme()
     return (
-        <View style={styles.container}>
-            <MaterialCommunityIcons name="bench" size={28} />
-            <Text style={styles.title}>{title}</Text>
+        <View style={[styles.container, { backgroundColor: t.surface }]}>
+            <MaterialCommunityIcons name="bench" size={28} color={t.text} />
+            <Text style={[styles.title, { color: t.text }]}>{title}</Text>
         </View>
     )
 }
@@ -19,10 +21,8 @@ const styles = StyleSheet.create({
     alignSelf: "stretch",
     alignItems: "center",
     paddingVertical: 12,
-    // backgroundColor: palette.surface,
   },
   title: {
     fontSize: 22,
-    // color: palette.text,
   },
 });
