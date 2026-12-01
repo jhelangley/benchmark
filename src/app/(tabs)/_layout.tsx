@@ -1,0 +1,40 @@
+import {
+  NativeTabsTriggerIcon,
+  NativeTabsTriggerLabel,
+} from "expo-router/build/native-tabs/common/elements.js";
+import { NativeTabs } from "expo-router/build/native-tabs/NativeTabs.js";
+import { NativeTabTrigger } from "expo-router/build/native-tabs/NativeTabTrigger.js";
+import { useTheme } from "@/hooks/use-theme";
+
+export default function TabLayout() {
+    const t = useTheme()
+  return (
+    <NativeTabs
+      tintColor={t.tint}
+      iconColor={{default: t.mutedText, selected: t.tint }}
+      backgroundColor={t.surface}
+    >
+      <NativeTabTrigger name="index">
+        <NativeTabsTriggerLabel>Home</NativeTabsTriggerLabel>
+        <NativeTabsTriggerIcon
+          sf={{ default: "house", selected: "house.fill" }}
+          md="home"
+        />
+      </NativeTabTrigger>
+      <NativeTabTrigger name="search">
+        <NativeTabsTriggerLabel>Search</NativeTabsTriggerLabel>
+        <NativeTabsTriggerIcon
+          sf={{ default: "magnifyingglass", selected: "magnifyingglass" }}
+          md="info"
+        />
+      </NativeTabTrigger>
+      <NativeTabTrigger name="profile">
+        <NativeTabsTriggerLabel>Profile</NativeTabsTriggerLabel>
+        <NativeTabsTriggerIcon
+          sf={{ default: "person", selected: "person.fill" }}
+          md="info"
+        />
+      </NativeTabTrigger>
+    </NativeTabs>
+  );
+}
