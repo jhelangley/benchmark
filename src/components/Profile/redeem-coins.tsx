@@ -1,6 +1,6 @@
-import { Text, StyleSheet } from "react-native";
-import ExpandableSection from "@/components/expandable-section";
+import ExpandableSection from "@/components/Profile/expandable-section";
 import { useTheme } from "@/hooks/use-theme";
+import { StyleSheet, Text } from "react-native";
 
 const available = [{ id: "a1", text: "10% off your order at [Partner name]" }];
 const locked = [{ id: "l1", text: "Free coffee at [Partner name]" }];

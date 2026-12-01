@@ -1,11 +1,11 @@
 import { ScrollView, Text, View, StyleSheet } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import Screenheader from "@/components/screen-header";
-import ProfileAvatar from "@/components/profile-avatar";
-import MenuButton from "@/components/menu-button";
-import SectionHeading from "@/components/section-heading";
-import FaqSection from "@/components/faq-section";
-import RedeemCoins from "@/components/redeem-coins";
+import ProfileAvatar from "@/components/Profile/profile-avatar";
+import MenuButton from "@/components/Profile/menu-button";
+import SectionHeading from "@/components/Profile/section-heading";
+import FaqSection from "@/components/Profile/faq-section";
+import RedeemCoins from "@/components/Profile/redeem-coins";
 import { useTheme } from "@/hooks/use-theme";
 
 const AvatarImage = require("../../../assets/images/profile_photo.jpg");
