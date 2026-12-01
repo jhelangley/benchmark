@@ -31,6 +31,7 @@ export default function ExapandableSection({
         ]}
       >
         <Text style={[styles.title, { color: t.text }]}>{title}</Text>
+        <Ionicons name={open ? "chevron-up" : "chevron-down"} size={20} color={t.text} />
       </Pressable>
       {open && (
         <View
