@@ -6,7 +6,7 @@ import Button from "@/components/button";
 import Screenheader from "@/components/screen-header";
 import { useTheme } from "@/hooks/use-theme";
 import Searchbar from "@/components/Home/search-bar";
-import MapPreview from "@/components/Home/map-preview";
+import Map from "@/components/map/Map";
 
 const Placeholderimage = require("../../../assets/images/map.jpg");
 
@@ -24,7 +24,9 @@ export default function Index() {
       >
         <View style={styles.box}>
           <Searchbar value={query} onChangeText={setQuery} />
-          <MapPreview source={Placeholderimage} height={220} />
+          <View style={styles.mapContainer}>
+            <Map />
+          </View>
         </View>
 
         <View style={styles.footerContainer}>
@@ -47,5 +49,9 @@ const styles = StyleSheet.create({
   safe: { flex: 1 },
   content: { flexGrow: 1, padding: 16, gap: 16 },
   box: { gap: 16 },
+  mapContainer: {
+    height: 400,
+    width: "100%",
+  },
   footerContainer: { alignItems: "center", gap: 12 },
 });
