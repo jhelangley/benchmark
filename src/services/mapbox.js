@@ -1,0 +1,35 @@
+import 'dotenv/config'
+
+const TOKEN = process.env.EXPO_PUBLIC_MAPBOX_TOKEN
+console.log(TOKEN)
+
+
+// checking distance from user to bench
+
+export async function walkingDistance (from, to) {
+    const url = `https://api.mapbox.com/directions/v5/mapbox/walking/` + `${from.longitude}, ${from.latitude};
+    ${to.longitude}, ${to.latitude}` + `?overview=false&access_token=${TOKEN}`;
+
+    const res = await fetch (url)
+    const data = await res.json()
+    const route = data.routes?.[0]
+
+return route && {
+    metres: Math.round(route.distance), //nearest whole metre
+    minutes: Math.round(route.duration/60)} //nearest whole min
+}
+
+async function testWalkingDistance() {
+    const from = {
+        latitude: 51.590,
+        longitude: -0.047
+    }
+    const to = {
+        latitude: 51.595,
+        longitude: -0.055
+    }
+
+    const result = await walkingDistance(from, to)
+    console.log(result)
+}
+testWalkingDistance()
