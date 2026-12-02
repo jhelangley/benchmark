@@ -6,33 +6,37 @@ import Button from "@/components/button";
 import Screenheader from "@/components/screen-header";
 import { useTheme } from "@/hooks/use-theme";
 import Map from "@/components/map/Map";
-
+import NativeMap from "@/components/map/NativeMap";
+import { useState } from "react";
+import featuresData from "@/data/TEST_amenity_locations.json"
 const Placeholderimage = require("../../../assets/images/App-Logo.jpg");
 
+/* 
+
+old logo image code : 
+
+        <View style={styles.imageContainer}>
+          <ImageViewer imgSource={Placeholderimage} />
+        </View>
+
+*/
+
 export default function Index() {
+  const [features, setFeatures] = useState(featuresData.features);
+  const [time, setTime] = useState(new Date("2026-12-11T13:00:00Z"));
+
+
   const t = useTheme();
   return (
     <SafeAreaView style={[styles.container, { backgroundColor: t.background }]}>
       <Screenheader title="Benchmark" />
-      <ScrollView>
-        <View style={styles.imageContainer}>
-          <ImageViewer imgSource={Placeholderimage} />
-        </View>
+
+        
         <View style={styles.mapContainer}>
-          <Map />
+          <NativeMap features={features} time={time}/>
         </View>
-        <View style={styles.footerContainer}>
-          <Button
-            theme="primary"
-            label="Choose a photo"
-            onPress={() => alert("You pressed a button")}
-          />
-          <Button
-            label="Use this photo"
-            onPress={() => alert("You pressed a button")}
-          />
-        </View>
-      </ScrollView>
+        
+      
     </SafeAreaView>
   );
 }
@@ -43,11 +47,12 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   imageContainer: {
-    flex: 1,
+   
+    
     paddingTop: Platform.select({ web: 96, default: 20 }),
   },
   mapContainer: {
-    height: 400,
+    height: 500,
     width: "100%",
   },
   footerContainer: {
