@@ -1,4 +1,4 @@
-import { View, StyleSheet, ScrollView } from "react-native";
+import { FlatList, View, StyleSheet, ScrollView } from "react-native";
 import { useState } from "react";
 
 // safe view area keeps the screen content below the status bar
@@ -8,8 +8,11 @@ import { useTheme } from "@/hooks/use-theme";
 import Searchbar from "@/components/Home/search-bar";
 import SectionHeading from "@/components/Profile/section-heading";
 import Map from "@/components/map/Map";
+import SpotCard from "@/components/Home/spot-card";
+import SeeMoreCard from "@/components/Home/see-more-card";
+import { mockSpots } from "@/data/mock-spots";
 
-// const Placeholderimage = require("../../../assets/images/map.jpg");
+const Placeholderimage = require("../../../assets/images/map.jpg");
 
 export default function Index() {
   const t = useTheme();
@@ -29,7 +32,23 @@ export default function Index() {
             <Map />
           </View>
         </View>
-        <SectionHeading title="Popular Spots Near You:"/>
+        <SectionHeading title="Popular Spots Near You:" />
+        <FlatList
+          horizontal
+          data={mockSpots}
+          keyExtractor={(spot) => spot.id}
+          showsHorizontalScrollIndicator={false}
+          contentContainerStyle={styles.row}
+          renderItem={({ item }) => (
+            <SpotCard
+              name={item.name}
+              distance={item.distanceMetres}
+              image={item.image}
+              onPress={() => console.log("Spot", item.id)}
+            />
+          )}
+          ListFooterComponent={<SeeMoreCard onPress={() => console.log("See More")} />}
+        />
       </ScrollView>
     </SafeAreaView>
   );
@@ -38,6 +57,7 @@ export default function Index() {
 const styles = StyleSheet.create({
   safe: { flex: 1 },
   content: { flexGrow: 1, padding: 16, gap: 16 },
+  row: { gap: 12 },
   box: { gap: 16 },
   mapContainer: {
     height: 400,
