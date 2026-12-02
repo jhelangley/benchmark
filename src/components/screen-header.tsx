@@ -20,7 +20,7 @@ const styles = StyleSheet.create({
   container: {
     alignSelf: "stretch",
     alignItems: "center",
-    paddingVertical: 12,
+    paddingVertical: 5,
   },
   title: {
     fontSize: 22,
