@@ -2,7 +2,7 @@ import requests
 
 def fetch_places(latitude, longitude, radius):
 
-    url = 'https://overpass-api.de/api/interpreter'
+    url = 'https://overpass.private.coffee/api/interpreter'
 
     query = f"""
     [out:json][timeout:120];
@@ -26,9 +26,10 @@ def fetch_places(latitude, longitude, radius):
 
     data = response.json()
     print(data)
-    return  data.tags
+    return  data
 
-fetch_places(51.5074, -0.1278, 500)
+if __name__ == '__main__':
+    fetch_places(51.5074, -0.1278, 500)
 
 
                                                             

@@ -1,7 +1,8 @@
 import json 
 from pathlib import Path
+from haversine import haversine, Unit
 
-def fetch_places():
+def fetch_places(latitude, longitude, radius):
 
     path = Path(__file__).parent / 'places.json'
     
@@ -11,4 +12,14 @@ def fetch_places():
     with open(path, 'r') as file:
         data = json.load(file)
 
-    return data
+    user_location = (latitude, longitude)
+    filtered_places = []
+
+    for place in data:
+        place_location = (place['latitude'], place['longitude'])
+        distance = haversine(user_location, place_location, unit=Unit.METERS)
+
+        if distance <= radius:
+            filtered_places.append(place)
+
+    return filtered_places
