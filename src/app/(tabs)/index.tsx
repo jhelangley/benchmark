@@ -11,12 +11,16 @@ import Map from "@/components/map/Map";
 import SpotCard from "@/components/Home/spot-card";
 import SeeMoreCard from "@/components/Home/see-more-card";
 import { mockSpots } from "@/data/mock-spots";
+// useRouter allows for routing in Native files
+import { useRouter } from "expo-router";
 
 const Placeholderimage = require("../../../assets/images/map.jpg");
 
 export default function Index() {
   const t = useTheme();
   const [query, setQuery] = useState("");
+  const router = useRouter()
+  const favSpots = mockSpots.slice(0,3)
 
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>
@@ -35,7 +39,7 @@ export default function Index() {
         <SectionHeading title="Popular Spots Near You:" />
         <FlatList
           horizontal
-          data={mockSpots}
+          data={favSpots}
           keyExtractor={(spot) => spot.id}
           showsHorizontalScrollIndicator={false}
           contentContainerStyle={styles.row}
@@ -47,7 +51,7 @@ export default function Index() {
               onPress={() => console.log("Spot", item.id)}
             />
           )}
-          ListFooterComponent={<SeeMoreCard onPress={() => console.log("See More")} />}
+          ListFooterComponent={<SeeMoreCard onPress={() => router.push("/spots")}/>}
         />
       </ScrollView>
     </SafeAreaView>

@@ -1,4 +1,4 @@
-import { Pressable, Text, StyleSheet, View } from "react-native";
+import { Pressable, Text, StyleSheet, View, type StyleProp, type ViewStyle } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { type ImageProps } from "expo-image";
 import { useTheme } from "@/hooks/use-theme";
@@ -9,9 +9,12 @@ type Props = {
     distance: number,
     image?: ImageProps["source"],
     onPress?: () => void,
+    style?: StyleProp<ViewStyle> /* Added so the card styling can be 
+                                 overwritten to be displayed vertical 
+                                 instead of horizontal */
 }
 
-export default function SpotCard({name, distance, image, onPress}: Props) {
+export default function SpotCard({name, distance, image, onPress, style}: Props) {
     const t = useTheme()
 
     return (
@@ -21,6 +24,7 @@ export default function SpotCard({name, distance, image, onPress}: Props) {
             accessibilityLabel={`${name}, ${distance}`}
             style={({ pressed }) => [
                 styles.card, {backgroundColor: t.surface, borderColor: t.border},
+                style,
                 pressed && styles.pressed,
             ]}>
                 <Text
