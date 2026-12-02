@@ -1,22 +1,32 @@
-import { Platform, Text, View, StyleSheet, ScrollView } from "react-native";
+import { View, StyleSheet, ScrollView } from "react-native";
+import { useState } from "react";
 // safe view area keeps the screen content below the status bar
 import { SafeAreaView } from "react-native-safe-area-context";
-import ImageViewer from "@/components/image-viewer";
 import Button from "@/components/button";
 import Screenheader from "@/components/screen-header";
 import { useTheme } from "@/hooks/use-theme";
+import Searchbar from "@/components/Home/search-bar";
+import MapPreview from "@/components/Home/map-preview";
 
-const Placeholderimage = require("../../../assets/images/App-Logo.jpg");
+const Placeholderimage = require("../../../assets/images/map.jpg");
 
 export default function Index() {
   const t = useTheme();
+  const [query, setQuery] = useState("");
+
   return (
-    <SafeAreaView style={[styles.container, { backgroundColor: t.background }]}>
+    <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>
       <Screenheader title="Benchmark" />
-      <ScrollView>
-        <View style={styles.imageContainer}>
-          <ImageViewer imgSource={Placeholderimage} />
+      <ScrollView
+        contentContainerStyle={styles.content}
+        keyboardShouldPersistTaps="handled"
+        keyboardDismissMode="on-drag"
+      >
+        <View style={styles.box}>
+          <Searchbar value={query} onChangeText={setQuery} />
+          <MapPreview source={Placeholderimage} height={220} />
         </View>
+
         <View style={styles.footerContainer}>
           <Button
             theme="primary"
@@ -34,16 +44,8 @@ export default function Index() {
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    alignItems: "center",
-  },
-  imageContainer: {
-    flex: 1,
-    paddingTop: Platform.select({ web: 96, default: 20 }),
-  },
-  footerContainer: {
-    flex: 1 / 3,
-    alignItems: "center",
-  },
+  safe: { flex: 1 },
+  content: { flexGrow: 1, padding: 16, gap: 16 },
+  box: { gap: 16 },
+  footerContainer: { alignItems: "center", gap: 12 },
 });

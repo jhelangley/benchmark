@@ -12,7 +12,12 @@ export default function ProfileAvatar({ source, size = 140 }: Props) {
   const circle = { width: size, height: size, borderRadius: size / 2 };
 
   if (source) {
-    return <Image source={source} style={circle} contentFit="cover" />;
+    return (
+      <View style={styles.container}>
+        <Image source={source} style={circle} contentFit="cover" />
+        <Text style={[styles.name, {color: t.text}]}>Ethan Cox</Text>
+      </View>
+    )
   }
 
   return (
@@ -23,6 +28,15 @@ export default function ProfileAvatar({ source, size = 140 }: Props) {
 }
 
 const styles = StyleSheet.create({
+  container: {
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 12,
+  },
+  name: {
+    fontSize: 22,
+    fontWeight: "600",
+  },
   placeholder: {
     alignItems: "center",
     justifyContent: "center",
