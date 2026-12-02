@@ -4,7 +4,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { useTheme } from "@/hooks/use-theme";
 import ScreenHeader from "@/components/screen-header";
 import Toggle from "@/components/Search/toggle";
-import { mockBenches } from "@/data/mock-benches";
+import { mockBenches } from "../../../data/mock-benches";
 import { filterBenches, sortBenches, type SortKey } from "@/lib/filter-benches";
 import { defaultFilters, type Filters } from "@/types/bench";
 
