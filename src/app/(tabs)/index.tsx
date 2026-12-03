@@ -48,7 +48,7 @@ export default function Index() {
               name={item.name}
               distance={item.distanceMetres}
               image={item.image}
-              onPress={() => console.log("Spot", item.id)}
+              onPress={() => router.push({pathname: "/spot/[id]", params: {id: item.id}})}
             />
           )}
           ListFooterComponent={<SeeMoreCard onPress={() => router.push("/spots")}/>}

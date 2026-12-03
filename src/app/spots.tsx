@@ -4,10 +4,11 @@ import { Stack } from "expo-router";
 import { useTheme } from "@/hooks/use-theme";
 import SpotCard from "@/components/Home/spot-card";
 import { mockSpots } from "@/data/mock-spots";
+import { useRouter } from "expo-router";
 
 export default function SpotsScreen() {
     const t = useTheme()
-
+    const router = useRouter()
     return (
         <SafeAreaView edges={["bottom"]} style={[styles.safe, { backgroundColor: t.background}]}>
             <Stack.Screen options={{ headerShown: true, title: "Popular Spots", headerTintColor: t.text}} />
@@ -22,7 +23,7 @@ export default function SpotsScreen() {
                         distance={item.distanceMetres}
                         image={item.image}
                         style={styles.card}
-                        onPress={() => console.log("Spot", item.id)} 
+                        onPress={() => router.push({ pathname: "/spot/[id]", params: {id: item.id}})} 
                         />
                 )}
                 />
