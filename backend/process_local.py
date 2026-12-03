@@ -23,3 +23,7 @@ def fetch_places(latitude, longitude, radius):
             filtered_places.append(place)
 
     return filtered_places
+
+    print(type(filtered_places))
+    print(filtered_places.keys())
+    #print(filtered_places['elements'][0])

@@ -7,7 +7,7 @@ from overpass_dynamic import fetch_places as fetch_dynamic
 
 app = FastAPI()
 
-MODE = "local"
+MODE = "local"  # Change to "dynamic" for dynamic mode
 
 @app.get('/places')
 
@@ -15,6 +15,7 @@ def get_places(
     latitude: float,
     longitude: float,
     radius: float
+
 ):
 
     if MODE == 'local':

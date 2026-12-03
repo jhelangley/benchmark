@@ -2,7 +2,7 @@ import requests
 
 def fetch_places(latitude, longitude, radius):
 
-    url = 'https://overpass.private.coffee/api/interpreter'
+    url = "https://ovp.dresel.systems/api/interpreter"
 
     query = f"""
     [out:json][timeout:120];
@@ -25,11 +25,15 @@ def fetch_places(latitude, longitude, radius):
     response.raise_for_status()
 
     data = response.json()
-    print(data)
-    return  data
+    #print(data)
+    return data
 
-if __name__ == '__main__':
-    fetch_places(51.5074, -0.1278, 500)
+latitude = 51.5074
+longitude = -0.1278
+radius = 500
 
+data = fetch_places(latitude, longitude, radius)
+print(type(data))
+print(data.keys())
+print(data['elements'][0])
 
-                                                            
