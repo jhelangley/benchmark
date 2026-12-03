@@ -10,21 +10,21 @@ export default function TabLayout() {
     const t = useTheme()
   return (
     <NativeTabs
-      tintColor={t.tint}
-      iconColor={{default: t.mutedText, selected: t.tint }}
-      backgroundColor={t.surface}
+      tintColor={t.navTint}
+      iconColor={{default: t.mutedText, selected: t.navTint }}
+      backgroundColor={t.background}
     >
       <NativeTabTrigger name="index">
-        <NativeTabsTriggerLabel>Home</NativeTabsTriggerLabel>
+        <NativeTabsTriggerLabel>Explore</NativeTabsTriggerLabel>
         <NativeTabsTriggerIcon
-          sf={{ default: "house", selected: "house.fill" }}
+          sf={{ default: "magnifyingglass", selected: "magnifyingglass" }}
           md="home"
         />
       </NativeTabTrigger>
       <NativeTabTrigger name="search">
-        <NativeTabsTriggerLabel>Search</NativeTabsTriggerLabel>
+        <NativeTabsTriggerLabel>Chat</NativeTabsTriggerLabel>
         <NativeTabsTriggerIcon
-          sf={{ default: "magnifyingglass", selected: "magnifyingglass" }}
+          sf={{ default: "message", selected: "message.fill" }}
           md="info"
         />
       </NativeTabTrigger>

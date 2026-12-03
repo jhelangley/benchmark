@@ -16,7 +16,7 @@ export default function Searchbar({
         const t = useTheme()
 
         return(
-            <View style={[styles.container, {backgroundColor: t.surface, borderColor: t.border}]}>
+            <View style={[styles.container, {backgroundColor: t.fill, borderColor: t.border}]}>
                 <Ionicons name='search' size={20} color={t.text}/>
                 <TextInput
                     value={value}
