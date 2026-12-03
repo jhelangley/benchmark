@@ -10,6 +10,7 @@ import SectionHeading from "@/components/Profile/section-heading";
 import Searchbar from "@/components/Home/search-bar";
 import NativeMap from "@/components/map/NativeMap";
 
+
 import featuresData from "@/data/TEST_amenity_locations.json"
 
 export default function Index() {
@@ -31,7 +32,7 @@ export default function Index() {
         <View style={styles.box}>
           <Searchbar value={query} onChangeText={setQuery} />
           <View style={styles.mapContainer}>
-            <NativeMap features={features} time={time} />
+            <NativeMap features={features} time={time} region={null}/>
           </View>
         </View>
         <SectionHeading title="Popular Spots Near You:"/>

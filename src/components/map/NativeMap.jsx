@@ -106,6 +106,7 @@ export default function NativeMap({ time, features, region }) {
       showsBuildings={false}
       showsTraffic={false}
       ref={mapRef}
+      
     >
       {markers}
     </MapView>
