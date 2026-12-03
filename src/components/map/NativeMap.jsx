@@ -1,10 +1,11 @@
 import MapView, { Marker } from "react-native-maps";
 import benchData from "@/data/TEST_bench_locations.json";
-import { View, StyleSheet } from "react-native";
+import { View, StyleSheet, Alert, Button, Text } from "react-native";
 import BenchIcon from "./icons/BenchIcon";
 import CafeIcon from "./icons/CafeIcon";
 import ToiletIcon from "./icons/ToiletIcon";
 import WaterIcon from "./icons/WaterIcon";
+import { useRef } from "react";
 
 const markerZIndex = {
   bench: 1000,
@@ -13,38 +14,61 @@ const markerZIndex = {
   drinking_water: 800,
 };
 
+export default function NativeMap({ time, features, region }) {
+  const mapRef = useRef(null);
 
-export default function NativeMap({ time, features }) {
+  const laFosse = {
+    latitude: 51.4967,
+    longitude: -0.1352,
+    latitudeDelta: 0.01,
+    longitudeDelta: 0.01,
+  };
+
+  const victoriaStation = {
+    latitude: 51.4952,
+    longitude: -0.1441,
+    latitudeDelta: 0.01,
+    longitudeDelta: 0.01,
+  };
+
   const getIcon = (amenityType) => {
     switch (amenityType) {
       case "bench":
         return (
           <View style={[styles.marker, styles.bench]}>
-            <BenchIcon width="80%" height="80%"/>
+            <BenchIcon width="80%" height="80%" />
           </View>
         );
 
       case "cafe":
         return (
           <View style={[styles.marker, styles.cafe]}>
-            <CafeIcon width='80%' height='80%'/>
+            <CafeIcon width="80%" height="80%" />
           </View>
         );
 
       case "toilets":
         return (
           <View style={[styles.marker, styles.toilets]}>
-            <ToiletIcon width='80%' height='80%'/>
+            <ToiletIcon width="80%" height="80%" />
           </View>
         );
 
       case "drinking_water":
         return (
           <View style={[styles.marker, styles.water]}>
-            <WaterIcon width='80%' height='80%'/>
+            <WaterIcon width="80%" height="80%" />
           </View>
         );
     }
+  };
+
+  const handleOnPress = (type, id) => {
+    Alert.alert(`You pressed on ${type} ${id}`);
+  };
+
+  const moveMap = (destination) => {
+    mapRef.current.animateToRegion(destination);
   };
 
   const markers = features.map((feature) => (
@@ -56,12 +80,16 @@ export default function NativeMap({ time, features }) {
       }}
       anchor={{ x: 0.5, y: 0.5 }}
       zIndex={markerZIndex[feature.properties.amenity]}
+      onPress={() =>
+        handleOnPress(feature.properties.amenity, feature.properties["@id"])
+      }
     >
       <View style={styles.marker}>{getIcon(feature.properties.amenity)}</View>
     </Marker>
   ));
 
   return (
+    <View style={{ flex: 1 }}>
     <MapView
       style={{ flex: 1 }}
       initialRegion={{
@@ -77,9 +105,13 @@ export default function NativeMap({ time, features }) {
       mapType="mutedStandard"
       showsBuildings={false}
       showsTraffic={false}
+      ref={mapRef}
     >
       {markers}
     </MapView>
+    <Button onPress={() => moveMap(laFosse)} title="Move to La Fosse" />
+    <Button onPress={() => moveMap(victoriaStation)} title="Move to Victoria Station" />
+    </View>
   );
 }
 
@@ -91,7 +123,7 @@ const styles = StyleSheet.create({
     backgroundColor: "grey",
     alignItems: "center",
     justifyContent: "center",
-    zIndex: 1000
+    zIndex: 1000,
   },
   cafe: {
     backgroundColor: "#94613e",
@@ -100,7 +132,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     alignItems: "center",
     justifyContent: "center",
-    zIndex: 400
+    zIndex: 400,
   },
   toilets: {
     backgroundColor: "#526c91",
@@ -109,7 +141,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     alignItems: "center",
     justifyContent: "center",
-    zIndex: 600
+    zIndex: 600,
   },
   water: {
     backgroundColor: "#0284c7",
@@ -118,6 +150,6 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     alignItems: "center",
     justifyContent: "center",
-    zIndex: 500
+    zIndex: 500,
   },
 });

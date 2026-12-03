@@ -33,7 +33,7 @@ export default function Index() {
 
         
         <View style={styles.mapContainer}>
-          <NativeMap features={features} time={time}/>
+          <NativeMap features={features} time={time} region={[]}/>
         </View>
         
       
