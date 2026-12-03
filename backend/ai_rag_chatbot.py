@@ -1,3 +1,4 @@
+from pathlib import Path
 from sentence_transformers import SentenceTransformer
 from openai import OpenAI
 # import streamlit as st
@@ -12,10 +13,10 @@ model = SentenceTransformer('all-MiniLM-L6-v2')
 client = OpenAI(api_key=openAI_key)
 import json
 import numpy as np
-
-with open('../data/TEST_bench_locations.json', 'r') as file:
+BASE_DIR = Path(__file__).resolve().parent.parent
+with open(BASE_DIR / 'data/TEST_bench_locations.json', 'r') as file:
     test_locations = json.load(file)
-with open('../data/TEST_bench_shade.json', 'r') as file:
+with open(BASE_DIR / 'data/TEST_bench_shade.json', 'r') as file:
     test_shade = json.load(file)
 
 locations_text = json.dumps(test_locations)
@@ -36,12 +37,8 @@ doc_embeddings = model.encode(documents)
 
 # question = st.text_input('Ask a question about amenities near Victoria!')
 
-def ask(question):
-    # Retrieval
-    question_emb = model.encode([question])
-    retrieved_context = documents
+def create_prompt(question, context):
 
-    # Augmented Generation
     prompt = f"""
     You are a helpful assistant for Pool Request's application 'Benchmark'. 
     Use ONLY the context below and documents to answer the question.
@@ -53,28 +50,40 @@ def ask(question):
     Tell them how long it should take for them to walk there based on the average page of 12 minutes per kilometre, reporting time to the nearest whole minute.
     Give the user the distance in metres ONLY UNLESS the distance >= 1km, in which case report in kilometres.
     If the user asks for sunny or shaded benches, use the node ID where the amenity is "bench" and link it to the shade_text dataset 
-    where the node ID is matching.  
+    where the node ID is matching. 
 
     Context:
-    {retrieved_context}
+    {context}
 
     Question:
     {question}
 
-    If the answer is not in the context, say: "I'm sorry I can't help you with that! Please contact help & support through the 'Help & Support' button in your profile page."
+    If the answer is not in the context, say:
+    "I'm sorry I can't help you with that! Please contact help & support
+    through the 'Help & Support' button in your profile page."
     """
+
+    return prompt
+
+def ask(question):
+    # Retrieval
+    question_emb = model.encode([question])
+    retrieved_context = documents
+
+    # Augmented Generation
+
+    prompt = create_prompt(question, retrieved_context)
 
     response = client.chat.completions.create(
         model="gpt-4.1-mini",
         messages=[{
-            "role": "user", 
-            "content": prompt}]
+            "role": "user",
+            "content": prompt
+        }]
     )
+
     answer = response.choices[0].message.content
 
-    # Display question & answer using Streamlit UI
-    # st.markdown(f"**Question:** {question}")
-    # st.markdown(f"**Answer:** {answer}")
     return answer
 
 # if question:
