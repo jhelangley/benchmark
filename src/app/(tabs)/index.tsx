@@ -10,16 +10,32 @@ import SectionHeading from "@/components/Profile/section-heading";
 import Searchbar from "@/components/Home/search-bar";
 import NativeMap from "@/components/map/NativeMap";
 
-
-import featuresData from "@/data/TEST_amenity_locations.json"
+import featuresData from "@/data/TEST_amenity_locations.json";
+import { searchLocation } from "@/services/geocoding.js";
+import type { Region } from "react-native-maps";
 
 export default function Index() {
   const [features, setFeatures] = useState(featuresData.features);
   const [time, setTime] = useState(new Date("2026-12-11T13:00:00Z"));
 
-
   const t = useTheme();
   const [query, setQuery] = useState("");
+  const [locations, setLocations] = useState([]);
+  const [destination, setDestination] = useState <Region | null > (null);
+
+  const handleSearch = async () => {
+    const results = await searchLocation(query);
+    setLocations(results);
+
+    if (results.length > 0) {
+      setDestination({
+        latitude: results[0].latitude,
+        longitude: results[0].longitude,
+        latitudeDelta: 0.01,
+        longitudeDelta: 0.01,
+      });
+    }
+  };
 
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>
@@ -30,12 +46,20 @@ export default function Index() {
         keyboardDismissMode="on-drag"
       >
         <View style={styles.box}>
-          <Searchbar value={query} onChangeText={setQuery} />
+          <Searchbar
+            value={query}
+            onChangeText={setQuery}
+            onSubmit={handleSearch}
+          />
           <View style={styles.mapContainer}>
-            <NativeMap features={features} time={time} region={null}/>
+            <NativeMap
+              features={features}
+              time={time}
+              destination={destination}
+            />
           </View>
         </View>
-        <SectionHeading title="Popular Spots Near You:"/>
+        <SectionHeading title="Popular Spots Near You:" />
       </ScrollView>
     </SafeAreaView>
   );

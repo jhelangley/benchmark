@@ -5,7 +5,7 @@ import BenchIcon from "./icons/BenchIcon";
 import CafeIcon from "./icons/CafeIcon";
 import ToiletIcon from "./icons/ToiletIcon";
 import WaterIcon from "./icons/WaterIcon";
-import { useRef } from "react";
+import { useRef, useEffect } from "react";
 
 const markerZIndex = {
   bench: 1000,
@@ -14,7 +14,7 @@ const markerZIndex = {
   drinking_water: 800,
 };
 
-export default function NativeMap({ time, features, region }) {
+export default function NativeMap({ time, features, destination }) {
   const mapRef = useRef(null);
 
   const laFosse = {
@@ -30,6 +30,12 @@ export default function NativeMap({ time, features, region }) {
     latitudeDelta: 0.01,
     longitudeDelta: 0.01,
   };
+
+  useEffect(() => {
+    if (destination && mapRef.current) {
+      moveMap(destination);
+    }
+  }, [destination])
 
   const getIcon = (amenityType) => {
     switch (amenityType) {
