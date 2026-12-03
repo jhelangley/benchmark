@@ -10,8 +10,8 @@ export default function TabLayout() {
     const t = useTheme()
   return (
     <NativeTabs
-      tintColor={t.tint}
-      iconColor={{default: t.mutedText, selected: t.tint }}
+      tintColor={t.navTint}
+      iconColor={{default: t.mutedText, selected: t.navTint }}
       backgroundColor={t.background}
     >
       <NativeTabTrigger name="index">

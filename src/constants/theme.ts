@@ -9,6 +9,7 @@ export const themes = {
     star: "#c99a00",
     pin: "#e53935",
     fill: "#D6EEDC",
+    navTint: "#8CC79F"
   },
   dark: {
     background: "#151718",
