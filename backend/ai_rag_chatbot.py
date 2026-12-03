@@ -1,6 +1,6 @@
 from sentence_transformers import SentenceTransformer
 from openai import OpenAI
-import streamlit as st
+# import streamlit as st
 import numpy as np
 from dotenv import load_dotenv
 import os
@@ -28,17 +28,13 @@ documents = [locations_text, shade_text,
 #convert documents to vectors
 doc_embeddings = model.encode(documents)
 
-#cosine similarity function
-def cosine_similarity(a,b):
-  return np.dot(a,b)/(np.linalg.norm(a)*np.linalg.norm(b))
+# # streamlit UI
+# st.title('Benchmark')
+# st.subheader('Meet Benchy, our AI-powered chatbot')
+# st.write("Hello! I'm Benchy. I'm here to help you find the perfect bench.")
+# st.write("Looking for somewhere sunny or shady to sit? Just ask me! I'll recommend you nearby benches and tell you how far away they are.")
 
-# streamlit UI
-st.title('Benchmark')
-st.subheader('Meet Benchy, our AI-powered chatbot')
-st.write("Hello! I'm Benchy. I'm here to help you find the perfect bench.")
-st.write("Looking for somewhere sunny or shady to sit? Just ask me! I'll recommend you nearby benches and tell you how far away they are.")
-
-question = st.text_input('Ask a question about amenities near Victoria!')
+# question = st.text_input('Ask a question about amenities near Victoria!')
 
 def ask(question):
     # Retrieval
@@ -77,9 +73,9 @@ def ask(question):
     answer = response.choices[0].message.content
 
     # Display question & answer using Streamlit UI
-    st.markdown(f"**Question:** {question}")
-    st.markdown(f"**Answer:** {answer}")
+    # st.markdown(f"**Question:** {question}")
+    # st.markdown(f"**Answer:** {answer}")
     return answer
 
-if question:
-    ask(question)
+# if question:
+#     ask(question)
