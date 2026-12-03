@@ -61,6 +61,7 @@ export default function SpotDetail() {
           headerStyle: { backgroundColor: t.surface },
           headerTintColor: t.text,
           headerTitleStyle: { color: t.text },
+          headerBackTitle: "Back"
         }}
       />
 
@@ -81,7 +82,7 @@ export default function SpotDetail() {
       </View>
 
       <Text style={{ color: t.mutedText }}>{spot.distanceMetres} m from you</Text>
-      <SectionHeading title="Navigate to your bench" />
+      <SectionHeading title="Navigate to your bench:" />
       <View style={styles.buttons}>
         {Platform.OS === "ios" && (
             <MenuButton label="Use Apple Maps" icon="map-outline" onPress={openApple} />
