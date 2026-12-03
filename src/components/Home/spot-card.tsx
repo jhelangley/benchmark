@@ -23,7 +23,7 @@ export default function SpotCard({name, distance, image, onPress, style}: Props)
             accessibilityRole="button"
             accessibilityLabel={`${name}, ${distance}`}
             style={({ pressed }) => [
-                styles.card, {backgroundColor: t.surface, borderColor: t.border},
+                styles.card, {backgroundColor: t.fill, borderColor: t.border},
                 style,
                 pressed && styles.pressed,
             ]}>

@@ -15,7 +15,7 @@ export default function SeeMoreCard({onPress}: Props) {
             accessibilityRole="button"
             accessibilityLabel="See more popular spots"
             style={({pressed}) => [styles.card, 
-                {backgroundColor: t.surface, borderColor: t.border},
+                {backgroundColor: t.fill, borderColor: t.border},
                 pressed && styles.pressed]}
             >
             <Text style={{color: t.text, fontSize: 16 }}>See More</Text>

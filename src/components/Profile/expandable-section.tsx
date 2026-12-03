@@ -26,7 +26,7 @@ export default function ExapandableSection({
         accessibilityState={{ expanded: open }}
         style={({ pressed }) => [
           styles.header,
-          { backgroundColor: t.surface, borderColor: t.border },
+          { backgroundColor: t.fill, borderColor: t.border },
           pressed && styles.pressed,
         ]}
       >

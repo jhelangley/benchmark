@@ -25,12 +25,12 @@ export default function SearchScreen() {
 
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>
-      <ScreenHeader title="Benchmark" />
       <ScrollView
         contentContainerStyle={styles.content}
         keyboardShouldPersistTaps="handled"
         keyboardDismissMode="on-drag"
         >
+      <ScreenHeader title="Benchmark" />
       <Searchbar value={query} onChangeText={setQuery} />
       {/* <View style={styles.chips}>
         <Toggle label="Sun" selected={filters.light === "sun"} onPress={() => toggleLight("sun")} />

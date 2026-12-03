@@ -11,10 +11,9 @@ import Map from "@/components/map/Map";
 import SpotCard from "@/components/Home/spot-card";
 import SeeMoreCard from "@/components/Home/see-more-card";
 import { mockSpots } from "@/data/mock-spots";
+
 // useRouter allows for routing in Native files
 import { useRouter } from "expo-router";
-
-const Placeholderimage = require("../../../assets/images/map.jpg");
 
 export default function Index() {
   const t = useTheme();
@@ -24,12 +23,12 @@ export default function Index() {
 
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>
-      <Screenheader title="Benchmark" />
       <ScrollView
         contentContainerStyle={styles.content}
         keyboardShouldPersistTaps="handled"
         keyboardDismissMode="on-drag"
       >
+      <Screenheader title="Benchmark" />
         <View style={styles.box}>
           <Searchbar value={query} onChangeText={setQuery} />
           <View style={styles.mapContainer}>

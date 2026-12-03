@@ -24,7 +24,7 @@ export default function MenuButton({label, onPress, icon, iconColor }: Props) {
             {pressed} pull out one piece of the button state, a true/false that is true 
             only while a finger is held down on the button */
             style={({ pressed }) => [styles.button, 
-                { backgroundColor: t.background, borderColor: t.border}, 
+                { backgroundColor: t.fill, borderColor: t.border}, 
                 pressed && styles.pressed]}
             >
             <Text style={[styles.label, { color: t.text }]}>{label}</Text>

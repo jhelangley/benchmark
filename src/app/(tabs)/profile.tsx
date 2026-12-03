@@ -14,9 +14,9 @@ export default function ProfileScreen() {
   const t = useTheme();
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>
-      <Screenheader title="Benchmark" />
       {/* Content inside a ScrollView becomes scrollable */}
       <ScrollView contentContainerStyle={styles.content}>
+      <Screenheader title="Benchmark" />
         <View style={styles.avatar}>
           <ProfileAvatar source={AvatarImage} />
         </View>

@@ -12,7 +12,7 @@ export default function TabLayout() {
     <NativeTabs
       tintColor={t.tint}
       iconColor={{default: t.mutedText, selected: t.tint }}
-      backgroundColor={t.surface}
+      backgroundColor={t.background}
     >
       <NativeTabTrigger name="index">
         <NativeTabsTriggerLabel>Explore</NativeTabsTriggerLabel>
