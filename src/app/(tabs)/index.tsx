@@ -1,17 +1,22 @@
 import { View, StyleSheet, ScrollView } from "react-native";
 import { useState } from "react";
 
-// safe view area keeps the screen content below the status bar
-import { SafeAreaView } from "react-native-safe-area-context";
+import { SafeAreaView } from "react-native-safe-area-context"; // safe view area keeps the screen content below the status bar
+
 import Screenheader from "@/components/screen-header";
 import { useTheme } from "@/hooks/use-theme";
-import Searchbar from "@/components/Home/search-bar";
-import SectionHeading from "@/components/Profile/section-heading";
-import Map from "@/components/map/Map";
 
-// const Placeholderimage = require("../../../assets/images/map.jpg");
+import SectionHeading from "@/components/Profile/section-heading";
+import Searchbar from "@/components/Home/search-bar";
+import NativeMap from "@/components/map/NativeMap";
+
+import featuresData from "@/data/TEST_amenity_locations.json"
 
 export default function Index() {
+  const [features, setFeatures] = useState(featuresData.features);
+  const [time, setTime] = useState(new Date("2026-12-11T13:00:00Z"));
+
+
   const t = useTheme();
   const [query, setQuery] = useState("");
 
@@ -26,7 +31,7 @@ export default function Index() {
         <View style={styles.box}>
           <Searchbar value={query} onChangeText={setQuery} />
           <View style={styles.mapContainer}>
-            <Map />
+            <NativeMap features={features} time={time} />
           </View>
         </View>
         <SectionHeading title="Popular Spots Near You:"/>
