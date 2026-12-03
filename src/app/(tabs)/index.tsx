@@ -11,7 +11,8 @@ import Searchbar from "@/components/Home/search-bar";
 import NativeMap from "@/components/map/NativeMap";
 
 import featuresData from "@/data/TEST_amenity_locations.json";
-import { searchLocation } from "@/services/geocoding.js";
+import { searchLocation } from "@/services/geocoding";
+import { getAmenities } from "@/services/getAmenities";
 import type { Region } from "react-native-maps";
 
 export default function Index() {
@@ -28,12 +29,19 @@ export default function Index() {
     setLocations(results);
 
     if (results.length > 0) {
+
+      const { latitude, longitude } = results[0]
+
       setDestination({
         latitude: results[0].latitude,
         longitude: results[0].longitude,
         latitudeDelta: 0.01,
         longitudeDelta: 0.01,
       });
+
+      const amenities = await getAmenities(latitude, longitude);
+
+      setFeatures(amenities);
     }
   };
 
