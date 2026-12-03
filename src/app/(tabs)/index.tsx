@@ -1,11 +1,11 @@
 import { FlatList, View, StyleSheet, ScrollView } from "react-native";
 import { useState } from "react";
 
-// safe view area keeps the screen content below the status bar
-import { SafeAreaView } from "react-native-safe-area-context";
+import { SafeAreaView } from "react-native-safe-area-context"; // safe view area keeps the screen content below the status bar
+
 import Screenheader from "@/components/screen-header";
 import { useTheme } from "@/hooks/use-theme";
-import Searchbar from "@/components/Home/search-bar";
+
 import SectionHeading from "@/components/Profile/section-heading";
 import Map from "@/components/map/Map";
 import SpotCard from "@/components/Home/spot-card";
@@ -14,8 +14,16 @@ import { mockSpots } from "@/data/mock-spots";
 
 // useRouter allows for routing in Native files
 import { useRouter } from "expo-router";
+import Searchbar from "@/components/Home/search-bar";
+import NativeMap from "@/components/map/NativeMap";
+
+import featuresData from "@/data/TEST_amenity_locations.json"
 
 export default function Index() {
+  const [features, setFeatures] = useState(featuresData.features);
+  const [time, setTime] = useState(new Date("2026-12-11T13:00:00Z"));
+
+
   const t = useTheme();
   const [query, setQuery] = useState("");
   const router = useRouter()
@@ -32,7 +40,7 @@ export default function Index() {
         <View style={styles.box}>
           <Searchbar value={query} onChangeText={setQuery} />
           <View style={styles.mapContainer}>
-            <Map />
+            <NativeMap features={features} time={time} />
           </View>
         </View>
         <SectionHeading title="Popular Spots Near You:" />
