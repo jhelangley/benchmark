@@ -29,3 +29,9 @@ def test_prompt_alt_response():
 
     assert "I'm sorry I can't help you with that!" in prompt
     assert "Help & Support" in prompt
+
+def test_ask_returns_response():
+    response = ask('Find me a sunny bench')
+
+    assert response is not None
+    assert len(response)>1
