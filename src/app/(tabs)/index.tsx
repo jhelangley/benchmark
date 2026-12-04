@@ -10,14 +10,14 @@ import SectionHeading from "@/components/Profile/section-heading";
 import Map from "@/components/map/Map";
 import SpotCard from "@/components/Home/spot-card";
 import SeeMoreCard from "@/components/Home/see-more-card";
-import { mockSpots } from "@/data/mock-spots";
+import { mockSpots } from "../../../data/mock-spots";
 
 // useRouter allows for routing in Native files
 import { useRouter } from "expo-router";
 import Searchbar from "@/components/Home/search-bar";
 import NativeMap from "@/components/map/NativeMap";
 
-import featuresData from "@/data/TEST_amenity_locations.json"
+import featuresData from "../../../data/TEST_amenity_locations.json"
 
 export default function Index() {
   const [features, setFeatures] = useState(featuresData.features);
