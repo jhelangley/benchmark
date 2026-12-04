@@ -1,4 +1,4 @@
-export const getAmenities = async (latitude, longitude, radius = 500) => {
+export const getAmenities = async (latitude, longitude, radius = 1000) => {
   const apiKey = process.env.EXPO_PUBLIC_OVERPASS_API_KEY;
   const query = `
         [out:json][timeout:25];

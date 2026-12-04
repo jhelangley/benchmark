@@ -1,4 +1,4 @@
-import { View, StyleSheet, ScrollView } from "react-native";
+import { View, StyleSheet, ScrollView, Button, Alert } from "react-native";
 import { useState } from "react";
 
 import { SafeAreaView } from "react-native-safe-area-context"; // safe view area keeps the screen content below the status bar
@@ -23,6 +23,13 @@ export default function Index() {
   const [query, setQuery] = useState("");
   const [locations, setLocations] = useState([]);
   const [destination, setDestination] = useState <Region | null > (null);
+  const [currentRegion, setCurrentRegion] = useState <Region | null > (null);
+
+
+  const searchArea = async (latitude: number, longitude: number) => {
+    const amenities = await getAmenities(latitude, longitude);
+    setFeatures(amenities);
+  }
 
   const handleSearch = async () => {
     const results = await searchLocation(query);
@@ -39,11 +46,14 @@ export default function Index() {
         longitudeDelta: 0.01,
       });
 
-      const amenities = await getAmenities(latitude, longitude);
-
-      setFeatures(amenities);
+      await searchArea(latitude, longitude)      
     }
   };
+
+  const handleSearchThisArea = async () => {
+    if (!currentRegion) return;
+    await searchArea(currentRegion.latitude, currentRegion.longitude);
+  }
 
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>
@@ -64,7 +74,12 @@ export default function Index() {
               features={features}
               time={time}
               destination={destination}
+              setCurrentRegion={setCurrentRegion}
             />
+            <Button
+                    onPress={handleSearchThisArea}
+                    title="Search this area"
+                  />
           </View>
         </View>
         <SectionHeading title="Popular Spots Near You:" />

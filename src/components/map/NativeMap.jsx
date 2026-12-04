@@ -1,11 +1,11 @@
 import MapView, { Marker } from "react-native-maps";
-import benchData from "@/data/TEST_bench_locations.json";
 import { View, StyleSheet, Alert, Button, Text } from "react-native";
 import BenchIcon from "./icons/BenchIcon";
 import CafeIcon from "./icons/CafeIcon";
 import ToiletIcon from "./icons/ToiletIcon";
 import WaterIcon from "./icons/WaterIcon";
 import { useRef, useEffect } from "react";
+import { getSunlightStatus } from "@/services/sunLookup";
 
 const markerZIndex = {
   bench: 1000,
@@ -14,37 +14,24 @@ const markerZIndex = {
   drinking_water: 800,
 };
 
-export default function NativeMap({ time, features, destination }) {
+export default function NativeMap({ time, features, destination, setCurrentRegion }) {
   const mapRef = useRef(null);
 
-  const laFosse = {
-    latitude: 51.4967,
-    longitude: -0.1352,
-    latitudeDelta: 0.01,
-    longitudeDelta: 0.01,
-  };
-
-  const victoriaStation = {
-    latitude: 51.4952,
-    longitude: -0.1441,
-    latitudeDelta: 0.01,
-    longitudeDelta: 0.01,
-  };
-
-  useEffect(() => {
-    if (destination && mapRef.current) {
-      moveMap(destination);
-    }
-  }, [destination])
-
-  const getIcon = (amenityType) => {
+  const getIcon = (amenityType, benchId) => {
     switch (amenityType) {
-      case "bench":
+      case "bench": {
+        const status = getSunlightStatus(benchId, time);
+        let colour = "#a3a3a3";
+        if (status === "sunny") colour = "#f59e0b";
+        if (status === "shaded") colour = "#64748b";
         return (
-          <View style={[styles.marker, styles.bench]}>
+          <View
+            style={[styles.marker, styles.bench, { backgroundColor: colour }]}
+          >
             <BenchIcon width="80%" height="80%" />
           </View>
         );
+      }
 
       case "cafe":
         return (
@@ -69,6 +56,12 @@ export default function NativeMap({ time, features, destination }) {
     }
   };
 
+  useEffect(() => {
+    if (destination && mapRef.current) {
+      moveMap(destination);
+    }
+  }, [destination]);
+
   const handleOnPress = (type, id) => {
     Alert.alert(`You pressed on ${type} ${id}`);
   };
@@ -90,34 +83,34 @@ export default function NativeMap({ time, features, destination }) {
         handleOnPress(feature.properties.amenity, feature.properties["@id"])
       }
     >
-      <View style={styles.marker}>{getIcon(feature.properties.amenity)}</View>
+      <View style={styles.marker}>
+        {getIcon(feature.properties.amenity, feature.properties["@id"])}
+      </View>
     </Marker>
   ));
 
   return (
     <View style={{ flex: 1 }}>
-    <MapView
-      style={{ flex: 1 }}
-      initialRegion={{
-        // centre coordinates
-        latitude: 51.49670801272649,
-        longitude: -0.13544795255163966,
+      <MapView
+        style={{ flex: 1 }}
+        initialRegion={{
+          // centre coordinates
+          latitude: 51.49670801272649,
+          longitude: -0.13544795255163966,
 
-        // h/v zoom level
-        latitudeDelta: 0.01,
-        longitudeDelta: 0.01,
-      }}
-      showsPointsOfInterests={false}
-      mapType="mutedStandard"
-      showsBuildings={false}
-      showsTraffic={false}
-      ref={mapRef}
-      
-    >
-      {markers}
-    </MapView>
-    <Button onPress={() => moveMap(laFosse)} title="Move to La Fosse" />
-    <Button onPress={() => moveMap(victoriaStation)} title="Move to Victoria Station" />
+          // h/v zoom level
+          latitudeDelta: 0.01,
+          longitudeDelta: 0.01,
+        }}
+        showsPointsOfInterests={false}
+        mapType="mutedStandard"
+        showsBuildings={false}
+        showsTraffic={false}
+        ref={mapRef}
+        onRegionChangeComplete={region => setCurrentRegion(region)}
+      >
+        {markers}
+      </MapView>
     </View>
   );
 }
