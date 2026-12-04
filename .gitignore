@@ -10,6 +10,11 @@ dist/
 web-build/
 expo-env.d.ts
 
+#Test coverage
+coverage/
+.coverage
+htmlcov/
+
 # Native
 .kotlin/
 *.orig.*
@@ -42,3 +47,4 @@ example
 # generated native folders
 /ios
 /android
+.env

@@ -1,3 +1,4 @@
+//import { Platform } from 'react-native';
 export const themes = {
   light: {
     background: "#ffffff",
@@ -5,9 +6,11 @@ export const themes = {
     border: "#1a1a1a",
     text: "#111111",
     mutedText: "#555555",
-    tint: "#0a7ea4",
+    tint: "#D6EEDC",
     star: "#c99a00",
     pin: "#e53935",
+    fill: "#D6EEDC",
+    navTint: "#8CC79F",
   },
   dark: {
     background: "#151718",
@@ -15,9 +18,11 @@ export const themes = {
     border: "#8a8f94",
     text: "#ecedee",
     mutedText: "#9ba1a6",
-    tint: "#ffffff",
+    tint: "#2B4A38",
     star: "#f5c518",
     pin: "#ff6b66",
+    fill: "#1F3A2B",
+    navTint: "#8CC79F",
   },
 };
 
