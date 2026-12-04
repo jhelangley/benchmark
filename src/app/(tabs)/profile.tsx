@@ -7,11 +7,13 @@ import SectionHeading from "@/components/Profile/section-heading";
 import FaqSection from "@/components/Profile/faq-section";
 import RedeemCoins from "@/components/Profile/redeem-coins";
 import { useTheme } from "@/hooks/use-theme";
+import { useAuth } from "@/auth-context";
 
 const AvatarImage = require("../../../assets/images/profile_photo.jpg");
 
 export default function ProfileScreen() {
   const t = useTheme();
+  const {signOut} = useAuth()
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>
       {/* Content inside a ScrollView becomes scrollable */}
@@ -47,6 +49,7 @@ export default function ProfileScreen() {
             label="Edit My Profile"
             onPress={() => console.log("Edit Details")}
           />
+          <MenuButton label="Sign out" onPress={signOut} />
         </View>
       </ScrollView>
     </SafeAreaView>
