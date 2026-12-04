@@ -4,7 +4,7 @@ from haversine import haversine, Unit
 
 def fetch_places(latitude, longitude, radius):
 
-    path = Path(__file__).parent / 'places.json'
+    path = Path(__file__).parent.parent / 'data' / 'places.json'
     
 
 

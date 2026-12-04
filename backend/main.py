@@ -1,8 +1,8 @@
 from fastapi import FastAPI, HTTPException, Query
 
 
-from process_local import fetch_places as fetch_local
-from overpass_dynamic import fetch_places as fetch_dynamic
+from backend.models.process_local import fetch_places as fetch_local
+from backend.models.overpass_dynamic import fetch_places as fetch_dynamic
 
 
 app = FastAPI()

@@ -1,5 +1,6 @@
 [
   {
+    "id":"node\/140681851",
     "type":"cafe",
     "name":"Starbucks",
     "latitude":51.4989916,
@@ -9,6 +10,7 @@
     "seats":null
   },
   {
+    "id":"node\/169436940",
     "type":"cafe",
     "name":"Buckingham Coffee Lounge",
     "latitude":51.4987752,
@@ -18,6 +20,7 @@
     "seats":null
   },
   {
+    "id":"node\/271388952",
     "type":"cafe",
     "name":"Fuckoffee",
     "latitude":51.4925881,
@@ -27,6 +30,7 @@
     "seats":null
   },
   {
+    "id":"node\/273217489",
     "type":"cafe",
     "name":"City Brunch",
     "latitude":51.496539,
@@ -36,6 +40,7 @@
     "seats":null
   },
   {
+    "id":"node\/273217510",
     "type":"cafe",
     "name":"Cafe Nuvo",
     "latitude":51.4964968,
@@ -45,6 +50,7 @@
     "seats":null
   },
   {
+    "id":"node\/276757485",
     "type":"cafe",
     "name":"Treat's",
     "latitude":51.4931224,
@@ -54,6 +60,7 @@
     "seats":null
   },
   {
+    "id":"node\/385560825",
     "type":"cafe",
     "name":"English Rose",
     "latitude":51.4980972,
@@ -63,6 +70,7 @@
     "seats":null
   },
   {
+    "id":"node\/385560831",
     "type":"cafe",
     "name":"Le Signore",
     "latitude":51.4990311,
@@ -72,6 +80,7 @@
     "seats":null
   },
   {
+    "id":"node\/858321430",
     "type":"cafe",
     "name":"Coffee Republic",
     "latitude":51.496,
@@ -81,6 +90,7 @@
     "seats":null
   },
   {
+    "id":"node\/1230966521",
     "type":"cafe",
     "name":"Costa",
     "latitude":51.4970389,
@@ -90,6 +100,7 @@
     "seats":null
   },
   {
+    "id":"node\/1232048577",
     "type":"cafe",
     "name":"Starbucks",
     "latitude":51.494309,
@@ -99,6 +110,7 @@
     "seats":null
   },
   {
+    "id":"node\/1290647985",
     "type":"cafe",
     "name":"Coffee Zone",
     "latitude":51.4962824,
@@ -108,6 +120,7 @@
     "seats":null
   },
   {
+    "id":"node\/1290647997",
     "type":"cafe",
     "name":"MIX Espresso Bar",
     "latitude":51.4940226,
@@ -117,6 +130,7 @@
     "seats":null
   },
   {
+    "id":"node\/1290648053",
     "type":"cafe",
     "name":"Internet Caf\u0413\u00a9 @ Victoria",
     "latitude":51.4961503,
@@ -126,6 +140,7 @@
     "seats":null
   },
   {
+    "id":"node\/1428315650",
     "type":"toilets",
     "name":null,
     "latitude":51.492889,
@@ -135,6 +150,7 @@
     "seats":null
   },
   {
+    "id":"node\/1428315721",
     "type":"toilets",
     "name":null,
     "latitude":51.4932769,
@@ -144,6 +160,7 @@
     "seats":null
   },
   {
+    "id":"node\/1428315763",
     "type":"cafe",
     "name":"Costa",
     "latitude":51.4946903,
@@ -153,6 +170,7 @@
     "seats":null
   },
   {
+    "id":"node\/1428315779",
     "type":"toilets",
     "name":null,
     "latitude":51.4953797,
@@ -162,6 +180,7 @@
     "seats":null
   },
   {
+    "id":"node\/1794807078",
     "type":"cafe",
     "name":"Terravision\/Terracaf\u0413\u00a9",
     "latitude":51.4932497,
@@ -171,6 +190,7 @@
     "seats":null
   },
   {
+    "id":"node\/1794930255",
     "type":"cafe",
     "name":"Grand Caf\u0413\u00a9",
     "latitude":51.4938345,
@@ -180,6 +200,7 @@
     "seats":null
   },
   {
+    "id":"node\/2138932132",
     "type":"cafe",
     "name":"Snax",
     "latitude":51.4983969,
@@ -189,6 +210,7 @@
     "seats":null
   },
   {
+    "id":"node\/2324256237",
     "type":"bench",
     "name":null,
     "latitude":51.4979233,
@@ -198,6 +220,7 @@
     "seats":null
   },
   {
+    "id":"node\/2414012815",
     "type":"cafe",
     "name":"Starbucks",
     "latitude":51.4990829,
@@ -207,6 +230,7 @@
     "seats":null
   },
   {
+    "id":"node\/2466428731",
     "type":"cafe",
     "name":"Nero Express",
     "latitude":51.4952187,
@@ -216,6 +240,7 @@
     "seats":null
   },
   {
+    "id":"node\/2497930235",
     "type":"toilets",
     "name":null,
     "latitude":51.4947617,
@@ -225,6 +250,7 @@
     "seats":null
   },
   {
+    "id":"node\/2497930244",
     "type":"cafe",
     "name":"Starbucks",
     "latitude":51.4949073,
@@ -234,6 +260,7 @@
     "seats":null
   },
   {
+    "id":"node\/2939380836",
     "type":"cafe",
     "name":"Happy Hatty",
     "latitude":51.499176,
@@ -243,6 +270,7 @@
     "seats":null
   },
   {
+    "id":"node\/3079331445",
     "type":"drinking_water",
     "name":null,
     "latitude":51.4979657,
@@ -252,6 +280,7 @@
     "seats":null
   },
   {
+    "id":"node\/3223507049",
     "type":"cafe",
     "name":"Black Sheep Coffee",
     "latitude":51.4930058,
@@ -261,6 +290,7 @@
     "seats":null
   },
   {
+    "id":"node\/3224182244",
     "type":"cafe",
     "name":"Iris & June",
     "latitude":51.4967767,
@@ -270,6 +300,7 @@
     "seats":null
   },
   {
+    "id":"node\/3284666494",
     "type":"bench",
     "name":null,
     "latitude":51.4965951,
@@ -279,6 +310,7 @@
     "seats":4
   },
   {
+    "id":"node\/3284666495",
     "type":"bench",
     "name":null,
     "latitude":51.4966119,
@@ -288,6 +320,7 @@
     "seats":4
   },
   {
+    "id":"node\/3284666496",
     "type":"bench",
     "name":null,
     "latitude":51.4966745,
@@ -297,6 +330,7 @@
     "seats":4
   },
   {
+    "id":"node\/3284666497",
     "type":"bench",
     "name":null,
     "latitude":51.4966893,
@@ -306,6 +340,7 @@
     "seats":4
   },
   {
+    "id":"node\/3284666498",
     "type":"bench",
     "name":null,
     "latitude":51.496737,
@@ -315,6 +350,7 @@
     "seats":4
   },
   {
+    "id":"node\/3457361810",
     "type":"cafe",
     "name":"Crumpets",
     "latitude":51.4991875,
@@ -324,6 +360,7 @@
     "seats":null
   },
   {
+    "id":"node\/3457361812",
     "type":"cafe",
     "name":"Alma",
     "latitude":51.4991994,
@@ -333,6 +370,7 @@
     "seats":null
   },
   {
+    "id":"node\/3631210990",
     "type":"cafe",
     "name":"Black Sheep Coffee",
     "latitude":51.4965155,
@@ -342,6 +380,7 @@
     "seats":null
   },
   {
+    "id":"node\/3688619643",
     "type":"cafe",
     "name":"Starbucks",
     "latitude":51.4958566,
@@ -351,6 +390,7 @@
     "seats":null
   },
   {
+    "id":"node\/3703392399",
     "type":"bench",
     "name":null,
     "latitude":51.4934219,
@@ -360,6 +400,7 @@
     "seats":null
   },
   {
+    "id":"node\/4278671706",
     "type":"cafe",
     "name":"Caffe Grana",
     "latitude":51.4994525,
@@ -369,6 +410,7 @@
     "seats":null
   },
   {
+    "id":"node\/4308455491",
     "type":"cafe",
     "name":"Caff\u0413\u0401 Nero",
     "latitude":51.4943579,
@@ -378,6 +420,7 @@
     "seats":null
   },
   {
+    "id":"node\/4474224992",
     "type":"cafe",
     "name":"Cafe Fresco",
     "latitude":51.4964172,
@@ -387,6 +430,7 @@
     "seats":null
   },
   {
+    "id":"node\/4552178626",
     "type":"cafe",
     "name":"Casa Mar\u0413\u00ada",
     "latitude":51.4955289,
@@ -396,6 +440,7 @@
     "seats":null
   },
   {
+    "id":"node\/5197677087",
     "type":"cafe",
     "name":"CoCo Fresh Tea & Juice",
     "latitude":51.4969039,
@@ -405,6 +450,7 @@
     "seats":null
   },
   {
+    "id":"node\/5205813438",
     "type":"cafe",
     "name":"Joe & The Juice",
     "latitude":51.4972579,
@@ -414,6 +460,7 @@
     "seats":null
   },
   {
+    "id":"node\/5211746464",
     "type":"cafe",
     "name":"Palace Restaurant",
     "latitude":51.4989396,
@@ -423,6 +470,7 @@
     "seats":null
   },
   {
+    "id":"node\/5213654227",
     "type":"cafe",
     "name":"Notes",
     "latitude":51.4976701,
@@ -432,6 +480,7 @@
     "seats":null
   },
   {
+    "id":"node\/5221528784",
     "type":"cafe",
     "name":"food filosophy",
     "latitude":51.4962643,
@@ -441,6 +490,7 @@
     "seats":null
   },
   {
+    "id":"node\/5271208185",
     "type":"cafe",
     "name":"Green Cafe",
     "latitude":51.4946095,
@@ -450,6 +500,7 @@
     "seats":null
   },
   {
+    "id":"node\/5337176744",
     "type":"cafe",
     "name":"The Royal Quarter Cafe",
     "latitude":51.4992608,
@@ -459,6 +510,7 @@
     "seats":null
   },
   {
+    "id":"node\/5932074585",
     "type":"drinking_water",
     "name":null,
     "latitude":51.495353,
@@ -468,6 +520,7 @@
     "seats":null
   },
   {
+    "id":"node\/6209023187",
     "type":"bench",
     "name":null,
     "latitude":51.500698,
@@ -477,6 +530,7 @@
     "seats":null
   },
   {
+    "id":"node\/6209023188",
     "type":"bench",
     "name":null,
     "latitude":51.5007853,
@@ -486,6 +540,7 @@
     "seats":null
   },
   {
+    "id":"node\/6209023189",
     "type":"bench",
     "name":null,
     "latitude":51.5008774,
@@ -495,6 +550,7 @@
     "seats":null
   },
   {
+    "id":"node\/6575304044",
     "type":"cafe",
     "name":"Coffee Geek and Friends",
     "latitude":51.4977118,
@@ -504,6 +560,7 @@
     "seats":null
   },
   {
+    "id":"node\/6761981988",
     "type":"bench",
     "name":null,
     "latitude":51.4966459,
@@ -513,6 +570,7 @@
     "seats":null
   },
   {
+    "id":"node\/6761981989",
     "type":"bench",
     "name":null,
     "latitude":51.4982341,
@@ -522,6 +580,7 @@
     "seats":null
   },
   {
+    "id":"node\/6762007385",
     "type":"bench",
     "name":null,
     "latitude":51.49666,
@@ -531,6 +590,7 @@
     "seats":null
   },
   {
+    "id":"node\/6762007485",
     "type":"bench",
     "name":null,
     "latitude":51.4966073,
@@ -540,6 +600,7 @@
     "seats":null
   },
   {
+    "id":"node\/6762007486",
     "type":"bench",
     "name":null,
     "latitude":51.4964518,
@@ -549,6 +610,7 @@
     "seats":null
   },
   {
+    "id":"node\/6762007585",
     "type":"bench",
     "name":null,
     "latitude":51.4964208,
@@ -558,6 +620,7 @@
     "seats":null
   },
   {
+    "id":"node\/6762007587",
     "type":"bench",
     "name":null,
     "latitude":51.4982282,
@@ -567,6 +630,7 @@
     "seats":null
   },
   {
+    "id":"node\/6762007685",
     "type":"bench",
     "name":null,
     "latitude":51.4982305,
@@ -576,6 +640,7 @@
     "seats":null
   },
   {
+    "id":"node\/6877559413",
     "type":"bench",
     "name":null,
     "latitude":51.4968818,
@@ -585,6 +650,7 @@
     "seats":null
   },
   {
+    "id":"node\/6877559415",
     "type":"bench",
     "name":null,
     "latitude":51.496948,
@@ -594,6 +660,7 @@
     "seats":null
   },
   {
+    "id":"node\/6877583859",
     "type":"bench",
     "name":null,
     "latitude":51.4998384,
@@ -603,6 +670,7 @@
     "seats":null
   },
   {
+    "id":"node\/6946467413",
     "type":"cafe",
     "name":"Starbucks",
     "latitude":51.4927312,
@@ -612,6 +680,7 @@
     "seats":null
   },
   {
+    "id":"node\/6946467423",
     "type":"cafe",
     "name":"Snack Bar",
     "latitude":51.4930988,
@@ -621,6 +690,7 @@
     "seats":null
   },
   {
+    "id":"node\/6946467435",
     "type":"toilets",
     "name":null,
     "latitude":51.4924583,
@@ -630,6 +700,7 @@
     "seats":null
   },
   {
+    "id":"node\/7099985595",
     "type":"bench",
     "name":null,
     "latitude":51.4971444,
@@ -639,6 +710,7 @@
     "seats":null
   },
   {
+    "id":"node\/7169296537",
     "type":"cafe",
     "name":"Nero Express",
     "latitude":51.4937835,
@@ -648,6 +720,7 @@
     "seats":null
   },
   {
+    "id":"node\/7249858507",
     "type":"toilets",
     "name":null,
     "latitude":51.4954923,
@@ -657,6 +730,7 @@
     "seats":null
   },
   {
+    "id":"node\/8940798146",
     "type":"cafe",
     "name":"Cafe Victoria",
     "latitude":51.4966646,
@@ -666,6 +740,7 @@
     "seats":null
   },
   {
+    "id":"node\/9082507480",
     "type":"cafe",
     "name":"Coffee Addict",
     "latitude":51.4960196,
@@ -675,6 +750,7 @@
     "seats":null
   },
   {
+    "id":"node\/9813228579",
     "type":"cafe",
     "name":"Nero Express",
     "latitude":51.4954092,
@@ -684,6 +760,7 @@
     "seats":null
   },
   {
+    "id":"node\/9813228589",
     "type":"cafe",
     "name":"Heidi",
     "latitude":51.4952518,
@@ -693,6 +770,7 @@
     "seats":null
   },
   {
+    "id":"node\/10120446617",
     "type":"cafe",
     "name":"DDk\u0432\u0402\u2122s caffe",
     "latitude":51.4921295,
@@ -702,6 +780,7 @@
     "seats":null
   },
   {
+    "id":"node\/10542023223",
     "type":"cafe",
     "name":"Soul + Grain",
     "latitude":51.4954862,
@@ -711,6 +790,7 @@
     "seats":null
   },
   {
+    "id":"node\/11015008105",
     "type":"drinking_water",
     "name":null,
     "latitude":51.4938594,
@@ -720,6 +800,7 @@
     "seats":null
   },
   {
+    "id":"node\/11103203102",
     "type":"bench",
     "name":null,
     "latitude":51.4975318,
@@ -729,6 +810,7 @@
     "seats":null
   },
   {
+    "id":"node\/11191501638",
     "type":"bench",
     "name":null,
     "latitude":51.4977426,
@@ -738,6 +820,7 @@
     "seats":null
   },
   {
+    "id":"node\/11191501737",
     "type":"bench",
     "name":null,
     "latitude":51.4978686,
@@ -747,6 +830,7 @@
     "seats":null
   },
   {
+    "id":"node\/11582368035",
     "type":"cafe",
     "name":"Change Please",
     "latitude":51.4969389,
@@ -756,6 +840,7 @@
     "seats":null
   },
   {
+    "id":"node\/12073086975",
     "type":"cafe",
     "name":"Stullen",
     "latitude":51.4943563,
@@ -765,6 +850,7 @@
     "seats":null
   },
   {
+    "id":"node\/12073086979",
     "type":"cafe",
     "name":"Joe & The Juice",
     "latitude":51.4941129,
@@ -774,6 +860,7 @@
     "seats":null
   },
   {
+    "id":"node\/12103116883",
     "type":"toilets",
     "name":null,
     "latitude":51.4977096,
@@ -783,6 +870,7 @@
     "seats":null
   },
   {
+    "id":"node\/12453480637",
     "type":"bench",
     "name":null,
     "latitude":51.4979933,
@@ -792,6 +880,7 @@
     "seats":null
   },
   {
+    "id":"node\/12453480638",
     "type":"bench",
     "name":null,
     "latitude":51.4980312,
@@ -801,6 +890,7 @@
     "seats":null
   },
   {
+    "id":"node\/12453480639",
     "type":"bench",
     "name":null,
     "latitude":51.4980735,
@@ -810,6 +900,7 @@
     "seats":null
   },
   {
+    "id":"node\/12959191483",
     "type":"cafe",
     "name":"Redemption Roasters",
     "latitude":51.4955835,
@@ -819,6 +910,7 @@
     "seats":null
   },
   {
+    "id":"node\/12959439348",
     "type":"cafe",
     "name":"Nostos Coffee",
     "latitude":51.4985242,
@@ -828,6 +920,7 @@
     "seats":null
   },
   {
+    "id":"node\/12996145522",
     "type":"drinking_water",
     "name":null,
     "latitude":51.4954191,
@@ -837,6 +930,7 @@
     "seats":null
   },
   {
+    "id":"node\/12996155204",
     "type":"cafe",
     "name":"Costa",
     "latitude":51.4950484,
@@ -846,6 +940,7 @@
     "seats":null
   },
   {
+    "id":"node\/13062175201",
     "type":"cafe",
     "name":"ScandiKitchen Cafe & Shop - Victoria",
     "latitude":51.4970987,
@@ -855,6 +950,7 @@
     "seats":null
   },
   {
+    "id":"node\/13078288056",
     "type":"cafe",
     "name":"Hermanos Colombian Coffee Roasters",
     "latitude":51.4962674,
@@ -864,6 +960,7 @@
     "seats":null
   },
   {
+    "id":"node\/13084910787",
     "type":"cafe",
     "name":"Common Breads",
     "latitude":51.4939564,
@@ -873,6 +970,7 @@
     "seats":null
   },
   {
+    "id":"node\/14014754401",
     "type":"cafe",
     "name":"Suzette Garden",
     "latitude":51.4975556,
@@ -882,6 +980,7 @@
     "seats":null
   },
   {
+    "id":"node\/14080123102",
     "type":"bench",
     "name":null,
     "latitude":51.4995374,
@@ -891,6 +990,7 @@
     "seats":null
   },
   {
+    "id":"node\/14080123103",
     "type":"bench",
     "name":null,
     "latitude":51.4997201,
@@ -900,6 +1000,7 @@
     "seats":null
   },
   {
+    "id":"node\/14080124702",
     "type":"bench",
     "name":null,
     "latitude":51.5000542,
@@ -909,6 +1010,7 @@
     "seats":null
   },
   {
+    "id":"node\/14080124901",
     "type":"bench",
     "name":null,
     "latitude":51.4997475,
@@ -918,6 +1020,7 @@
     "seats":null
   },
   {
+    "id":"node\/14155409284",
     "type":"bench",
     "name":null,
     "latitude":51.4993067,
