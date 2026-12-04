@@ -12,6 +12,8 @@ expo-env.d.ts
 
 #Test coverage
 coverage/
+.coverage
+htmlcov/
 
 # Native
 .kotlin/
