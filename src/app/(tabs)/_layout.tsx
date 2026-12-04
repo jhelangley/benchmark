@@ -22,9 +22,9 @@ export default function TabLayout() {
         />
       </NativeTabTrigger>
       <NativeTabTrigger name="search">
-        <NativeTabsTriggerLabel>Chat</NativeTabsTriggerLabel>
+        <NativeTabsTriggerLabel>Benchy</NativeTabsTriggerLabel>
         <NativeTabsTriggerIcon
-          sf={{ default: "message", selected: "message.fill" }}
+          sf={{ default: "diamond", selected: "diamond.fill" }}
           md="info"
         />
       </NativeTabTrigger>

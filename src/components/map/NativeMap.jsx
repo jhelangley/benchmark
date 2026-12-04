@@ -14,7 +14,7 @@ const markerZIndex = {
   drinking_water: 800,
 };
 
-export default function NativeMap({ time, features, region }) {
+export default function NativeMap({ time, features }) {
   const mapRef = useRef(null);
 
   const laFosse = {
