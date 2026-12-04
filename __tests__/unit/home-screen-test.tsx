@@ -1,20 +1,25 @@
+jest.mock("react-native-maps", () => {
+  const { View } = require("react-native");
+
+  return {
+    __esModule: true,
+    default: View,
+    Marker: View,
+  };
+});
+
 import { render } from '@testing-library/react-native';
-import HomeScreen from '@/app/index';
+import HomeScreen from '@/app/(tabs)/index';
 
 describe('<HomeScreen />', () => {
-  test('Welcome text renders correctly', async () => {
-    const { getByText } = await render(<HomeScreen />);
 
-    expect(getByText(/Welcome to Expo/)).toBeTruthy();
+  test('Christchurch Gardens bench renders correctly', async () => {
+    const { getByText } = await render(<HomeScreen />);
+    expect(getByText('Christchurch Gardens')).toBeTruthy();
   });
 
-  test('Get started text renders correctly', async () => {
+  test('Popular spots heading renders correctly', async () => {
     const { getByText } = await render(<HomeScreen />);
-    expect(getByText('get started')).toBeTruthy();
-  });
-
-  test('Try editing text renders correctly', async () => {
-    const { getByText } = await render(<HomeScreen />);
-    expect(getByText('Try editing')).toBeTruthy();
+    expect(getByText('Popular Spots Near You:')).toBeTruthy();
   });
 });

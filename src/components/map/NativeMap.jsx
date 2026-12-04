@@ -1,5 +1,5 @@
 import MapView, { Marker } from "react-native-maps";
-import benchData from "@/data/TEST_bench_locations.json";
+import benchData from "../../../data/TEST_bench_locations.json";
 import { View, StyleSheet, Alert, Button, Text } from "react-native";
 import BenchIcon from "./icons/BenchIcon";
 import CafeIcon from "./icons/CafeIcon";
