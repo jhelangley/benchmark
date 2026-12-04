@@ -1,4 +1,4 @@
-import { View, StyleSheet, ScrollView, Button, Alert, FlatList, } from "react-native";
+import { View, StyleSheet, ScrollView, Button, FlatList, } from "react-native";
 import { useState } from "react";
 
 import { SafeAreaView } from "react-native-safe-area-context"; // safe view area keeps the screen content below the status bar
@@ -7,7 +7,7 @@ import Screenheader from "@/components/screen-header";
 import { useTheme } from "@/hooks/use-theme";
 
 import SectionHeading from "@/components/Profile/section-heading";
-import Map from "@/components/map/Map";
+
 import SpotCard from "@/components/Home/spot-card";
 import SeeMoreCard from "@/components/Home/see-more-card";
 import { mockSpots } from "../../../data/mock-spots";
@@ -21,6 +21,14 @@ import featuresData from "@/data/TEST_amenity_locations.json";
 import { searchLocation } from "@/services/geocoding";
 import { getAmenities } from "@/services/getAmenities";
 import type { Region } from "react-native-maps";
+import BenchCard from "@/components/BenchCard/BenchCard";
+
+type Location = {
+  name: string;
+  address: string;
+  latitude: number;
+  longitude: number;
+};
 
 export default function Index() {
   const [features, setFeatures] = useState(featuresData.features);
@@ -28,12 +36,16 @@ export default function Index() {
 
   const t = useTheme();
   const [query, setQuery] = useState("");
-  const [locations, setLocations] = useState([]);
+  const [locations, setLocations] = useState <Location[]> ([]);
   const [destination, setDestination] = useState <Region | null > (null);
   const [currentRegion, setCurrentRegion] = useState <Region | null > (null);
 
   const router = useRouter()
   const favSpots = mockSpots.slice(0,3)
+
+  const testBench = features.find(
+    feature => feature.properties.amenity === "bench"
+  );
 
   const searchArea = async (latitude: number, longitude: number) => {
     const amenities = await getAmenities(latitude, longitude);
@@ -64,8 +76,13 @@ export default function Index() {
     await searchArea(currentRegion.latitude, currentRegion.longitude);
   }
   
-
   return (
+    <SafeAreaView style={{ flex: 1 }}>
+    <BenchCard bench={testBench} time={time}/>
+    </SafeAreaView>
+  )
+
+    /*return (
     <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>
       <ScrollView
         contentContainerStyle={styles.content}
@@ -111,7 +128,7 @@ export default function Index() {
         />
       </ScrollView>
     </SafeAreaView>
-  );
+  );*/
 }
 
 const styles = StyleSheet.create({
