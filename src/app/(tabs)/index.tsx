@@ -76,13 +76,13 @@ export default function Index() {
     await searchArea(currentRegion.latitude, currentRegion.longitude);
   }
   
-  return (
+  /*return (
     <SafeAreaView style={{ flex: 1 }}>
     <BenchCard bench={testBench} time={time}/>
     </SafeAreaView>
-  )
+  )*/
 
-    /*return (
+  return (
     <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>
       <ScrollView
         contentContainerStyle={styles.content}
@@ -128,7 +128,7 @@ export default function Index() {
         />
       </ScrollView>
     </SafeAreaView>
-  );*/
+  );
 }
 
 const styles = StyleSheet.create({
