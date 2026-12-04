@@ -17,7 +17,7 @@ import { useRouter } from "expo-router";
 import Searchbar from "@/components/Home/search-bar";
 import NativeMap from "@/components/map/NativeMap";
 
-import featuresData from "@/data/TEST_amenity_locations.json";
+import featuresData from "../../../data/TEST_amenity_locations.json";
 import { searchLocation } from "@/services/geocoding";
 import { getAmenities } from "@/services/getAmenities";
 import type { Region } from "react-native-maps";
