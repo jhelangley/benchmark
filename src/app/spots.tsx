@@ -11,7 +11,6 @@ export default function SpotsScreen() {
     const router = useRouter()
     return (
         <SafeAreaView edges={["bottom"]} style={[styles.safe, { backgroundColor: t.background}]}>
-            <Stack.Screen options={{ headerShown: true, title: "Popular Spots", headerTintColor: t.text, headerBackTitle: "Back"}} />
             <FlatList
                 contentInsetAdjustmentBehavior="automatic"
                 data={mockSpots}
