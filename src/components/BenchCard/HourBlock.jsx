@@ -41,7 +41,7 @@ export default function HourBlock({hour, statuses}) {
   return (
     <View style={[styles.hourContainer]}>
         <Text>{hour}</Text>
-        <Icon width={24} height={24} />
+        {/*<Icon width={24} height={24} />*/}
         <View style={[styles.tickContainer]}>
         {statuses.map((quarter, index) => <View key={index} style={[styles.tick, { backgroundColor: colours[quarter] }]}/>)}
         </View>
@@ -69,7 +69,7 @@ const styles = StyleSheet.create({
   },
   tick: {
     width: 10,
-    height: 5,
+    height: 30,
     borderRadius: 2,
   },
 })

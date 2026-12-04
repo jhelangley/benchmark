@@ -9,17 +9,18 @@ export default function ShadePrediction({benchId, time}) {
   for (let i = 0; i < dayPredictions.length; i += 4) {
     const hour = dayPredictions[i][0].slice(11, 13) + ':00';
     const statuses = dayPredictions.slice(i, i + 4).map(prediction => prediction[1])
-    hourlyPredictions.push({hour, statuses})
+    if (hour !== "17:00") hourlyPredictions.push({hour, statuses}) // temporarily removing 5pm as it only has one timestamp
   }
 
   return (
-    <View><Text>Shade prediction</Text>
+    <View><Text>Today's shade prediction:</Text>
       <FlatList
         horizontal
         data={hourlyPredictions}
         keyExtractor={item => item.hour}
         renderItem={({item}) => (<HourBlock hour={item.hour} statuses={item.statuses}/>)}
         showsHorizontalScrollIndicator={false}
+        style={[{padding: 8}]}
 />
        
       
