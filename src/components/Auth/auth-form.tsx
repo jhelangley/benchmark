@@ -61,9 +61,9 @@ export default function AuthForm({mode}: Props) {
     }
 
     return (
-        <KeyboardAvoidingView>
-            <ScrollView>
-                <Text>
+        <KeyboardAvoidingView style={styles.flex} behavior={Platform.OS === "ios" ? "padding" : undefined}>
+            <ScrollView contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
+                <Text accessibilityRole="header" style={[styles.title, { color: t.text }]}>
                     {isSignUp ? "Create an account" : "Welcome Back"}
                 </Text>
                 <Field 
@@ -85,7 +85,9 @@ export default function AuthForm({mode}: Props) {
                 ): null}
 
                 <MenuButton label={isSignUp ? "Sign up" : "Sign in"} onPress={handleSubmit} />
-                
+                <Link href={isSignUp ? "/sign-in" : "/sign-up"} style={[styles.link, { color: t.text}]}>
+                    {isSignUp ? "Already have an account? Sign in" : "No account? Sign up"}
+                </Link>
             </ScrollView>
         </KeyboardAvoidingView>
     )
