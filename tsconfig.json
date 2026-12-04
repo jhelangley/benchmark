@@ -9,6 +9,9 @@
       ],
       "@/assets/*": [
         "./assets/*"
+      ],
+      "@/data/*": [
+        "./data/*"
       ]
     }
   },
@@ -17,5 +20,9 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
+, "src/components/map/NativeMap.jsx"  ],
+  "exclude": [
+    "node_modules",
+    "example"
   ]
 }
