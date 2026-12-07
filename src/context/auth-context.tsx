@@ -15,7 +15,7 @@ const AuthContext = createContext<AuthValue | null>(null);
 
 // create the auth context provider to allow all the children access to the context
 export function AuthProvider({ children }: Props) {
-  const [signedIn, setSignedIn] = useState(false);
+  const [signedIn, setSignedIn] = useState(true);
 
   return (
     <AuthContext.Provider
