@@ -16,6 +16,7 @@ import ShadePrediction from "./ShadePrediction";
 import MapView, { Marker } from "react-native-maps";
 import MenuButton from "@/components/Profile/menu-button";
 import SectionHeading from "@/components/Profile/section-heading";
+import { useTheme } from "@/hooks/use-theme";
 
 async function openUrl(url) {
   try {
@@ -26,6 +27,7 @@ async function openUrl(url) {
 }
 
 export default function BenchCard({ bench, time }) {
+  const t = useTheme()
   const sunlightStatus = getSunlightStatus(bench.properties["@id"], time);
   const longitude = bench.geometry.coordinates[0];
   const latitude = bench.geometry.coordinates[1];
@@ -39,7 +41,7 @@ export default function BenchCard({ bench, time }) {
     );
 
   return (
-    <View style={[{gap: 8, padding: 8}]}>
+    <View style={styles.container}>
       <MapView
         style={styles.map}
         initialRegion={{
@@ -59,25 +61,25 @@ export default function BenchCard({ bench, time }) {
         <Marker coordinate={{ latitude, longitude }} />
       </MapView>
 
-      <Text>Longitude: {longitude}</Text>
-      <Text>Latitude: {latitude}</Text>
+      {/* <Text style={[styles.text, { color: t.text }]}>Longitude: {longitude}</Text>
+      <Text style={[styles.text, { color: t.text}]}>Latitude: {latitude}</Text> */}
 
       <ShadePrediction benchId={bench.properties["@id"]} time={time} />
-      <Text>
+      <Text style={[styles.text, { color: t.text}]}>
         This bench is likely to be{" "}
         <Text style={{ fontWeight: "bold" }}>
           {sunlightStatus === "sunny" ? "in the sun" : "in the shade"}
         </Text>{" "}
         at this time of day.
       </Text>
-      <Text>
+      <Text style={[styles.text, { color: t.text}]}>
         This bench{" "}
         <Text style={{ fontWeight: "bold" }}>
           {bench.properties.backrest === "yes" ? "does" : "does not"}
         </Text>{" "}
         have a backrest.
       </Text>
-      <Text>Get directions:</Text>
+      <Text style={[styles.text, { color: t.text}]}>Get directions:</Text>
 
       <View style={styles.buttons}>
         {Platform.OS === "ios" && (
@@ -98,15 +100,22 @@ export default function BenchCard({ bench, time }) {
 }
 
 const styles = StyleSheet.create({
+  container: { gap: 12, padding: 16 },
   map: {
-    width: "80%",
-    height: 300,
-    borderRadius: 12,
+    width: "100%",
+    height: 240,
+    borderRadius: 16,
   },
-  Text: {
-    margin: 10,
+  text: {
+    fontSize: 16,
+    lineHeight: 22,
+  },
+  heading: {
+    fontSize: 18,
+    fontWeight: "600",
+    marginTop: 8,
   },
   buttons: {
-    gap: 20,
+    gap: 12,
   },
 });
