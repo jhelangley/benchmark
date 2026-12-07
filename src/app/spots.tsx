@@ -1,6 +1,5 @@
 import { FlatList, StyleSheet } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { Stack } from "expo-router";
 import { useTheme } from "@/hooks/use-theme";
 import SpotCard from "@/components/Home/spot-card";
 import { mockSpots } from "@/data/mock-spots";

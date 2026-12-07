@@ -58,6 +58,8 @@ export default function SpotDetail() {
             <MapPreview source={spot.image} height={180} />
         </View>
         <View style={styles.amenities}>
+            <Text style={[styles.amenitiesTitle, { color: t.text }]}>Location:</Text>
+                <Text>{spot.name}</Text>
             <Text style={[styles.amenitiesTitle, { color: t.text }]}>Amenities:</Text>
           {spot.amenities.length === 0 ? (
             <Text style={{ color: t.mutedText }}>None listed</Text>
@@ -88,6 +90,7 @@ const styles = StyleSheet.create({
   row: { flexDirection: "row", gap: 16 },
   map: { flex: 3 },
   amenities: { flex: 2, gap: 4 },
+  location: { flex: 2, gap: 4 },
   amenitiesTitle: { fontSize: 16, fontWeight: "600" },
   buttons: { gap: 20 },
 });
