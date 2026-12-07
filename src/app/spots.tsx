@@ -10,7 +10,7 @@ export default function SpotsScreen() {
     const t = useTheme()
     const router = useRouter()
     return (
-        <SafeAreaView edges={["bottom"]} style={[styles.safe, { backgroundColor: t.background}]}>
+        <SafeAreaView style={[styles.safe, { backgroundColor: t.background}]}>
             <FlatList
                 contentInsetAdjustmentBehavior="automatic"
                 data={mockSpots}
