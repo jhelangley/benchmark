@@ -1,37 +1,50 @@
-// Stack is the foundation for navigating between different screens in an app.  
-import { Stack } from "expo-router";   
-import { AuthProvider, useAuth } from "@/auth-context";
+// Stack is the foundation for navigating between different screens in an app.
+import { AuthProvider, useAuth } from "@/context/auth-context";
+import { ProfileProvider } from "@/context/profile-context";
 import { useTheme } from "@/hooks/use-theme";
+import { Stack } from "expo-router";
 
 export default function RootLayout() {
-    return (
-      <AuthProvider>
+  return (
+    <AuthProvider>
+      <ProfileProvider>
         <RootNavigator />
-      </AuthProvider>
-    )
+      </ProfileProvider>
+    </AuthProvider>
+  );
 }
 
 function RootNavigator() {
-  const { signedIn } = useAuth()
-  const t = useTheme()
+  const { signedIn } = useAuth();
+  const t = useTheme();
 
   return (
-    <Stack 
-      screenOptions={{ 
-        headerShown: false, 
+    <Stack
+      screenOptions={{
+        headerShown: false,
         headerBackTitle: "Back",
         headerTintColor: t.text,
-        headerTitleStyle: { color: t.text},
-        }}
-      >
+        headerTitleStyle: { color: t.text },
+      }}
+    >
       <Stack.Protected guard={signedIn}>
         <Stack.Screen name="(tabs)" />
-        <Stack.Screen 
+        <Stack.Screen
           name="spots"
-          options={{ headerShown: true, title: "Popular Spots"}} />
-        <Stack.Screen 
+          options={{ headerShown: true, title: "Popular Spots" }}
+        />
+        <Stack.Screen
           name="spot/[id]"
-          options={{ headerShown: true, title: "Details"}} />
+          options={{ headerShown: true, title: "Details" }}
+        />
+        <Stack.Screen
+          name="settings"
+          options={{
+            headerShown: true,
+            title: "Edit Profile",
+            presentation: "modal",
+          }}
+        />
       </Stack.Protected>
 
       <Stack.Protected guard={!signedIn}>
@@ -39,6 +52,5 @@ function RootNavigator() {
         <Stack.Screen name="sign-up" />
       </Stack.Protected>
     </Stack>
-  )
+  );
 }
-
