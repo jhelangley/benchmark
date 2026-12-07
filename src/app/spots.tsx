@@ -1,6 +1,5 @@
 import { FlatList, StyleSheet } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { Stack } from "expo-router";
 import { useTheme } from "@/hooks/use-theme";
 import SpotCard from "@/components/Home/spot-card";
 import { mockSpots } from "@/data/mock-spots";
@@ -10,8 +9,7 @@ export default function SpotsScreen() {
     const t = useTheme()
     const router = useRouter()
     return (
-        <SafeAreaView edges={["bottom"]} style={[styles.safe, { backgroundColor: t.background}]}>
-            <Stack.Screen options={{ headerShown: true, title: "Popular Spots", headerTintColor: t.text, headerBackTitle: "Back"}} />
+        <SafeAreaView style={[styles.safe, { backgroundColor: t.background}]}>
             <FlatList
                 contentInsetAdjustmentBehavior="automatic"
                 data={mockSpots}

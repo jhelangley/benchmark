@@ -19,8 +19,8 @@
     "**/*.ts",
     "**/*.tsx",
     ".expo/types/**/*.ts",
-    "expo-env.d.ts"
-, "src/components/map/NativeMap.jsx"  ],
+    "expo-env.d.ts", 
+    "src/components/map/NativeMap.jsx", "src/components/BenchCard/BenchCard.jsx", "src/components/BenchCard/HourBlock.jsx", "src/components/BenchCard/ShadePrediction.jsx"  ],
   "exclude": [
     "node_modules",
     "example"

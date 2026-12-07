@@ -10,7 +10,10 @@ export const themes = {
     star: "#c99a00",
     pin: "#e53935",
     fill: "#D6EEDC",
-    navTint: "#8CC79F",
+    navTint: "#8CC79F", 
+    error: "#b00020",
+    button: "#2F7D4F",
+    buttonText: "#FFFFFF",
   },
   dark: {
     background: "#151718",
@@ -23,6 +26,9 @@ export const themes = {
     pin: "#ff6b66",
     fill: "#1F3A2B",
     navTint: "#8CC79F",
+    error: "#ff6b66",
+    button: "#3F9D68",
+    buttonText: "#FFFFFF",
   },
 };
 
