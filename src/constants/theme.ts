@@ -1,65 +1,35 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://unistyl.es/), etc.
- */
-
-import '@/global.css';
-
-import { Platform } from 'react-native';
-
-export const Colors = {
+//import { Platform } from 'react-native';
+export const themes = {
   light: {
-    text: '#000000',
-    background: '#ffffff',
-    backgroundElement: '#F0F0F3',
-    backgroundSelected: '#E0E1E6',
-    textSecondary: '#60646C',
+    background: "#ffffff",
+    surface: "#d9d9d9",
+    border: "#1a1a1a",
+    text: "#111111",
+    mutedText: "#555555",
+    tint: "#D6EEDC",
+    star: "#c99a00",
+    pin: "#e53935",
+    fill: "#D6EEDC",
+    navTint: "#8CC79F", 
+    error: "#b00020",
+    button: "#2F7D4F",
+    buttonText: "#FFFFFF",
   },
   dark: {
-    text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
+    background: "#151718",
+    surface: "#2a2d30",
+    border: "#8a8f94",
+    text: "#ecedee",
+    mutedText: "#9ba1a6",
+    tint: "#2B4A38",
+    star: "#f5c518",
+    pin: "#ff6b66",
+    fill: "#1F3A2B",
+    navTint: "#8CC79F",
+    error: "#ff6b66",
+    button: "#3F9D68",
+    buttonText: "#FFFFFF",
   },
-} as const;
+};
 
-export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
-
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: 'var(--font-display)',
-    serif: 'var(--font-serif)',
-    rounded: 'var(--font-rounded)',
-    mono: 'var(--font-mono)',
-  },
-});
-
-export const Spacing = {
-  half: 2,
-  one: 4,
-  two: 8,
-  three: 16,
-  four: 24,
-  five: 32,
-  six: 64,
-} as const;
-
-export const BottomTabInset = Platform.select({ ios: 50, android: 80 }) ?? 0;
-export const MaxContentWidth = 800;
+export type Theme = typeof themes.light;

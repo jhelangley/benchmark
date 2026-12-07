@@ -1,20 +1,51 @@
-# Welcome to your Expo app 👋
+# Welcome to Benchmark 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Benchmark** is an *intelligent outdoor seating recommendation mobile application* that rewards users for the time they spend away from their screen.
+
+Initially intended for 9-5 office workers in London, this app can be used by anyone looking for a bench to sit down and rest at. 
+
+Benchmark allows you to earn coins for the time that you spend screen-free, which are redeemable against other local businesses for discounts off your food and drink.
+
+The application combined geographical with environmental data, helping users to map their `local benches` and other amenities (such as `cafes`, `drinking water` facilities, and `toilets`) nearby. 
+You can also choose to sit in a sunny or a shaded bench, with a RAG AI-chatbot at your assistance to help suggest how far away these amenities are, and how long it will take you to walk there. 
+
+## Tech Stack
+
+- `React Native`
+- `Expo Go`
+- `TypeScript`
+- `JavaScript`
+- `Jest`
+- `Supabase`
+
 
 ## Get started
 
-1. Install dependencies
+### Prerequisites
+- Node.js
+- npm
+- Expo Go
 
-   ```bash
-   npm install
-   ```
+Installation
 
-2. Start the app
+Clone the repository:
 
-   ```bash
-   npx expo start
-   ```
+`git clone https://github.com/jhelangley/benchmark`
+
+Navigate into the project folder:
+
+`cd benchmark`
+
+Install the dependencies:
+
+`npm install`
+
+Start the development server:
+
+`npx expo start`
+
+Scan the QR code using Expo Go to open the app.
+
 
 In the output, you'll find options to open the app in a
 
@@ -54,3 +85,11 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+
+#### Contributors
+
+- James Langley
+- Ethan Cox
+- Kim Vu
+- Kateryna Lytovchenko

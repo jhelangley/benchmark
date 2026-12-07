@@ -2,12 +2,18 @@
 
 # dependencies
 node_modules/
+.env
 
 # Expo
 .expo/
 dist/
 web-build/
 expo-env.d.ts
+
+#Test coverage
+coverage/
+.coverage
+htmlcov/
 
 # Native
 .kotlin/
@@ -43,9 +49,11 @@ example
 /android
 .env
 
+
 # Python virtual environment
 venv/
 
 # Python cache
 __pycache__/
 *.pyc
+
