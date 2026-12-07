@@ -1,6 +1,7 @@
-import { View, Text, StyleSheet } from "react-native";
-import { Image, type ImageProps } from "expo-image";
+import { useProfile } from "@/context/profile-context";
 import { useTheme } from "@/hooks/use-theme";
+import { Image, type ImageProps } from "expo-image";
+import { StyleSheet, Text, View } from "react-native";
 
 type Props = {
   source?: ImageProps["source"];
@@ -9,15 +10,16 @@ type Props = {
 
 export default function ProfileAvatar({ source, size = 140 }: Props) {
   const t = useTheme();
+  const { name } = useProfile();
   const circle = { width: size, height: size, borderRadius: size / 2 };
 
   if (source) {
     return (
       <View style={styles.container}>
         <Image source={source} style={circle} contentFit="cover" />
-        <Text style={[styles.name, {color: t.text}]}>Ethan Cox</Text>
+        <Text style={[styles.name, { color: t.text }]}>{name}</Text>
       </View>
-    )
+    );
   }
 
   return (
