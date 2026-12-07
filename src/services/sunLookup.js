@@ -1,4 +1,4 @@
-import shadeData from '@/data/SHADE_DATA_WIDE.json';
+import shadeData from '../../data/SHADE_DATA_WIDE.json';
 
 
 const roundTimestampTo15 = date => {
