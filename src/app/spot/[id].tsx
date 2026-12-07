@@ -12,7 +12,6 @@ import { useTheme } from "@/hooks/use-theme";
 import SectionHeading from "@/components/Profile/section-heading";
 import MenuButton from "@/components/Profile/menu-button";
 import { getSpotById } from "@/data/mock-spots";
-import { StackScreen } from "expo-router/build/layouts/stack-utils/StackScreen.js";
 import MapPreview from "@/components/Home/map-preview";
 
 // The async handles opening external apps in the device.
@@ -54,17 +53,6 @@ export default function SpotDetail() {
       style={{ backgroundColor: t.background }}
       contentContainerStyle={styles.content}
     >
-      <Stack.Screen
-        options={{
-          headerShown: true,
-          title: spot.name,
-          headerStyle: { backgroundColor: t.surface },
-          headerTintColor: t.text,
-          headerTitleStyle: { color: t.text },
-          headerBackTitle: "Back"
-        }}
-      />
-
       <View style={styles.row}>
         <View style={styles.map}>
             <MapPreview source={spot.image} height={180} />

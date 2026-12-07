@@ -27,6 +27,7 @@ export default function SeeMoreCard({onPress}: Props) {
 
 const styles = StyleSheet.create({
   card: {
+    flex: 1, 
     width: 110,
     borderWidth: 1,
     borderRadius: 12,
