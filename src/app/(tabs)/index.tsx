@@ -1,5 +1,5 @@
 import { View, StyleSheet, ScrollView, Button, FlatList, } from "react-native";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { SafeAreaView } from "react-native-safe-area-context"; // safe view area keeps the screen content below the status bar
 
@@ -22,8 +22,9 @@ import { searchLocation } from "@/services/geocoding";
 import { getAmenities } from "@/services/getAmenities";
 import type { Region } from "react-native-maps";
 import BenchCard from "@/components/BenchCard/BenchCard";
+import * as Location from 'expo-location';
 
-type Location = {
+type Place = {
   name: string;
   address: string;
   latitude: number;
@@ -33,10 +34,10 @@ type Location = {
 export default function Index() {
   const [features, setFeatures] = useState(featuresData.features);
   const [time, setTime] = useState(new Date("2026-12-11T13:00:00Z"));
-
+  const [userLocation, setUserLocation] = useState <Location.LocationObject | null> (null)
   const t = useTheme();
   const [query, setQuery] = useState("");
-  const [locations, setLocations] = useState <Location[]> ([]);
+  const [locations, setLocations] = useState <Place[]> ([]);
   const [destination, setDestination] = useState <Region | null > (null);
   const [currentRegion, setCurrentRegion] = useState <Region | null > (null);
 
@@ -76,11 +77,31 @@ export default function Index() {
     await searchArea(currentRegion.latitude, currentRegion.longitude);
   }
   
-  /*return (
-    <SafeAreaView style={{ flex: 1 }}>
-    <BenchCard bench={testBench} time={time}/>
-    </SafeAreaView>
-  )*/
+  const getUserLocation = async () => {
+    const { status } = await Location.requestForegroundPermissionsAsync();
+    if (status !== 'granted') {
+      console.log('Permission to access location was denied');
+    }
+
+    let location = await Location.getCurrentPositionAsync({});
+    setUserLocation(location.coords);
+
+    const { latitude, longitude } = location.coords;
+
+    setDestination({
+      latitude, 
+      longitude, 
+      latitudeDelta: 0.01,
+      longitudeDelta: 0.01
+    })
+
+    await searchArea(latitude, longitude)
+
+  }
+
+  useEffect(() => {
+    getUserLocation();
+  }, [])
 
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>
@@ -125,6 +146,7 @@ export default function Index() {
             />
           )}
           ListFooterComponent={<SeeMoreCard onPress={() => router.push("/spots")}/>}
+          
         />
       </ScrollView>
     </SafeAreaView>

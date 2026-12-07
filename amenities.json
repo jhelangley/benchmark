@@ -1,0 +1,5972 @@
+[
+  {
+    "type": "Feature",
+    "id": "node/25534499",
+    "properties": {
+      "amenity": "toilets",
+      "fee": "yes",
+      "wheelchair": "designated",
+      "@id": "node/25534499"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1322444,
+        51.4946389
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/140681851",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housenumber": "16-18",
+      "addr:postcode": "SW1H 0AD",
+      "addr:street": "Palmer Street",
+      "amenity": "cafe",
+      "brand": "Starbucks",
+      "brand:wikidata": "Q37158",
+      "cuisine": "coffee_shop",
+      "fhrs:id": "428179",
+      "name": "Starbucks",
+      "official_name": "Starbucks Coffee",
+      "opening_hours": "Mo-Fr 06:00-19:00; Sa 09:00-17:00",
+      "takeaway": "yes",
+      "@id": "node/140681851"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1354995,
+        51.4989916
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/169436940",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "19-21",
+      "addr:postcode": "SW1E 5HS",
+      "addr:street": "Palace Street",
+      "amenity": "cafe",
+      "fhrs:confidence_management": "5",
+      "fhrs:hygiene": "5",
+      "fhrs:id": "413465",
+      "fhrs:local_authority_id": "01205/0019/0/004",
+      "fhrs:rating": "5",
+      "fhrs:structural": "5",
+      "name": "Buckingham Coffee Lounge",
+      "source:addr": "FSA Food Hygiene Ratings Database",
+      "source:postcode": "FSA Food Hygiene Ratings Database",
+      "@id": "node/169436940"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1412257,
+        51.4987752
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/271388952",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "2",
+      "addr:postcode": "SW1V 1RU",
+      "addr:street": "Warwick Way",
+      "amenity": "cafe",
+      "check_date": "2026-11-15",
+      "cuisine": "coffee_shop",
+      "name": "Fuckoffee",
+      "outdoor_seating": "yes",
+      "@id": "node/271388952"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1381212,
+        51.4925881
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/273217489",
+    "properties": {
+      "amenity": "cafe",
+      "name": "City Brunch",
+      "old_name": "XLNT",
+      "outdoor_seating": "yes",
+      "start_date": "2020-01",
+      "wheelchair": "limited",
+      "@id": "node/273217489"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1354705,
+        51.496539
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/273217510",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housenumber": "12",
+      "addr:postcode": "SW1P 1RZ",
+      "addr:street": "Artillery Row",
+      "amenity": "cafe",
+      "fhrs:id": "411329",
+      "name": "Cafe Nuvo",
+      "old_name": "Cafe Hamlet",
+      "opening_hours": "Mo-Fr 06:00-16:00; Sa 07:00-14:00",
+      "@id": "node/273217510"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1357931,
+        51.4964968
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/276757485",
+    "properties": {
+      "amenity": "cafe",
+      "name": "Treat's",
+      "@id": "node/276757485"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1444353,
+        51.4931224
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/292387300",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "34",
+      "addr:postcode": "SW1P 3BU",
+      "addr:street": "Great Smith Street",
+      "amenity": "cafe",
+      "fhrs:id": "1920934",
+      "name": "Wash House",
+      "source:addr": "FHRS Open Data",
+      "wheelchair": "yes",
+      "@id": "node/292387300"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1295433,
+        51.4973427
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/385560825",
+    "properties": {
+      "amenity": "cafe",
+      "name": "English Rose",
+      "@id": "node/385560825"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1444736,
+        51.4980972
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/385560831",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housenumber": "4",
+      "addr:postcode": "SW1E 5HY",
+      "addr:street": "Palace Street",
+      "amenity": "cafe",
+      "fhrs:id": "413463",
+      "name": "Le Signore",
+      "@id": "node/385560831"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1428822,
+        51.4990311
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/409920356",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/409920356"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1266552,
+        51.4901596
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/409920358",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/409920358"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1263085,
+        51.4905888
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/409920359",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "mapillary": "1407718756230046",
+      "survey:date": "2016-07-12",
+      "@id": "node/409920359"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1259657,
+        51.4909201
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/418799862",
+    "properties": {
+      "amenity": "cafe",
+      "name": "Pimlico BBQ and Cafe",
+      "@id": "node/418799862"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1352027,
+        51.4898192
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/544456208",
+    "properties": {
+      "addr:city": "London",
+      "addr:housename": "Portcullis House",
+      "addr:housenumber": "70",
+      "addr:postcode": "SW1A 2LW",
+      "addr:street": "Bridge Street",
+      "addr:unit": "Unit B",
+      "amenity": "cafe",
+      "brand": "Caffè Nero",
+      "brand:wikidata": "Q675808",
+      "check_date": "2025-08-27",
+      "cuisine": "coffee_shop",
+      "fhrs:id": "1045908",
+      "internet_access": "wlan",
+      "name": "Caffè Nero",
+      "name:fa": "کافه نرو",
+      "opening_hours": "Mo-Fr 06:00-21:30; Sa 07:00-21:30; Su 07:30-21:00",
+      "phone": "+44 20 7925 0781",
+      "source:addr": "FSA Food Hygiene Ratings Database",
+      "source:postcode": "FSA Food Hygiene Ratings Database",
+      "takeaway": "yes",
+      "website": "https://www.caffenero.com/uk/stores/portcullis-house",
+      "@id": "node/544456208"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1246162,
+        51.5011196
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/858321430",
+    "properties": {
+      "amenity": "cafe",
+      "brand": "Coffee Republic",
+      "brand:wikidata": "Q5140923",
+      "cuisine": "coffee_shop",
+      "name": "Coffee Republic",
+      "takeaway": "yes",
+      "wheelchair": "yes",
+      "@id": "node/858321430"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1353793,
+        51.496
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/878029964",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "53",
+      "addr:postcode": "SW1P 3DP",
+      "addr:street": "Marsham Street",
+      "amenity": "cafe",
+      "brand": "Caffè Nero",
+      "brand:wikidata": "Q675808",
+      "check_date": "2024-08-22",
+      "cuisine": "coffee_shop",
+      "fhrs:confidence_management": "5",
+      "fhrs:hygiene": "15",
+      "fhrs:id": "428096",
+      "fhrs:local_authority_id": "01404/0053/0/000",
+      "fhrs:rating": "2",
+      "fhrs:structural": "0",
+      "name": "Caffè Nero",
+      "opening_hours": "Mo-Fr 07:00-18:30; Sa 08:30-18:00; Su 08:30-17:30",
+      "source:addr": "FSA Food Hygiene Ratings Database",
+      "source:postcode": "FSA Food Hygiene Ratings Database",
+      "takeaway": "yes",
+      "toilets": "yes",
+      "toilets:wheelchair": "yes",
+      "website": "https://www.caffenero.com/uk/stores/marsham-st",
+      "wheelchair": "yes",
+      "@id": "node/878029964"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.129055,
+        51.495592
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1230966521",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housename": "Cardinal Walk",
+      "addr:housenumber": "3",
+      "addr:postcode": "SW1E 5JE",
+      "addr:street": "Cardinal Walk",
+      "amenity": "cafe",
+      "brand": "Costa",
+      "brand:wikidata": "Q608845",
+      "cuisine": "coffee_shop",
+      "fhrs:id": "428191",
+      "name": "Costa",
+      "opening_hours": "Mo-Fr 06:30-19:00; Su 07:30-18:00; Sa 06:30-20:00",
+      "phone": "+44 20 7828 5248",
+      "takeaway": "yes",
+      "website": "https://www.costa.co.uk/stores/cardinal-place-ldn",
+      "wheelchair": "no",
+      "@id": "node/1230966521"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1411462,
+        51.4970389
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1232048577",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "98",
+      "addr:postcode": "SW1W 0SS",
+      "addr:street": "Buckingham Palace Road",
+      "air_conditioning": "yes",
+      "amenity": "cafe",
+      "brand": "Starbucks",
+      "brand:wikidata": "Q37158",
+      "contact:phone": "+44 20 7259 0347",
+      "cuisine": "coffee_shop",
+      "fhrs:confidence_management": "0",
+      "fhrs:hygiene": "0",
+      "fhrs:id": "412689",
+      "fhrs:local_authority_id": "00915/0098/0/000",
+      "fhrs:rating": "5",
+      "fhrs:structural": "5",
+      "indoor_seating": "yes",
+      "internet_access": "wlan",
+      "name": "Starbucks",
+      "official_name": "Starbucks Coffee",
+      "opening_hours": "Mo-Fr 05:30-21:30; Sa,Su 06:00-21:00",
+      "outdoor_seating": "no",
+      "source:postcode": "FSA Food Hygiene Ratings Database",
+      "takeaway": "yes",
+      "website": "https://www.starbucks.com/store-locator/store/2508/victoria-buckingham-palace-r-98-buckingham-palace-road-london-eng-sw-1-w-0-ss-g",
+      "wheelchair": "limited",
+      "@id": "node/1232048577"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1468458,
+        51.494309
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1282224696",
+    "properties": {
+      "amenity": "cafe",
+      "name": "Art St Kitchen",
+      "wheelchair": "yes",
+      "@id": "node/1282224696"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1264375,
+        51.4931554
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1282224699",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2021-03-29",
+      "@id": "node/1282224699"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1281995,
+        51.4920125
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1283535053",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "no",
+      "@id": "node/1283535053"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1280061,
+        51.4891618
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1283535080",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "no",
+      "@id": "node/1283535080"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1280783,
+        51.4891013
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1284087009",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/1284087009"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1307509,
+        51.4889167
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1284087019",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/1284087019"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1301964,
+        51.4884843
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1284087025",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/1284087025"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1306497,
+        51.4888791
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1284087081",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/1284087081"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.130334,
+        51.4887205
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1284087093",
+    "properties": {
+      "amenity": "bench",
+      "check_date": "2021-04-18",
+      "@id": "node/1284087093"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1307009,
+        51.4888995
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1284087111",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/1284087111"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1303786,
+        51.4887256
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1284087148",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/1284087148"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1302963,
+        51.4887026
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1284087169",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/1284087169"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1302738,
+        51.48842
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1290647985",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housenumber": "11",
+      "addr:postcode": "SW1V 1JR",
+      "addr:street": "Terminus Place",
+      "amenity": "cafe",
+      "name": "Coffee Zone",
+      "@id": "node/1290647985"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1442815,
+        51.4962824
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1290647997",
+    "properties": {
+      "amenity": "cafe",
+      "cuisine": "coffee_shop",
+      "name": "MIX Espresso Bar",
+      "source": "survey",
+      "@id": "node/1290647997"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1415293,
+        51.4940226
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1290648053",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "330A",
+      "addr:postcode": "SW1V 1AA",
+      "addr:street": "Vauxhall Bridge Road",
+      "amenity": "cafe",
+      "fhrs:id": "414669",
+      "internet_access": "terminal",
+      "name": "Internet Café @ Victoria",
+      "source": "survey",
+      "source:addr": "FHRS Open Data",
+      "source:name": "survey",
+      "@id": "node/1290648053"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1422025,
+        51.4961503
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1420974934",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/1420974934"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1242497,
+        51.4978147
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1428315763",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housename": "Victoria Place",
+      "addr:housenumber": "115",
+      "addr:postcode": "SW1W 9SJ",
+      "addr:street": "Buckingham Palace Road",
+      "addr:unit": "UNIT R13",
+      "amenity": "cafe",
+      "brand": "Costa",
+      "brand:wikidata": "Q608845",
+      "cuisine": "coffee_shop",
+      "fhrs:id": "932341",
+      "indoor_seating": "yes",
+      "internet_access": "no",
+      "level": "2",
+      "name": "Costa",
+      "outdoor_seating": "no",
+      "seating": "indoor",
+      "smoking": "no",
+      "takeaway": "yes",
+      "wheelchair": "yes",
+      "@id": "node/1428315763"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.145685,
+        51.4946903
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1428315779",
+    "properties": {
+      "access": "yes",
+      "amenity": "toilets",
+      "changing_table": "yes",
+      "check_date": "2026-01-25",
+      "fee": "no",
+      "level": "0",
+      "source": "survey",
+      "toilets:disposal": "flush",
+      "toilets:handwashing": "yes",
+      "toilets:position": "seated",
+      "toilets:wheelchair": "yes",
+      "wheelchair": "yes",
+      "@id": "node/1428315779"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1450742,
+        51.4953797
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1504407938",
+    "properties": {
+      "amenity": "drinking_water",
+      "fountain": "bubbler",
+      "maintenance": "ok",
+      "wheelchair": "yes",
+      "wheelchair:description": "Besides asphalt path, \"drinking fountain and basin\" type with push button tap.",
+      "@id": "node/1504407938"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1359286,
+        51.5032412
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1794807078",
+    "properties": {
+      "amenity": "cafe",
+      "name": "Terravision/Terracafé",
+      "office": "travel_agent",
+      "source": "Survey",
+      "@id": "node/1794807078"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1466066,
+        51.4932497
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1794930255",
+    "properties": {
+      "addr:city": "London",
+      "addr:street": "Colonnade Walk",
+      "addr:unit": "4",
+      "amenity": "cafe",
+      "name": "Grand Café",
+      "@id": "node/1794930255"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1464652,
+        51.4938345
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1937398220",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "4",
+      "addr:street": "Millbank",
+      "amenity": "cafe",
+      "cuisine": "sandwich",
+      "drive_in": "no",
+      "microbrewery": "no",
+      "name": "Crussh Bar",
+      "smoking": "no",
+      "website": "https://crussh.com/",
+      "wheelchair": "yes",
+      "@id": "node/1937398220"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.126169,
+        51.496677
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1968744125",
+    "properties": {
+      "amenity": "toilets",
+      "description": "Fee is 50p or 1 euro, coin operated turnstile, though turnstile isn't secure and no attendant is present at some times of day. Below street level - access from steps near river or steps to underground.",
+      "name": "CityLoos",
+      "payment:american_express": "no",
+      "payment:coins": "yes",
+      "payment:mastercard": "no",
+      "payment:visa": "no",
+      "source": "survey",
+      "@id": "node/1968744125"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1238053,
+        51.5013275
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/1987144890",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "41",
+      "addr:postcode": "SW1P 2AA",
+      "addr:street": "Horseferry Road",
+      "addr:unit": "18",
+      "amenity": "cafe",
+      "check_date": "2023-06-28",
+      "drive_through": "no",
+      "fhrs:id": "1402102",
+      "level": "0",
+      "name": "Ravello",
+      "opening_hours": "Mo-Th 06:30-17:00; Fr 06:30-16:30",
+      "source": "survey",
+      "source:addr": "FHRS Open Data",
+      "start_date": "1982",
+      "takeaway": "yes",
+      "wheelchair": "yes",
+      "@id": "node/1987144890"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1306765,
+        51.494712
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/2138932132",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "amenity": "cafe",
+      "name": "Snax",
+      "source": "photograph",
+      "@id": "node/2138932132"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1340004,
+        51.4983969
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/2324256237",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "no",
+      "check_date": "2024-03-17",
+      "fixme": "resurvey",
+      "note": "3 benches",
+      "@id": "node/2324256237"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1341984,
+        51.4979233
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/2414012810",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "11A",
+      "addr:postcode": "SW1H 9LH",
+      "addr:street": "Tothill Street",
+      "amenity": "cafe",
+      "fhrs:confidence_management": "10",
+      "fhrs:hygiene": "5",
+      "fhrs:id": "411201",
+      "fhrs:local_authority_id": "00262/2003/2/000",
+      "fhrs:rating": "3",
+      "fhrs:structural": "10",
+      "name": "Café Fresco",
+      "opening_hours": "Mo-Fr 06:00-18:00; Sa,Su 07:00-16:00",
+      "source:addr": "FSA Food Hygiene Ratings Database",
+      "source:postcode": "FSA Food Hygiene Ratings Database",
+      "@id": "node/2414012810"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1309482,
+        51.4996087
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/2414012815",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "17",
+      "addr:postcode": "SW1H 0AZ",
+      "addr:street": "Broadway",
+      "amenity": "cafe",
+      "brand": "Starbucks",
+      "brand:wikidata": "Q37158",
+      "check_date": "2026-06-08",
+      "cuisine": "coffee_shop",
+      "fhrs:id": "1338942",
+      "name": "Starbucks",
+      "official_name": "Starbucks Coffee",
+      "source": "extrapolation",
+      "takeaway": "yes",
+      "@id": "node/2414012815"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.13356,
+        51.4990829
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/2466428731",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:postcode": "SW1W 9SJ",
+      "addr:street": "Victoria Place",
+      "amenity": "cafe",
+      "brand": "Caffè Nero",
+      "brand:wikidata": "Q675808",
+      "check_date": "2026-01-25",
+      "check_date:opening_hours": "2024-08-22",
+      "cuisine": "coffee_shop",
+      "diet:vegetarian": "yes",
+      "fhrs:id": "1698394",
+      "indoor_seating": "no",
+      "level": "0",
+      "name": "Nero Express",
+      "opening_hours": "Mo-We 05:30-23:00; Th-Fr 05:30-24:00; Sa 05:30-00:30; Su 05:30-23:00",
+      "outdoor_seating": "no",
+      "phone": "+44 7826 931050",
+      "seating": "indoor",
+      "takeaway": "only",
+      "website": "https://www.caffenero.com/uk/stores/victoria-central",
+      "@id": "node/2466428731"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1442373,
+        51.4952187
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/2497930235",
+    "properties": {
+      "access": "yes",
+      "amenity": "toilets",
+      "charge": "0.30 GBP",
+      "check_date": "2026-10-11",
+      "fee": "yes",
+      "wheelchair": "no",
+      "@id": "node/2497930235"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1431464,
+        51.4947617
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/2497930244",
+    "properties": {
+      "addr:city": "London",
+      "addr:postcode": "SW1V 1JT",
+      "addr:street": "Terminus Place",
+      "addr:unit": "Unit 3b",
+      "amenity": "cafe",
+      "brand": "Starbucks",
+      "brand:wikidata": "Q37158",
+      "check_date": "2023-06-28",
+      "cuisine": "coffee_shop",
+      "fhrs:id": "428007",
+      "indoor_seating": "yes",
+      "name": "Starbucks",
+      "official_name": "Starbucks Coffee",
+      "outdoor_seating": "no",
+      "takeaway": "yes",
+      "website": "https://www.starbucks.com/store-locator/store/92305/london-victoria-stn-platform-victoria-station-platform-2-unit-3-b-15-victoria-s",
+      "@id": "node/2497930244"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1431075,
+        51.4949073
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/2835454201",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "34",
+      "addr:street": "Moreton Street",
+      "amenity": "cafe",
+      "name": "The Little Bread Pedlar",
+      "wheelchair": "yes",
+      "@id": "node/2835454201"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1366355,
+        51.4891792
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/2939380836",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "80",
+      "addr:postcode": "SW1E 6PD",
+      "addr:street": "Buckingham Gate",
+      "amenity": "cafe",
+      "name": "Happy Hatty",
+      "@id": "node/2939380836"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.138098,
+        51.499176
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3079331445",
+    "properties": {
+      "amenity": "drinking_water",
+      "bottle": "yes",
+      "fountain": "bottle_refill",
+      "survey:date": "2023-04-21",
+      "@id": "node/3079331445"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1341682,
+        51.4979657
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3186425172",
+    "properties": {
+      "addr:city": "London",
+      "addr:housename": "Lambeth Pier",
+      "addr:postcode": "SE1 7SG",
+      "addr:street": "Albert Embankment",
+      "amenity": "cafe",
+      "check_date": "2025-07-08",
+      "check_date:diet:vegan": "2025-07-08",
+      "check_date:diet:vegetarian": "2025-07-08",
+      "check_date:opening_hours": "2023-01-28",
+      "diet:vegan": "no",
+      "diet:vegetarian": "yes",
+      "fhrs:id": "294457",
+      "indoor_seating": "yes",
+      "name": "Riverside Cafe",
+      "opening_hours:signed": "no",
+      "outdoor_seating": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "source:addr": "FHRS Open Data",
+      "@id": "node/3186425172"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1212294,
+        51.4950281
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3224182244",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "1",
+      "addr:postcode": "SW1P 1WG",
+      "addr:street": "Howick Place",
+      "amenity": "cafe",
+      "fhrs:id": "772596",
+      "name": "Iris & June",
+      "outdoor_seating": "no",
+      "website": "http://www.irisandjune.com/",
+      "wheelchair": "yes",
+      "@id": "node/3224182244"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1360237,
+        51.4967767
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3284666494",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2025-03-20",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/3284666494"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1456387,
+        51.4965951
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3284666495",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2025-03-20",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/3284666495"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1455465,
+        51.4966119
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3284666496",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2025-03-20",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/3284666496"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1456175,
+        51.4966745
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3284666497",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2025-03-20",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/3284666497"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.145732,
+        51.4966893
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3284666498",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2025-03-20",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/3284666498"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1456884,
+        51.496737
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3457361810",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housenumber": "83",
+      "addr:postcode": "SW1E 6PD",
+      "addr:street": "Buckingham Gate",
+      "amenity": "cafe",
+      "fhrs:id": "412672",
+      "name": "Crumpets",
+      "opening_hours": "Mo-Fr 07:00-16:00",
+      "@id": "node/3457361810"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1382016,
+        51.4991875
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3457361812",
+    "properties": {
+      "amenity": "cafe",
+      "cuisine": "coffee_shop",
+      "name": "Alma",
+      "website": "https://www.almacafe.co.uk",
+      "@id": "node/3457361812"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.137895,
+        51.4991994
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3631210990",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "189",
+      "addr:postcode": "SW1E 5NE",
+      "addr:street": "Victoria Street",
+      "amenity": "cafe",
+      "brand": "Black Sheep Coffee",
+      "brand:wikidata": "Q109745011",
+      "cuisine": "coffee_shop",
+      "fhrs:id": "1090345",
+      "name": "Black Sheep Coffee",
+      "takeaway": "yes",
+      "website": "https://blacksheepcoffee.co.uk/blogs/locations/victoria-station",
+      "@id": "node/3631210990"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.14368,
+        51.4965155
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3688619643",
+    "properties": {
+      "air_conditioning": "yes",
+      "amenity": "cafe",
+      "brand": "Starbucks",
+      "brand:wikidata": "Q37158",
+      "check_date": "2025-03-20",
+      "cuisine": "coffee_shop",
+      "level": "0",
+      "name": "Starbucks",
+      "official_name": "Starbucks Coffee",
+      "outdoor_seating": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "smoking": "outside",
+      "source": "survey",
+      "takeaway": "yes",
+      "website": "https://www.starbucks.com/store-locator/store/113879/london-victoria-stn-victoria-victoria-station-frontage-unit-38-15-victoria-st-l",
+      "@id": "node/3688619643"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1446922,
+        51.4958566
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3703392399",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/3703392399"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.144285,
+        51.4934219
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3750549721",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/3750549721"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.134613,
+        51.4877579
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/3783410340",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/3783410340"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1391387,
+        51.5016614
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/4278671706",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housename": "55 Broadway",
+      "addr:postcode": "SW1H 0BB",
+      "amenity": "cafe",
+      "check_date": "2026-06-15",
+      "name": "Caffe Grana",
+      "opening_hours": "Mo-Fr 07:30-19:00; Sa-Su 08:30-18:00",
+      "phone": "+44 20 7233 1201",
+      "@id": "node/4278671706"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1337101,
+        51.4994525
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/4308455491",
+    "properties": {
+      "addr:city": "London",
+      "addr:housename": "Victoria Place",
+      "addr:housenumber": "115",
+      "addr:postcode": "SW1W 9SJ",
+      "addr:street": "Buckingham Palace Road",
+      "addr:unit": "SU47",
+      "amenity": "cafe",
+      "brand": "Caffè Nero",
+      "brand:wikidata": "Q675808",
+      "check_date": "2024-08-22",
+      "check_date:opening_hours": "2024-08-22",
+      "cuisine": "coffee_shop",
+      "fhrs:id": "618929",
+      "name": "Caffè Nero",
+      "opening_hours": "Mo-Fr 06:30-20:00; Sa-Su 06:30-19:00",
+      "source:addr": "FHRS Open Data",
+      "takeaway": "yes",
+      "website": "https://www.caffenero.com/uk/stores/buckingham-palace-rd",
+      "wheelchair": "yes",
+      "@id": "node/4308455491"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1460369,
+        51.4943579
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/4411107895",
+    "properties": {
+      "addr:city": "London",
+      "addr:street": "Great Peter Street",
+      "amenity": "cafe",
+      "cuisine": "coffee_shop",
+      "internet_access": "no",
+      "name": "Rag & Bone Coffee Co.",
+      "outdoor_seating": "yes",
+      "wheelchair": "yes",
+      "@id": "node/4411107895"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1308181,
+        51.4969272
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/4474224992",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housename": "Premier House",
+      "addr:housenumber": "10",
+      "addr:postcode": "SW1P 1SB",
+      "addr:street": "Greycoat Place",
+      "addr:unit": "2",
+      "amenity": "cafe",
+      "fhrs:id": "413808",
+      "name": "Cafe Fresco",
+      "@id": "node/4474224992"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1347428,
+        51.4964172
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/4549305942",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "48",
+      "addr:postcode": "SW1P 2AF",
+      "addr:street": "Horseferry Road",
+      "amenity": "cafe",
+      "fhrs:id": "414430",
+      "name": "Gianni's",
+      "@id": "node/4549305942"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1272436,
+        51.4949689
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/4552178626",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "18",
+      "addr:postcode": "SW1P 1PG",
+      "addr:street": "Greencoat Row",
+      "amenity": "cafe",
+      "contact:facebook": "https://www.facebook.com/casaMariaCafe",
+      "cuisine": "italian",
+      "name": "Casa María",
+      "@id": "node/4552178626"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1368326,
+        51.4955289
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/4987188987",
+    "properties": {
+      "addr:city": "London",
+      "addr:housename": "Westminster Underground Station Platform 1",
+      "addr:postcode": "SW1A 2JR",
+      "amenity": "cafe",
+      "brand": "Costa",
+      "brand:wikidata": "Q608845",
+      "cuisine": "coffee_shop",
+      "description": "This Costa Pronto branch is located at Westminster Underground Station Westbound Platform 1.",
+      "fhrs:id": "938969",
+      "layer": "-2",
+      "name": "Costa",
+      "opening_hours": "Mo-Fr 06:00-22:00; Sa 07:00-21:00; Su 08:30-20:00",
+      "smoking": "no",
+      "takeaway": "yes",
+      "@id": "node/4987188987"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1247688,
+        51.5013084
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/5197677087",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "139",
+      "addr:postcode": "SW1E 6RD",
+      "addr:street": "Victoria Street",
+      "amenity": "cafe",
+      "branch": "Di Mama",
+      "brand": "CoCo",
+      "brand:wikidata": "Q65084369",
+      "check_date": "2024-09-04",
+      "cuisine": "bubble_tea",
+      "fhrs:id": "960392",
+      "name": "CoCo Fresh Tea & Juice",
+      "short_name": "CoCo",
+      "source:addr": "FHRS Open Data",
+      "takeaway": "yes",
+      "@id": "node/5197677087"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1389649,
+        51.4969039
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/5205813438",
+    "properties": {
+      "amenity": "cafe",
+      "brand": "Joe & The Juice",
+      "brand:wikidata": "Q26221514",
+      "check_date": "2024-09-04",
+      "cuisine": "coffee_shop",
+      "name": "Joe & The Juice",
+      "takeaway": "yes",
+      "@id": "node/5205813438"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1386029,
+        51.4972579
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/5211746464",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housenumber": "13A",
+      "addr:postcode": "SW1W 0QP",
+      "addr:street": "Buckingham Palace Road",
+      "amenity": "cafe",
+      "fhrs:id": "412676",
+      "name": "Palace Restaurant",
+      "@id": "node/5211746464"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1431272,
+        51.4989396
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/5213654227",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housenumber": "10",
+      "addr:postcode": "SW1E 5DJ",
+      "addr:street": "Sir Simon Milton Square",
+      "amenity": "cafe",
+      "bar": "yes",
+      "brand": "Notes",
+      "brand:wikidata": "Q111656694",
+      "check_date": "2024-03-09",
+      "cuisine": "coffee_shop",
+      "fhrs:id": "1223909",
+      "name": "Notes",
+      "payment:american_express": "yes",
+      "payment:cash": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "payment:visa_debit": "yes",
+      "takeaway": "yes",
+      "toilets": "yes",
+      "toilets:access": "yes",
+      "@id": "node/5213654227"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.143354,
+        51.4976701
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/5221528784",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housenumber": "4A",
+      "addr:postcode": "SW1W 0LJ",
+      "addr:street": "Lower Belgrave Street",
+      "amenity": "cafe",
+      "check_date": "2026-02-21",
+      "fhrs:id": "699190",
+      "name": "food filosophy",
+      "@id": "node/5221528784"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1472199,
+        51.4962643
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/5271208185",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "16",
+      "addr:street": "Eccleston Street",
+      "amenity": "cafe",
+      "name": "Green Cafe",
+      "opening_hours": "Mo-Fr 07:00-15:30; Sa 08:30-14:30",
+      "@id": "node/5271208185"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1479811,
+        51.4946095
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/5337176744",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:floor": "0",
+      "addr:housename": "Wellington House",
+      "addr:housenumber": "70",
+      "addr:postcode": "SW1E 6AL",
+      "addr:street": "Buckingham Gate",
+      "amenity": "cafe",
+      "fhrs:id": "576400",
+      "internet_access": "yes",
+      "level": "0",
+      "name": "The Royal Quarter Cafe",
+      "@id": "node/5337176744"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1384479,
+        51.4992608
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/5888646485",
+    "properties": {
+      "amenity": "drinking_water",
+      "fountain": "bubbler",
+      "@id": "node/5888646485"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1247414,
+        51.4954012
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/5893252477",
+    "properties": {
+      "amenity": "cafe",
+      "description": "Café inside the Cave",
+      "name": "The Wagon",
+      "opening_hours": "Th-Sa 11:00-18:00; Su 12:00-16:00",
+      "@id": "node/5893252477"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.135498,
+        51.4899864
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/5932074585",
+    "properties": {
+      "access": "permissive",
+      "amenity": "drinking_water",
+      "bottle": "yes",
+      "check_date": "2023-04-29",
+      "fee": "no",
+      "fountain": "bubbler",
+      "indoor": "yes",
+      "operator": "Network Rail",
+      "wheelchair": "yes",
+      "@id": "node/5932074585"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1444183,
+        51.495353
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023187",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6209023187"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.137228,
+        51.500698
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023188",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6209023188"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1363874,
+        51.5007853
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023189",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6209023189"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1354725,
+        51.5008774
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023190",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6209023190"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1347922,
+        51.5009499
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023191",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6209023191"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1342441,
+        51.5010045
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023205",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6209023205"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.133167,
+        51.5031697
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023206",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6209023206"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1331039,
+        51.5031748
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023208",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/6209023208"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1328064,
+        51.5032077
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023209",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/6209023209"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1327733,
+        51.5032169
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023210",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/6209023210"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1327082,
+        51.50323
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023211",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/6209023211"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1326053,
+        51.5032577
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023212",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/6209023212"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1325093,
+        51.5032866
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023213",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6209023213"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1322123,
+        51.5034047
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023214",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6209023214"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1321795,
+        51.5034206
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023217",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/6209023217"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1317582,
+        51.5036821
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023218",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/6209023218"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1317129,
+        51.5037108
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023219",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/6209023219"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1316779,
+        51.5037366
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023220",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/6209023220"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1316402,
+        51.5037677
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023221",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/6209023221"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1315861,
+        51.5038281
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023222",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/6209023222"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1315514,
+        51.5038677
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023223",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/6209023223"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1315404,
+        51.5038914
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6209023224",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2026-10-15",
+      "@id": "node/6209023224"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1315175,
+        51.503928
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6575304044",
+    "properties": {
+      "addr:city": "London",
+      "addr:housename": "22, Cardinal Place",
+      "addr:housenumber": "6",
+      "addr:postcode": "SW1E 5JH",
+      "addr:street": "Cathedral Walk",
+      "amenity": "cafe",
+      "cuisine": "cake",
+      "fhrs:id": "772807",
+      "internet_access": "wlan",
+      "internet_access:fee": "no",
+      "name": "Coffee Geek and Friends",
+      "opening_hours": "Mo-Fr 07:00-17:00; Sa 09:00-17:00; Su 09:00-16:00",
+      "outdoor_seating": "yes",
+      "phone": "+44 20 3417 3600",
+      "website": "http://cgafcafe.co.uk/coffee",
+      "@id": "node/6575304044"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1414533,
+        51.4977118
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6746990790",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6746990790"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1446777,
+        51.503237
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6746990791",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6746990791"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1426639,
+        51.5026902
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6747001692",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "openbenches:id": "38490",
+      "@id": "node/6747001692"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1451637,
+        51.5031493
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6747001693",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6747001693"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1427854,
+        51.5026334
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6761981988",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "no",
+      "@id": "node/6761981988"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1453411,
+        51.4966459
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6761981989",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/6761981989"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1346775,
+        51.4982341
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6762007385",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6762007385"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1453937,
+        51.49666
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6762007485",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6762007485"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1454326,
+        51.4966073
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6762007486",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6762007486"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1453815,
+        51.4964518
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6762007488",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "check_date": "2024-08-16",
+      "material": "wood",
+      "@id": "node/6762007488"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1209035,
+        51.4959831
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6762007489",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "check_date": "2024-08-16",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/6762007489"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.120941,
+        51.4958211
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6762007585",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6762007585"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.145416,
+        51.4964208
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6762007587",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/6762007587"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1341908,
+        51.4982282
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6762007685",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/6762007685"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.134431,
+        51.4982305
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6795663397",
+    "properties": {
+      "amenity": "cafe",
+      "name": "Colicci",
+      "@id": "node/6795663397"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1380114,
+        51.5010712
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6795663398",
+    "properties": {
+      "access:conditional": "no @ age>18",
+      "amenity": "toilets",
+      "child": "only",
+      "description": "Girls & Boys Toilets (No adults)",
+      "fee": "no",
+      "female": "yes",
+      "male": "yes",
+      "supervised": "yes",
+      "wheelchair": "no",
+      "@id": "node/6795663398"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1381521,
+        51.5012221
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6795663399",
+    "properties": {
+      "amenity": "drinking_water",
+      "fountain": "bubbler",
+      "@id": "node/6795663399"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1381404,
+        51.5012055
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6877559413",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/6877559413"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1494366,
+        51.4968818
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6877583859",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "colour": "brown",
+      "direction": "240",
+      "@id": "node/6877583859"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1484295,
+        51.4998384
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6898227292",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "no",
+      "check_date": "2026-10-31",
+      "@id": "node/6898227292"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1285589,
+        51.490856
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6898227294",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6898227294"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1290445,
+        51.491242
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6898227295",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6898227295"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1292889,
+        51.4913122
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6898227296",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6898227296"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1290151,
+        51.4916509
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6898227297",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6898227297"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.128738,
+        51.4916025
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6898227301",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/6898227301"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1268925,
+        51.4940703
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6898244687",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "material": "wood",
+      "@id": "node/6898244687"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1313156,
+        51.4909759
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/6898244689",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "no",
+      "check_date": "2026-10-31",
+      "@id": "node/6898244689"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1286546,
+        51.4908911
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/7099985595",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "material": "wood",
+      "@id": "node/7099985595"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.137533,
+        51.4971444
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/7165083279",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/7165083279"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1249481,
+        51.4928566
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/7169296537",
+    "properties": {
+      "addr:city": "London",
+      "addr:housename": "London Victoria railway station",
+      "amenity": "cafe",
+      "brand": "Caffè Nero",
+      "brand:wikidata": "Q675808",
+      "check_date": "2024-08-22",
+      "check_date:opening_hours": "2024-08-22",
+      "cuisine": "coffee_shop",
+      "description": "This coffee shop is only a hatch and has the name \"Nero Express Espresso Bar\" and is inside the ticket barriers for Platforms 15-19.",
+      "name": "Nero Express",
+      "opening_hours": "Mo-Su 07:00-15:00",
+      "phone": "+44 7826 931050",
+      "takeaway": "yes",
+      "website": "https://www.caffenero.com/uk/stores/victoria-platform-18",
+      "@id": "node/7169296537"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.146182,
+        51.4937835
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/7249858507",
+    "properties": {
+      "access": "yes",
+      "amenity": "toilets",
+      "changing_table": "yes",
+      "description": "Cathedral Toilets",
+      "fee": "no",
+      "toilets:disposal": "flush",
+      "unisex": "yes",
+      "wheelchair": "yes",
+      "@id": "node/7249858507"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1395094,
+        51.4954923
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/7312222265",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "material": "wood",
+      "@id": "node/7312222265"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1312544,
+        51.4910629
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/7312222266",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "material": "wood",
+      "@id": "node/7312222266"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1312765,
+        51.4910922
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/7312222267",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "material": "wood",
+      "@id": "node/7312222267"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1312417,
+        51.4911711
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/8684626523",
+    "properties": {
+      "access": "yes",
+      "amenity": "toilets",
+      "toilets:disposal": "flush",
+      "unisex": "yes",
+      "wheelchair": "no",
+      "@id": "node/8684626523"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1356559,
+        51.4889
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/8940798146",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housenumber": "8A",
+      "addr:postcode": "SW1P 1RZ",
+      "addr:street": "Artillery Row",
+      "amenity": "cafe",
+      "contact:email": "cafevictorialtd@gmail.com",
+      "contact:phone": "+44 20 7828 2168",
+      "fhrs:id": "1382104",
+      "name": "Cafe Victoria",
+      "opening_hours": "Mo-Fr 08:00-17:00",
+      "@id": "node/8940798146"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1358078,
+        51.4966646
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/9082507480",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "324",
+      "addr:street": "Vauxhall Bridge Road",
+      "amenity": "cafe",
+      "cuisine": "coffee_shop",
+      "indoor_seating": "yes",
+      "name": "Coffee Addict",
+      "outdoor_seating": "yes",
+      "@id": "node/9082507480"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1421305,
+        51.4960196
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/9121252098",
+    "properties": {
+      "amenity": "toilets",
+      "check_date": "2026-06-08",
+      "fee": "no",
+      "male": "yes",
+      "@id": "node/9121252098"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1322273,
+        51.4947635
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/9249458766",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/9249458766"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1331437,
+        51.4891262
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/9813228579",
+    "properties": {
+      "amenity": "cafe",
+      "brand": "Caffè Nero",
+      "brand:wikidata": "Q675808",
+      "check_date": "2026-09-24",
+      "check_date:opening_hours": "2024-08-22",
+      "cuisine": "coffee_shop",
+      "diet:vegetarian": "yes",
+      "indoor_seating": "no",
+      "level": "0",
+      "name": "Nero Express",
+      "opening_hours": "Mo-Su 05:30-23:00",
+      "outdoor_seating": "no",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "phone": "+44 20 7630 0623",
+      "takeaway": "only",
+      "website": "https://www.caffenero.com/uk/stores/victoria-east",
+      "wheelchair": "yes",
+      "@id": "node/9813228579"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1439542,
+        51.4954092
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/9813228589",
+    "properties": {
+      "amenity": "cafe",
+      "indoor_seating": "no",
+      "level": "0",
+      "name": "Heidi",
+      "outdoor_seating": "no",
+      "takeaway": "only",
+      "@id": "node/9813228589"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.143411,
+        51.4952518
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/9963703317",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/9963703317"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1353993,
+        51.5019173
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/9963703318",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/9963703318"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1354669,
+        51.5019099
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/10073098880",
+    "properties": {
+      "amenity": "cafe",
+      "name": "Chelsea Café",
+      "opening_hours": "Mo-Fr 09:00-15:30",
+      "outdoor_seating": "yes",
+      "@id": "node/10073098880"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1293287,
+        51.4903353
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/10120446617",
+    "properties": {
+      "amenity": "cafe",
+      "name": "DDk’s caffe",
+      "@id": "node/10120446617"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1403677,
+        51.4921295
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/10542023223",
+    "properties": {
+      "amenity": "cafe",
+      "check_date": "2026-02-18",
+      "cuisine": "sandwich",
+      "diet:vegan": "yes",
+      "diet:vegetarian": "yes",
+      "indoor_seating": "yes",
+      "level": "0",
+      "name": "Soul + Grain",
+      "outdoor_seating": "no",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "smoking": "no",
+      "source": "survey",
+      "takeaway": "yes",
+      "wheelchair": "limited",
+      "@id": "node/10542023223"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1432168,
+        51.4954862
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/10611532849",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "no",
+      "@id": "node/10611532849"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1246409,
+        51.497663
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/10611532850",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "no",
+      "@id": "node/10611532850"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1249856,
+        51.4976797
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/10741365394",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/10741365394"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1389168,
+        51.5034914
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/10741365395",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/10741365395"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1387096,
+        51.503565
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/10843962693",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/10843962693"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.126475,
+        51.4985902
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/10843962694",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/10843962694"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1262915,
+        51.4983389
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/10844041030",
+    "properties": {
+      "amenity": "cafe",
+      "cuisine": "coffee_shop",
+      "level": "0",
+      "name": "Jewel Tower Cafe",
+      "takeaway": "yes",
+      "toilets": "no",
+      "wheelchair": "yes",
+      "@id": "node/10844041030"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1263963,
+        51.4984628
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/11015008105",
+    "properties": {
+      "amenity": "drinking_water",
+      "bottle": "yes",
+      "check_date": "2023-09-04",
+      "fee": "no",
+      "fountain": "bubbler",
+      "@id": "node/11015008105"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1488718,
+        51.4938594
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/11103203102",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/11103203102"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1370002,
+        51.4975318
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/11191501638",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/11191501638"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1468894,
+        51.4977426
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/11191501737",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/11191501737"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1469933,
+        51.4978686
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/11343081253",
+    "properties": {
+      "addr:city": "London",
+      "addr:housename": "Tate Britain",
+      "addr:postcode": "SW1P 4RG",
+      "addr:street": "Millbank",
+      "amenity": "cafe",
+      "check_date": "2026-03-24",
+      "level": "-1",
+      "name": "Djanogly Café",
+      "website": "https://www.tate.org.uk/visit/tate-britain/djanogly-cafe",
+      "wikimedia_commons": "Category:Djanogly Café, Tate Britain",
+      "@id": "node/11343081253"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1269625,
+        51.4911698
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/11343081254",
+    "properties": {
+      "amenity": "toilets",
+      "check_date": "2023-11-11",
+      "fee": "no",
+      "level": "-1",
+      "wheelchair": "yes",
+      "@id": "node/11343081254"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1276252,
+        51.4910161
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/11582368035",
+    "properties": {
+      "amenity": "cafe",
+      "brand": "Change Please",
+      "brand:wikidata": "Q111964713",
+      "check_date": "2026-02-21",
+      "cuisine": "coffee_shop",
+      "level": "0",
+      "name": "Change Please",
+      "payment:cash": "yes",
+      "payment:credit_cards": "yes",
+      "payment:debit_cards": "yes",
+      "takeaway": "yes",
+      "wheelchair": "yes",
+      "@id": "node/11582368035"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1405971,
+        51.4969389
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/11664110171",
+    "properties": {
+      "addr:city": "London",
+      "addr:postcode": "SW1H 9NH",
+      "addr:street": "Storey's Gate",
+      "amenity": "cafe",
+      "internet_access": "wlan",
+      "name": "Wesley’s Café",
+      "website": "https://www.c-h-w.com/wesleys-cafe",
+      "@id": "node/11664110171"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.129672,
+        51.4998209
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12073086975",
+    "properties": {
+      "amenity": "cafe",
+      "name": "Stullen",
+      "opening_hours": "Mo-Fr 07:00-17:00;Sa-Su 08:00-17:00",
+      "@id": "node/12073086975"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1478447,
+        51.4943563
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12073086979",
+    "properties": {
+      "amenity": "cafe",
+      "brand": "Joe & The Juice",
+      "brand:wikidata": "Q26221514",
+      "cuisine": "coffee_shop",
+      "name": "Joe & The Juice",
+      "takeaway": "yes",
+      "@id": "node/12073086979"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1470179,
+        51.4941129
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12103116883",
+    "properties": {
+      "amenity": "toilets",
+      "opening_hours": "Mo-Fr 09:00-17:00",
+      "wheelchair": "yes",
+      "@id": "node/12103116883"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.141299,
+        51.4977096
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12165022370",
+    "properties": {
+      "amenity": "cafe",
+      "level": "0",
+      "name": "Cafe by Benugo",
+      "wheelchair": "yes",
+      "@id": "node/12165022370"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1323284,
+        51.489309
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12180264102",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "outdoor_seating": "no",
+      "@id": "node/12180264102"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.130999,
+        51.5021387
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12180315901",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "outdoor_seating": "no",
+      "@id": "node/12180315901"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1314404,
+        51.502123
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12345948985",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12345948985"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1419477,
+        51.5044976
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12346019073",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12346019073"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1418177,
+        51.504487
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12346040644",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12346040644"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1419351,
+        51.5044668
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12346041034",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12346041034"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1419413,
+        51.5045316
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12346043500",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12346043500"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1423067,
+        51.503717
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12346045414",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12346045414"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1418386,
+        51.504523
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12346049952",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "material": "wood",
+      "@id": "node/12346049952"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1411833,
+        51.5043192
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12346052765",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12346052765"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1427439,
+        51.5042112
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12346074349",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12346074349"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1424119,
+        51.5038922
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12453480637",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "material": "wood",
+      "@id": "node/12453480637"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1341023,
+        51.4979933
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12453480638",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "material": "wood",
+      "@id": "node/12453480638"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1340967,
+        51.4980312
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12453480639",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "material": "wood",
+      "@id": "node/12453480639"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1340896,
+        51.4980735
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12453482454",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12453482454"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1367271,
+        51.5023459
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12453482455",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12453482455"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1368239,
+        51.5023205
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12453482456",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12453482456"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.136851,
+        51.5023148
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12453482457",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12453482457"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1384245,
+        51.5018681
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12453482458",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12453482458"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1384559,
+        51.5018596
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12453482459",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12453482459"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1384917,
+        51.5018523
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12453482460",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/12453482460"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1385182,
+        51.5018481
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12453537751",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "material": "wood",
+      "@id": "node/12453537751"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1421507,
+        51.5024393
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12959191483",
+    "properties": {
+      "amenity": "cafe",
+      "brand": "Redemption Roasters",
+      "brand:wikidata": "Q111657079",
+      "cuisine": "coffee_shop",
+      "name": "Redemption Roasters",
+      "shop": "coffee",
+      "takeaway": "yes",
+      "@id": "node/12959191483"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1449605,
+        51.4955835
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12959439348",
+    "properties": {
+      "addr:housenumber": "6",
+      "addr:postcode": "SW1H 0BF",
+      "addr:street": "Orchard Place",
+      "amenity": "cafe",
+      "cuisine": "coffee_shop",
+      "name": "Nostos Coffee",
+      "opening_hours": "Mo-Fr 07:30-17:00; Sa 08:30-17:00; Su 09:30-17:00",
+      "website": "https://nostoscoffee.co.uk",
+      "@id": "node/12959439348"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1332791,
+        51.4985242
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12989247094",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "material": "metal",
+      "seats": "4",
+      "@id": "node/12989247094"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1209811,
+        51.4956562
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12989247099",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/12989247099"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1210171,
+        51.4954962
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12996145522",
+    "properties": {
+      "amenity": "drinking_water",
+      "bottle": "yes",
+      "fountain": "bubbler",
+      "@id": "node/12996145522"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1439942,
+        51.4954191
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/12996155204",
+    "properties": {
+      "amenity": "cafe",
+      "brand": "Costa",
+      "brand:wikidata": "Q608845",
+      "check_date": "2026-10-11",
+      "cuisine": "coffee_shop",
+      "indoor_seating": "yes",
+      "name": "Costa",
+      "outdoor_seating": "yes",
+      "takeaway": "yes",
+      "@id": "node/12996155204"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.144039,
+        51.4950484
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/13037805418",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/13037805418"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1261029,
+        51.4976611
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/13037813367",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/13037813367"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1260446,
+        51.4976543
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/13037832782",
+    "properties": {
+      "amenity": "cafe",
+      "@id": "node/13037832782"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1300789,
+        51.5014564
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/13037833360",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/13037833360"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.125984,
+        51.4976587
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/13062175201",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "42",
+      "amenity": "cafe",
+      "check_date": "2026-01-31",
+      "cuisine": "breakfast;coffee_shop;sandwich;tea",
+      "diet:vegan": "yes",
+      "diet:vegetarian": "yes",
+      "name": "ScandiKitchen Cafe & Shop - Victoria",
+      "opening_hours": "Mo-Fr 07:30-18:00; Sa-Su 08:00-18:00",
+      "website": "https://scandikitchen.co.uk/",
+      "@id": "node/13062175201"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1447364,
+        51.4970987
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/13078288056",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "21",
+      "addr:postcode": "SW1V 1JR",
+      "addr:street": "Terminus Place",
+      "amenity": "cafe",
+      "branch": "Victoria Station",
+      "brand": "Hermanos Colombian Coffee Roasters",
+      "brand:wikidata": "Q110408643",
+      "check_date": "2025-08-18",
+      "cuisine": "coffee_shop",
+      "fhrs:id": "1320478",
+      "indoor_seating": "no",
+      "name": "Hermanos Colombian Coffee Roasters",
+      "opening_hours": "Mo-Fr 06:00-19:00; Sa-Su 07:30-18:00",
+      "outdoor_seating": "yes",
+      "payment:cash": "no",
+      "payment:credit_cards": "yes",
+      "payment:debit_cards": "yes",
+      "takeaway": "yes",
+      "wheelchair": "no",
+      "@id": "node/13078288056"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1434812,
+        51.4962674
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/13084910787",
+    "properties": {
+      "addr:housenumber": "110",
+      "addr:postcode": "SW1W 9SA",
+      "addr:street": "Buckingham Palace Road",
+      "amenity": "cafe",
+      "fhrs:id": "1686881",
+      "name": "Common Breads",
+      "opening_hours": "08:00-18:00",
+      "payment:credit_cards": "yes",
+      "payment:debit_cards": "yes",
+      "takeaway": "yes",
+      "website": "https://www.commonbreads.com/",
+      "@id": "node/13084910787"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1471035,
+        51.4939564
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/13100112671",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "6",
+      "addr:postcode": "SW1A 2JR",
+      "addr:street": "Bridge Street",
+      "amenity": "cafe",
+      "fhrs:id": "1438225",
+      "name": "Treats",
+      "source:addr": "FHRS Open Data",
+      "@id": "node/13100112671"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1245003,
+        51.5011168
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/13274139566",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/13274139566"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1386352,
+        51.4884795
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/13378964948",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/13378964948"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1207685,
+        51.4966237
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/13378969000",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/13378969000"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1210584,
+        51.4953287
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/13811480903",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/13811480903"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1372549,
+        51.5013592
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14014754401",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "5",
+      "addr:postcode": "SW1E 6AB",
+      "addr:street": "Seaforth Place",
+      "amenity": "cafe",
+      "name": "Suzette Garden",
+      "opening_hours": "Mo-Fr 07:30-22:00; Sa 08:30-22:00; Su 08:30-16:30",
+      "website": "https://www.chezantoinette.co.uk/suzette/",
+      "@id": "node/14014754401"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1366989,
+        51.4975556
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14080123102",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/14080123102"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1470933,
+        51.4995374
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14080123103",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/14080123103"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1476453,
+        51.4997201
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14080124702",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/14080124702"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1481738,
+        51.5000542
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14080124901",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/14080124901"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1477183,
+        51.4997475
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14097867115",
+    "properties": {
+      "amenity": "cafe",
+      "cuisine": "coffee_shop;sandwich",
+      "name": "Jubilee Cafe",
+      "opening_hours": "Mo-We 09:00-17:45; Th 10:00-17:30; Fr,Sa 10:00-17:00",
+      "outdoor_seating": "no",
+      "website": "https://www.parliament.uk/visiting/access/facilities/jubilee-cafe/",
+      "@id": "node/14097867115"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1255589,
+        51.5002015
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14097867117",
+    "properties": {
+      "access": "customers",
+      "amenity": "toilets",
+      "male": "yes",
+      "@id": "node/14097867117"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1255557,
+        51.5000934
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14097867118",
+    "properties": {
+      "access": "customers",
+      "amenity": "toilets",
+      "female": "yes",
+      "@id": "node/14097867118"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1255646,
+        51.5000311
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14155409284",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "no",
+      "backrest": "yes",
+      "material": "wood",
+      "seats": "6",
+      "@id": "node/14155409284"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1341333,
+        51.4993067
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14197117370",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "material": "wood",
+      "@id": "node/14197117370"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.126504,
+        51.4988318
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14197254587",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "material": "wood",
+      "@id": "node/14197254587"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1425585,
+        51.502731
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14202133641",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "material": "wood",
+      "@id": "node/14202133641"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1264474,
+        51.4991317
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522817",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522817"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.138232,
+        51.5019174
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522818",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522818"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1377289,
+        51.5020611
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522820",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522820"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1376278,
+        51.5020947
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522821",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522821"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.137769,
+        51.5020491
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522822",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522822"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1381709,
+        51.5019327
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522823",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522823"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1382018,
+        51.501925
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522824",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "110",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522824"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1393953,
+        51.5013487
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522825",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522825"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1376518,
+        51.5020875
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522826",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522826"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1376942,
+        51.5020754
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522827",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522827"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.138391,
+        51.5018739
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522828",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522828"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1377124,
+        51.5020681
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522829",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522829"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1376756,
+        51.5020814
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522830",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522830"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1377475,
+        51.5020556
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274522831",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "110",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274522831"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1392356,
+        51.5015259
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274571821",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274571821"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1371436,
+        51.5022422
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274571822",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274571822"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1367034,
+        51.5023496
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274571823",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274571823"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1371646,
+        51.5022349
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274571824",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274571824"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1370789,
+        51.5022603
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274571825",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274571825"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1366661,
+        51.5023578
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274571826",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274571826"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1365831,
+        51.5023773
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274571827",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "150",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274571827"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1322757,
+        51.5046124
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274571828",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274571828"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1371201,
+        51.5022455
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274571829",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274571829"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1365336,
+        51.5023859
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274571830",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "165",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274571830"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1365607,
+        51.5023811
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274590598",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "150",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274590598"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1320096,
+        51.5047973
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274590599",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "150",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274590599"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.131518,
+        51.5051251
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274590600",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "150",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274590600"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1313339,
+        51.5052561
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14274596801",
+    "properties": {
+      "amenity": "bench",
+      "armrest": "yes",
+      "backrest": "yes",
+      "direction": "150",
+      "material": "wood",
+      "seats": "4",
+      "@id": "node/14274596801"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1317308,
+        51.5050053
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14287739265",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/14287739265"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1300094,
+        51.5039617
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14287768369",
+    "properties": {
+      "amenity": "bench",
+      "@id": "node/14287768369"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1302556,
+        51.5040275
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14287935709",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/14287935709"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1339259,
+        51.503835
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14287946313",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/14287946313"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1345094,
+        51.5037464
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14287999403",
+    "properties": {
+      "amenity": "bench",
+      "backrest": "yes",
+      "@id": "node/14287999403"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1336295,
+        51.5038729
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "node/14423418601",
+    "properties": {
+      "addr:postcode": "SW1P 2AW",
+      "addr:street": "Horseferry Road",
+      "amenity": "cafe",
+      "contact:instagram": "myravello",
+      "cuisine": "coffee_shop",
+      "email": "hello@myravello.co.uk",
+      "name": "Ravello Coffee Co",
+      "opening_hours": "Mo-Fr 06:30-18:00; Sa-Su 07:30-17:00",
+      "outdoor_seating": "no",
+      "website": "https://myravello.co.uk/",
+      "@id": "node/14423418601"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1265674,
+        51.4949839
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/65489538",
+    "properties": {
+      "addr:city": "London",
+      "addr:street": "The Mall",
+      "amenity": "cafe",
+      "building": "yes",
+      "building:levels": "1",
+      "check_date": "2026-08-22",
+      "check_date:opening_hours": "2026-08-22",
+      "diet:vegan": "yes",
+      "diet:vegetarian": "yes",
+      "fhrs:confidence_management": "10",
+      "fhrs:hygiene": "5",
+      "fhrs:id": "414534",
+      "fhrs:local_authority_id": "04/00322/COMM",
+      "fhrs:rating": "3",
+      "fhrs:structural": "10",
+      "indoor_seating": "yes",
+      "name": "St. James’s Café",
+      "opening_hours": "Mo-Su 08:30-17:00",
+      "operator": "Benugo",
+      "outdoor_seating": "yes",
+      "source:addr": "FSA Food Hygiene Ratings Database",
+      "takeaway": "yes",
+      "toilets": "yes",
+      "toilets:access": "customers",
+      "toilets:wheelchair": "yes",
+      "website": "https://www.royalparks.org.uk/visit/parks/st-jamess-park/st-jamess-cafe",
+      "wheelchair": "yes",
+      "wheelchair:description": "Step-free entrance and outside seating area.",
+      "@id": "way/65489538"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1317283,
+        51.5038627
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/100822479",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "17-19",
+      "addr:postcode": "SW1P 4BY",
+      "addr:street": "Regency Street",
+      "amenity": "cafe",
+      "building": "yes",
+      "cuisine": "fish_and_chips;tea;breakfast;local",
+      "fhrs:id": "1920921",
+      "level": "0",
+      "name": "Regency Cafe",
+      "opening_hours": "Mo-Fr 07:00-14:30, 16:00-19:15; Sa 07:00-12:00",
+      "phone": "+44 20 7821 6596",
+      "source:addr": "FHRS Open Data",
+      "website": "https://regencycafe.co.uk/",
+      "wikidata": "Q15272240",
+      "wikipedia": "en:Regency Cafe",
+      "@id": "way/100822479"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1320984,
+        51.4940031
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/111800469",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "93",
+      "addr:postcode": "SW1P 1LJ",
+      "addr:street": "Rochester Row",
+      "amenity": "cafe",
+      "building": "yes",
+      "fhrs:confidence_management": "10",
+      "fhrs:hygiene": "10",
+      "fhrs:id": "412555",
+      "fhrs:local_authority_id": "00864/0093/0/000",
+      "fhrs:rating": "3",
+      "fhrs:structural": "10",
+      "name": "Cafe Tejo",
+      "outdoor_seating": "no",
+      "ref:GB:uprn": "100022798634;10033626878",
+      "source:postcode": "FSA Food Hygiene Ratings Database",
+      "wheelchair": "no",
+      "@id": "way/111800469"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1375684,
+        51.4929816
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/112682118",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "87",
+      "addr:postcode": "SW1P 1LJ",
+      "addr:street": "Rochester Row",
+      "amenity": "cafe",
+      "building": "yes",
+      "fhrs:id": "1262384",
+      "indoor_seating": "yes",
+      "name": "The Rochester Cafe",
+      "outdoor_seating": "yes",
+      "ref:GB:uprn": "100023338273;10033587254",
+      "wheelchair": "limited",
+      "@id": "way/112682118"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1374915,
+        51.4930955
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/203869547",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housenumber": "27",
+      "addr:postcode": "SW1H 0EX",
+      "addr:street": "Victoria Street",
+      "amenity": "cafe",
+      "brand": "Starbucks",
+      "brand:wikidata": "Q37158",
+      "check_date": "2023-10-06",
+      "cuisine": "coffee_shop",
+      "drive_through": "no",
+      "fhrs:id": "427749",
+      "indoor_seating": "yes",
+      "level": "0",
+      "name": "Starbucks",
+      "official_name": "Starbucks Coffee",
+      "opening_hours": "Mo-Fr 06:00-19:30; Sa-Su 08:00-19:30",
+      "outdoor_seating": "yes",
+      "payment:cash": "yes",
+      "payment:maestro": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "payment:visa_electron": "yes",
+      "source": "photograph",
+      "takeaway": "yes",
+      "wheelchair": "yes",
+      "@id": "way/203869547"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.132696,
+        51.4981268
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/242288049",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "36",
+      "addr:postcode": "SW1V 2PD",
+      "addr:street": "Moreton Street",
+      "amenity": "cafe",
+      "building": "yes",
+      "check_date": "2024-04-04",
+      "fhrs:id": "413888",
+      "name": "Khalouk & Taylor Deli",
+      "@id": "way/242288049"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1367122,
+        51.489145
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/306014996",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "31",
+      "addr:postcode": "SW1V 2LY",
+      "addr:street": "Churton Street",
+      "amenity": "cafe",
+      "building": "retail",
+      "building:colour": "white",
+      "building:levels": "3",
+      "building:material": "plaster",
+      "check_date": "2023-11-06",
+      "fhrs:id": "751051",
+      "internet_access": "wlan",
+      "internet_access:fee": "customers",
+      "name": "The Roasting",
+      "opening_hours": "Mo-Sa 08:00-17:00; Su 09:00-17:00",
+      "payment:cash": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "ref:GB:uprn": "10033562707;100023342141;10033621394",
+      "source:addr:housenumber": "extrapolation;OS map dated 1950",
+      "source:addr:postcode": "FSA Food Hygiene Ratings Scheme open data",
+      "wheelchair": "no",
+      "@id": "way/306014996"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1387438,
+        51.4913536
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/310510065",
+    "properties": {
+      "addr:city": "London",
+      "addr:housename": "Market Pitch Outside St Thomas' Hospital",
+      "addr:street": "Albert Embankment",
+      "air_conditioning": "no",
+      "alt_name": "Cafe To Love",
+      "amenity": "cafe",
+      "building": "kiosk",
+      "building:levels": "1",
+      "check_date": "2025-07-08",
+      "check_date:opening_hours": "2024-07-13",
+      "fhrs:id": "483885",
+      "fhrs:local_authority_id": "12/00250/COMM",
+      "indoor_seating": "no",
+      "name": "2 Love",
+      "opening_hours:signed": "no",
+      "outdoor_seating": "yes",
+      "roof:shape": "flat",
+      "smoking": "outside",
+      "@id": "way/310510065"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1207888,
+        51.4960914
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/374953468",
+    "properties": {
+      "amenity": "cafe",
+      "building": "yes",
+      "check_date": "2026-10-15",
+      "diet:vegetarian": "yes",
+      "indoor_seating": "no",
+      "name:signed": "no",
+      "outdoor_seating": "no",
+      "takeaway": "only",
+      "@id": "way/374953468"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.13907,
+        51.5018839
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/374959168",
+    "properties": {
+      "access": "yes",
+      "addr:city": "London",
+      "addr:postcode": "SW1A 1BJ",
+      "addr:street": "The Mall",
+      "amenity": "toilets",
+      "building": "yes",
+      "changing_table": "yes",
+      "charge": "0.20 GBP",
+      "check_date": "2026-06-08",
+      "fee": "yes",
+      "female": "yes",
+      "male": "yes",
+      "opening_hours": "Jan-Feb 08:00-18:00; Mar 08:30-18:30; Apr 08:00-20:30; May 08:00-21:00; Jun-Jul 08:30-21:30; Aug 08:00-21:00; Sep 08:00-20:00; Oct 08:30-18:30; Nov-Dec 08:00-18:00",
+      "payment:apple_pay": "yes",
+      "payment:cash": "no",
+      "payment:contactless": "yes",
+      "payment:credit_cards": "yes",
+      "payment:google_pay": "yes",
+      "payment:paywave": "yes",
+      "ref:GB:uprn": "10033548847",
+      "survey:date": "2025-12-23",
+      "toilets:disposal": "flush",
+      "toilets:wheelchair": "yes",
+      "wheelchair": "yes",
+      "wheelchair:description": "Combined accessible toilet and baby change, limited space. Staff available to open with Radar key during peak periods.",
+      "@id": "way/374959168"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1359605,
+        51.5032754
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/374959172",
+    "properties": {
+      "addr:city": "London",
+      "addr:postcode": "SW1A 1BJ",
+      "addr:street": "The Mall",
+      "amenity": "cafe",
+      "building": "yes",
+      "check_date": "2026-06-08",
+      "indoor_seating": "no",
+      "name": "Malborough Gate Kiosk",
+      "opening_hours": "Mo-Su 09:30-16:00",
+      "outdoor_seating": "no",
+      "ref:GB:uprn": "10033527303",
+      "toilets:wheelchair": "yes",
+      "wheelchair": "yes",
+      "wheelchair:description": "High counter, take away only, no seating. Deckchairs available (charge) on grass area opposite. Accessible toilets 10m to north.",
+      "@id": "way/374959172"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1357477,
+        51.5031771
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/446489534",
+    "properties": {
+      "addr:city": "London",
+      "addr:postcode": "SW1V 2LZ",
+      "addr:street": "Tachbrook Street",
+      "amenity": "toilets",
+      "building": "yes",
+      "building:levels": "1",
+      "building:material": "brick",
+      "ref:GB:uprn": "10033556756",
+      "@id": "way/446489534"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1384434,
+        51.4922355
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/446658196",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "45",
+      "addr:postcode": "SW1V 2LZ",
+      "addr:street": "Tachbrook Street",
+      "amenity": "cafe",
+      "cuisine": "italian",
+      "fhrs:id": "414317",
+      "name": "Emi Deli",
+      "phone": "+44 20 3874 7545",
+      "source:addr": "FSA Food Hygiene Ratings Scheme open data",
+      "wheelchair": "yes",
+      "@id": "way/446658196"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1380502,
+        51.4919619
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/446658201",
+    "properties": {
+      "amenity": "cafe",
+      "building": "yes",
+      "name": "Nuvit Bistro",
+      "phone": "+44 20 7828 4444",
+      "wheelchair": "limited",
+      "@id": "way/446658201"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1381443,
+        51.4920613
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/448375648",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "31-35",
+      "addr:postcode": "SW1V 1QS",
+      "addr:street": "Warwick Way",
+      "amenity": "cafe",
+      "brand": "Caffè Nero",
+      "brand:wikidata": "Q675808",
+      "building": "retail",
+      "building:colour": "light_brown",
+      "building:levels": "3",
+      "building:material": "brick",
+      "check_date": "2024-08-22",
+      "cuisine": "coffee_shop",
+      "diet:vegan": "limited",
+      "diet:vegetarian": "yes",
+      "fhrs:id": "427997",
+      "fhrs:local_authority_id": "01044/0031/0/000",
+      "indoor_seating": "yes",
+      "level": "0",
+      "name": "Caffè Nero",
+      "opening_hours": "Mo-Sa 06:30-20:30; Su 07:30-20:00",
+      "outdoor_seating": "yes",
+      "payment:american_express": "yes",
+      "payment:credit_cards": "yes",
+      "source:addr": "FSA Food Hygiene Ratings Database",
+      "source:postcode": "FSA Food Hygiene Ratings Database",
+      "takeaway": "yes",
+      "website": "https://www.caffenero.com/uk/stores/warwick-way",
+      "wheelchair": "yes",
+      "@id": "way/448375648"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.140194,
+        51.4922443
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/448375649",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "41a",
+      "addr:postcode": "SW1V 1QS",
+      "addr:street": "Warwick Way",
+      "amenity": "cafe",
+      "fhrs:id": "413070",
+      "level": "0",
+      "name": "Café Mignon",
+      "outdoor_seating": "no",
+      "phone": "+44 20 7233 8271",
+      "source:addr:postcode": "FSA Food Hygiene Ratings Scheme open data",
+      "wheelchair": "limited",
+      "@id": "way/448375649"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1404703,
+        51.4921915
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/448375651",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "39",
+      "addr:postcode": "SW1V 1QS",
+      "addr:street": "Warwick Way",
+      "alt_name": "DDK's Cafe",
+      "amenity": "cafe",
+      "building": "retail",
+      "building:colour": "light_brown",
+      "building:levels": "3",
+      "building:material": "brick",
+      "fhrs:id": "413069",
+      "name": "DDK Kitchen",
+      "outdoor_seating": "no",
+      "ref:GB:uprn": "100022816092;10033586234;100023340274;10033552979",
+      "source:addr:postcode": "FSA Food Hygiene Ratings Scheme open data",
+      "wheelchair": "limited",
+      "@id": "way/448375651"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1404141,
+        51.4922084
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/449059451",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "55",
+      "addr:postcode": "SW1V 1DE",
+      "addr:street": "Wilton Road",
+      "amenity": "cafe",
+      "brand": "Patisserie Valerie",
+      "brand:wikidata": "Q22101966",
+      "cuisine": "coffee_shop",
+      "fhrs:confidence_management": "0",
+      "fhrs:hygiene": "5",
+      "fhrs:id": "411282",
+      "fhrs:local_authority_id": "00284/0055/0/000",
+      "fhrs:rating": "5",
+      "fhrs:structural": "0",
+      "name": "Patisserie Valerie",
+      "takeaway": "yes",
+      "@id": "way/449059451"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1412132,
+        51.4935165
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/449451855",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "10",
+      "addr:postcode": "SW1V 1SH",
+      "addr:street": "Upper Tachbrook Street",
+      "amenity": "cafe",
+      "branch": "& Nut Coffee Co",
+      "brand": "CoCo",
+      "brand:wikidata": "Q65084369",
+      "building": "retail",
+      "building:colour": "white",
+      "building:levels": "3",
+      "building:material": "plaster",
+      "cuisine": "bubble_tea",
+      "fhrs:id": "1359695",
+      "name": "CoCo Fresh Tea & Juice",
+      "opening_hours": "Mo-Fr 07:00-17:00; Sa 08:00-16:00; Su 09:00-16:00",
+      "ref:GB:uprn": "10033577179;10033581628;10033586179;100023340698;10033577181;100023340370",
+      "roof:levels": "1",
+      "roof:material": "slate",
+      "short_name": "CoCo",
+      "takeaway": "yes",
+      "wheelchair": "yes",
+      "@id": "way/449451855"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1398337,
+        51.4932809
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/449451885",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "34",
+      "addr:postcode": "SW1V 1SW",
+      "addr:street": "Upper Tachbrook Street",
+      "amenity": "cafe",
+      "building": "yes",
+      "building:colour": "white",
+      "building:levels": "3",
+      "building:material": "plaster",
+      "cuisine": "italian",
+      "fhrs:id": "1335535",
+      "name": "Ben Venuti",
+      "@id": "way/449451885"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.139265,
+        51.4926559
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/529667797",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "16",
+      "addr:postcode": "SW1H 0BH",
+      "addr:street": "Broadway",
+      "amenity": "cafe",
+      "building": "yes",
+      "fhrs:id": "1378666",
+      "name": "Broadway Cafe",
+      "ref:GB:uprn": "10033615611;10033615610;10033612402;10033571133;10033615609;100022729228;100023337770;100023337771;10033615607;100023337772",
+      "@id": "way/529667797"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1330853,
+        51.499168
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/541566050",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "86",
+      "addr:postcode": "SW1V 1DN",
+      "addr:street": "Wilton Road",
+      "amenity": "cafe",
+      "building": "yes",
+      "contact:facebook": "Pimlico-fresh-279204625442028",
+      "contact:instagram": "pimlicofreshcafe",
+      "contact:phone": "+44 20 7932 0030",
+      "cuisine": "breakfast",
+      "diet:vegetarian": "yes",
+      "fhrs:id": "411292",
+      "name": "Pimlico Fresh",
+      "opening_hours": "Mo-Fr 07:30-15:00; Sa-Su 09:00-17:00",
+      "ref:GB:uprn": "10033621304;100023340186",
+      "takeaway": "yes",
+      "@id": "way/541566050"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1403046,
+        51.4923764
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/542451755",
+    "properties": {
+      "amenity": "cafe",
+      "building": "yes",
+      "building:levels": "1",
+      "name": "Colicci Hotdogs",
+      "opening_hours": "Mo-Su 09:00-19:00",
+      "takeaway": "only",
+      "@id": "way/542451755"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1310387,
+        51.50519
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/542749861",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "5",
+      "addr:postcode": "SW1V 3AS",
+      "addr:street": "Lupus Street",
+      "amenity": "cafe",
+      "building": "yes",
+      "fhrs:id": "414525",
+      "name": "Pimlico Village",
+      "ref:GB:uprn": "100023621330;100023607067;10033584667;100023343806;100023343807;100023343808;100023343809",
+      "@id": "way/542749861"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1344527,
+        51.4886866
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/544897772",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housenumber": "34",
+      "addr:postcode": "SW1H 0BH",
+      "addr:street": "Broadway",
+      "amenity": "cafe",
+      "branch": "Pronto",
+      "brand": "Costa",
+      "brand:wikidata": "Q608845",
+      "cuisine": "coffee_shop",
+      "fhrs:id": "554729",
+      "level": "0",
+      "name": "Costa",
+      "takeaway": "yes",
+      "@id": "way/544897772"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1326225,
+        51.4995432
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/545716038",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housenumber": "41",
+      "addr:postcode": "SW1W 0LS",
+      "addr:street": "Lower Belgrave Street",
+      "amenity": "cafe",
+      "building": "yes",
+      "check_date": "2023-05-23",
+      "fhrs:id": "411106",
+      "name": "Maestro Bar",
+      "ref:GB:uprn": "10033583712;100022774737;10033553245",
+      "@id": "way/545716038"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1478605,
+        51.4963152
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/675413957",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:floor": "G",
+      "addr:housenumber": "22",
+      "addr:postcode": "SW1H 0PH",
+      "addr:street": "Palmer Street",
+      "amenity": "cafe",
+      "check_date": "2026-06-30",
+      "cuisine": "french",
+      "fhrs:id": "1109118",
+      "name": "Chez Antoinette",
+      "start_date": "2019-03-08",
+      "@id": "way/675413957"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1354321,
+        51.4983533
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/677885020",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "4",
+      "addr:postcode": "SW1H 0RH",
+      "addr:street": "Butler Place",
+      "amenity": "cafe",
+      "name": "Formative Coffee",
+      "toilets:wheelchair": "no",
+      "website": "https://formative.coffee/",
+      "wheelchair": "yes",
+      "@id": "way/677885020"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1355055,
+        51.4978752
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/704514973",
+    "properties": {
+      "addr:city": "London",
+      "addr:country": "GB",
+      "addr:housenumber": "84-86",
+      "addr:postcode": "SW1H 9EA",
+      "addr:street": "Petty France",
+      "amenity": "cafe",
+      "fhrs:id": "1209760",
+      "name": "Royal Artisan Bakery",
+      "operator": "Royal Quarter Cafe",
+      "shop": "bakery",
+      "start_date": "2019-12-05",
+      "@id": "way/704514973"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1350147,
+        51.4995521
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/887536597",
+    "properties": {
+      "access": "yes",
+      "amenity": "toilets",
+      "building": "toilets",
+      "fee": "yes",
+      "payment:apple_pay": "yes",
+      "payment:cash": "yes",
+      "payment:google_pay": "yes",
+      "payment:paywave": "yes",
+      "wheelchair": "no",
+      "@id": "way/887536597"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1301131,
+        51.5048058
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/975798035",
+    "properties": {
+      "addr:city": "London",
+      "addr:housenumber": "112",
+      "addr:postcode": "SW1P 2EF",
+      "addr:street": "Horseferry Road",
+      "amenity": "cafe",
+      "building": "yes",
+      "check_date": "2026-06-09",
+      "cuisine": "sandwich;pizza",
+      "fhrs:confidence_management": "5",
+      "fhrs:hygiene": "0",
+      "fhrs:id": "1836352",
+      "fhrs:local_authority_id": "01767/0112/0/002",
+      "fhrs:rating": "5",
+      "fhrs:structural": "0",
+      "name": "Crush Tomato",
+      "opening_hours": "Mo-Fr 08:00-17:00",
+      "opening_hours:drive_through": "off",
+      "outdoor_seating": "yes",
+      "payment:cash": "yes",
+      "payment:credit_cards": "yes",
+      "payment:debit_cards": "yes",
+      "ref:GB:uprn": "100023338408;10033536509;100022766527;10033625582;10033625581",
+      "source:addr": "FSA Food Hygiene Ratings Database",
+      "source:postcode": "FSA Food Hygiene Ratings Database",
+      "wheelchair": "limited",
+      "@id": "way/975798035"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1326352,
+        51.4951705
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/1057663537",
+    "properties": {
+      "access": "yes",
+      "amenity": "toilets",
+      "building": "toilets",
+      "changing_table": "yes",
+      "charge": "0.20 GBP",
+      "check_date": "2023-04-21",
+      "fee": "yes",
+      "layer": "-1",
+      "location": "surface",
+      "payment:cash": "no",
+      "payment:contactless": "yes",
+      "payment:credit_cards": "yes",
+      "payment:debit_cards": "yes",
+      "wheelchair": "yes",
+      "@id": "way/1057663537"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1248085,
+        51.494945
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/1165917209",
+    "properties": {
+      "amenity": "cafe",
+      "building": "kiosk",
+      "indoor_seating": "no",
+      "outdoor_seating": "no",
+      "takeaway": "only",
+      "@id": "way/1165917209"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1250178,
+        51.4953663
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "way/1247440313",
+    "properties": {
+      "amenity": "cafe",
+      "brand": "Colicci",
+      "brand:wikidata": "Q110057606",
+      "building": "kiosk",
+      "check_date:opening_hours": "2026-08-08",
+      "cuisine": "coffee_shop",
+      "opening_hours:signed": "no",
+      "payment:cash": "no",
+      "takeaway": "yes",
+      "@id": "way/1247440313"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1411452,
+        51.5028284
+      ]
+    }
+  }
+]
