@@ -38,6 +38,10 @@ function RootNavigator() {
           options={{ headerShown: true, title: "Details" }}
         />
         <Stack.Screen
+          name="bench"
+          options={{ headerShown: true, title: "Bench" }}
+        />
+        <Stack.Screen
           name="settings"
           options={{
             headerShown: true,
