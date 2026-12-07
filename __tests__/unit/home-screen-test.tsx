@@ -8,8 +8,8 @@ jest.mock("react-native-maps", () => {
   };
 });
 
-import { render } from '@testing-library/react-native';
 import HomeScreen from '@/app/(tabs)/index';
+import { render } from '@testing-library/react-native';
 
 describe('<HomeScreen />', () => {
 
