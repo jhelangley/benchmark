@@ -4,15 +4,14 @@ describe('locations', () => {
     test('returns name', async () => {
         // Test that a location returns values
         const mockJson = jest.fn().mockResolvedValue({
-            places: [
-                {
+            places: [{
                     displayName: {text: "La Fosse" },
                     formattedAddress: "London",
                     location:{
                         latitude: 51.4952,
                         longitude: -0.1439
-                }}
-            ]
+                }
+            }]
     });
         const mockFetch = jest.fn().mockResolvedValue({
         ok: true,
@@ -20,7 +19,6 @@ describe('locations', () => {
     });
 
     globalThis.fetch = mockFetch;
-
         const result = await searchLocation("La Fosse");
 
         expect(result[0].name).toBe("La Fosse");
@@ -32,23 +30,21 @@ describe('locations', () => {
     test('no location results', async () => {
         // Test what happens when no results are found
         const mockJson = jest.fn().mockResolvedValue({
-            places: [
-                {
+            places: [{
                     displayName: {text: " " },
                     formattedAddress: " ",
                     location:{
                         latitude: '',
                         longitude: ''
-                }}
-            ]
-    });
+                    }
+                }]
+        });
         const mockFetch = jest.fn().mockResolvedValue({
         ok: true,
         json: mockJson
     });
 
     globalThis.fetch = mockFetch;
-
         const result = await searchLocation(" ");
 
         expect(result[0].name).toBe(" ");
@@ -59,15 +55,14 @@ describe('locations', () => {
 
     test('locations have details', async () => {
         const mockJson = jest.fn().mockResolvedValue({
-            places: [
-                {
+            places: [{
                     displayName: {text: "La Fosse" },
                     formattedAddress: "London",
                     location:{
                         latitude: 51.4952,
                         longitude: -0.1439
-                }}
-            ]
+                    }
+            }]
     });
         const mockFetch = jest.fn().mockResolvedValue({
         ok: true,
@@ -75,7 +70,6 @@ describe('locations', () => {
     });
 
     globalThis.fetch = mockFetch;
-
         const result = await searchLocation("La Fosse");
 
         expect(Object.keys(result[0])).toHaveLength(4);

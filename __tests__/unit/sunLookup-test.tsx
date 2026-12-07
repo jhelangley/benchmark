@@ -21,12 +21,3 @@ describe('get predictions', () => {
         expect(result).toContainEqual(["2026-12-11T09:15", "sunny"])
     })
 })
-
-
-// returns an array of sun/shade status at all times for given date
-// export const getSunlightPredictions = (benchId, date) => {
-//     const dateNoTime = date.toISOString().slice(0, 10)
-//     const allPredictions = shadeData[benchId] ?? {};
-//     const dailyPredictions = Object.entries(allPredictions).filter(([timestamp, status]) => timestamp.startsWith(dateNoTime));
-//     return dailyPredictions;
-// }
