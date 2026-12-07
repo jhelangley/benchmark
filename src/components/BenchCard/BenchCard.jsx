@@ -65,13 +65,18 @@ export default function BenchCard({ bench, time }) {
       <Text style={[styles.text, { color: t.text}]}>Latitude: {latitude}</Text> */}
 
       <ShadePrediction benchId={bench.properties["@id"]} time={time} />
-      <Text style={[styles.text, { color: t.text}]}>
+      {sunlightStatus === 'unknown' ? 
+        <Text style={[styles.text, { color: t.text}]}>Shade data not available for this bench.</Text>
+      
+        :
+        
+        <Text style={[styles.text, { color: t.text}]}>
         This bench is likely to be{" "}
         <Text style={{ fontWeight: "bold" }}>
           {sunlightStatus === "sunny" ? "in the sun" : "in the shade"}
         </Text>{" "}
         at this time of day.
-      </Text>
+      </Text>}
       <Text style={[styles.text, { color: t.text}]}>
         This bench{" "}
         <Text style={{ fontWeight: "bold" }}>
