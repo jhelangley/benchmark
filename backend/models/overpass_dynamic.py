@@ -28,12 +28,12 @@ def fetch_places(latitude, longitude, radius):
     #print(data)
     return data
 
-latitude = 51.5074
-longitude = -0.1278
-radius = 500
+# latitude = 51.5074
+# longitude = -0.1278
+# radius = 500
 
-data = fetch_places(latitude, longitude, radius)
-print(type(data))
-print(data.keys())
-print(data['elements'][0])
+# data = fetch_places(latitude, longitude, radius)
+# print(type(data))
+# print(data.keys())
+# print(data['elements'][0])
 
