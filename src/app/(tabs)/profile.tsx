@@ -8,7 +8,7 @@ import { useAuth } from "@/context/auth-context";
 import { useTheme } from "@/hooks/use-theme";
 import { useProfile } from "@/context/profile-context";
 import { useRouter } from "expo-router";
-import { ScrollView, StyleSheet, View } from "react-native";
+import { ScrollView, StyleSheet, View, Text } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 // const AvatarImage = require("../../../assets/images/profile_photo.jpg");
@@ -25,6 +25,7 @@ export default function ProfileScreen() {
         <Screenheader title="Benchmark" />
         <View style={styles.avatarWrap}>
           <ProfileAvatar source={avatarUri ? { uri: avatarUri } : undefined} />
+          <Text style={[styles.name, { color: t.text }]}>{name}</Text>
         </View>
 
         <View style={styles.group}>
@@ -75,5 +76,9 @@ const styles = StyleSheet.create({
   },
   group: {
     gap: 12,
+  },
+  name: {
+    fontSize: 22,
+    fontWeight: "600",
   },
 });

@@ -17,7 +17,6 @@ export default function ProfileAvatar({ source, size = 140 }: Props) {
     return (
       <View style={styles.container}>
         <Image source={source} style={circle} contentFit="cover" />
-        <Text style={[styles.name, { color: t.text }]}>{name}</Text>
       </View>
     );
   }

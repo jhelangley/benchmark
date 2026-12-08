@@ -1,9 +1,10 @@
-// Stack is the foundation for navigating between different screens in an app.
 import { AuthProvider, useAuth } from "@/context/auth-context";
 import { ProfileProvider } from "@/context/profile-context";
 import { SavedProvider } from "@/context/saved-context";
 import { useTheme } from "@/hooks/use-theme";
 import { Ionicons } from "@expo/vector-icons";
+
+// Stack is the foundation for navigating between different screens in an app.
 import { Stack } from "expo-router";
 import { Pressable } from "react-native";
 import { useRouter } from "expo-router";
