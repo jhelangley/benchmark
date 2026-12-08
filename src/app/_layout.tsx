@@ -66,6 +66,22 @@ function RootNavigator() {
           }}
         />
         <Stack.Screen 
+          name="rename-bench"
+          options={{
+            headerShown: true,
+            title: "Edit Bench",
+            presentation: "modal",
+            headerLeft: () => (
+              <Pressable
+                onPress={() => router.back()}
+                hitSlop={15}
+                >
+                  <Ionicons name="close" size={26} color={t.text} />
+              </Pressable>
+            )
+          }}
+          />
+        <Stack.Screen 
           name="saved"
           options={{headerShown: true, title: "Saved Benches"}}
           />
