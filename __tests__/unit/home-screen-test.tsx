@@ -1,3 +1,6 @@
+import HomeScreen from '@/app/(tabs)/index';
+import { render } from '@testing-library/react-native';
+
 jest.mock("react-native-maps", () => {
   const { View } = require("react-native");
 
@@ -8,8 +11,7 @@ jest.mock("react-native-maps", () => {
   };
 });
 
-import HomeScreen from '@/app/(tabs)/index';
-import { render } from '@testing-library/react-native';
+
 
 describe('<HomeScreen />', () => {
 
