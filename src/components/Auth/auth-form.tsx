@@ -88,7 +88,7 @@ export default function AuthForm({ mode }: Props) {
           accessibilityRole="header"
           style={[styles.title, { color: t.text }]}
         >
-          {isSignUp ? "Create an account" : "Welcome Back"}
+          {isSignUp ? "Create an account:" : "Welcome Back:"}
         </Text>
 
         <Field
@@ -109,20 +109,22 @@ export default function AuthForm({ mode }: Props) {
             {error}
           </Text>
         ) : null}
-
-        <Pressable
-          onPress={handleSubmit}
-          accessibilityRole="button"
-          style={({ pressed }) => [
-            styles.button,
-            { backgroundColor: t.button },
-            pressed && { opacity: 0.8 },
-          ]}
-        >
-          <Text style={{ color: t.buttonText, fontWeight: "600", fontSize: 16 }}>
-            {isSignUp ? "Sign up" : "Sign in"}
-          </Text>
-        </Pressable>
+        
+          <Pressable
+            onPress={handleSubmit}
+            accessibilityRole="button"
+            style={({ pressed }) => [
+              styles.button,
+              { backgroundColor: t.button },
+              pressed && { opacity: 0.7 },
+            ]}
+          >
+            <Text
+              style={{ color: t.buttonText, fontWeight: "600", fontSize: 16 }}
+            >
+              {isSignUp ? "Sign up" : "Sign in"}
+            </Text>
+          </Pressable>
 
         <Link
           href={isSignUp ? "/sign-in" : "/sign-up"}
@@ -139,7 +141,7 @@ const styles = StyleSheet.create({
   flex: { flex: 1 },
   content: { padding: 16, gap: 16 },
   title: { fontSize: 28, fontWeight: "600" },
-  field: { gap: 6 },
+  field: { gap: 4 },
   input: {
     borderWidth: 1,
     borderRadius: 20,
@@ -149,7 +151,8 @@ const styles = StyleSheet.create({
   },
   button: {
     borderRadius: 20,
-    paddingVertical: 14,
+    paddingVertical: 15,
+    marginTop: 17,
     alignItems: "center",
     justifyContent: "center",
   },

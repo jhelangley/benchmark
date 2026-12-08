@@ -66,7 +66,7 @@ export default function Settings() {
       <TextInput
         value={draftName}
         onChangeText={setDraftName}
-        placeholder="Your name"
+        placeholder="Name"
         placeholderTextColor="#888"
         autoCapitalize="words"
         style={[styles.input, { backgroundColor: t.fill, color: t.text }]}
