@@ -1,33 +1,42 @@
 from pathlib import Path
-from sentence_transformers import SentenceTransformer
+#from sentence_transformers import SentenceTransformer
 from openai import OpenAI
 # import streamlit as st
 import numpy as np
 from dotenv import load_dotenv
 import os
+from fastapi import APIRouter
+from pydantic import BaseModel
+
+
 load_dotenv()
 
 openAI_key = os.getenv("OPENAI_API_KEY")
 
-model = SentenceTransformer('all-MiniLM-L6-v2')
+#model = SentenceTransformer('all-MiniLM-L6-v2')
 client = OpenAI(api_key=openAI_key)
 import json
 import numpy as np
+
+
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 with open(BASE_DIR / 'data/TEST_bench_locations.json', 'r') as file:
     test_locations = json.load(file)
 with open(BASE_DIR / 'data/TEST_bench_shade.json', 'r') as file:
     test_shade = json.load(file)
 
+     
+
 locations_text = json.dumps(test_locations)
 shade_text = json.dumps(test_shade)
 
 documents = [locations_text, shade_text,
-             "The average person takes 12 minutes to walk 1 km or 1 kilometre."
+             "The average person takes 12 minutes to walk 1 km or 1 kilometre.",
              "1 kilometre is 0.621371 miles."]
 
 #convert documents to vectors
-doc_embeddings = model.encode(documents)
+#doc_embeddings = model.encode(documents)
 
 # # streamlit UI
 # st.title('Benchmark')
@@ -67,7 +76,7 @@ def create_prompt(question, context):
 
 def ask(question):
     # Retrieval
-    question_emb = model.encode([question])
+    #question_emb = model.encode([question])
     retrieved_context = documents
 
     # Augmented Generation
@@ -85,6 +94,18 @@ def ask(question):
     answer = response.choices[0].message.content
 
     return answer
+
+#ENDPOINT
+
+router = APIRouter()
+
+class ChatRequests(BaseModel):
+    question: str
+
+@router.post("/chat")
+def chat(request: ChatRequests):
+    answer = ask(request.question)
+    return {"answer": answer}
 
 # if question:
 #     ask(question)

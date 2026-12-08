@@ -1,5 +1,5 @@
 import numpy as np
-from backend.ai_rag_chatbot import ask, doc_embeddings, create_prompt 
+from backend.chatbot.ai_rag_chatbot import ask, doc_embeddings, create_prompt 
 #pytest used for python, jest for JS. define function
 #create_prompt (question, context) checks if question put together correctly
 def test_prompt_contains_question():
