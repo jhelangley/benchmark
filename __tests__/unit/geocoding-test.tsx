@@ -1,4 +1,5 @@
 import { searchLocation } from "../../src/services/geocoding";
+import { reverseGeocode } from "../../src/services/geocoding";
 
 describe('locations', () => {
     test('returns name', async () => {
@@ -85,3 +86,25 @@ describe('locations', () => {
 
         expect(Object.keys(result[0])).toHaveLength(4);
     });
+
+describe("reverse geocode", () => {
+  test("returns address", async () => {
+
+    const mockJson = jest.fn().mockResolvedValue({
+      results: [
+        {
+          formattedAddress: "London",
+        },
+      ],
+    });
+
+    const mockFetch = jest.fn().mockResolvedValue({
+      ok: true,
+      json: mockJson,
+    });
+
+    globalThis.fetch = mockFetch;
+    const result = await reverseGeocode(51.4952, -0.1439);
+    expect(result).toBe("London");
+  });
+});
