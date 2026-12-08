@@ -50,10 +50,13 @@ export default function Index() {
     (feature) => feature.properties.amenity === "bench",
   );
 
-  const searchArea = async (latitude: number, longitude: number) => {
-    const amenities = await getAmenities(latitude, longitude);
+const searchArea = async (latitude: number, longitude: number) => {
+  const amenities = await getAmenities(latitude, longitude);
+
+  if (Array.isArray(amenities)) {
     setFeatures(amenities);
-  };
+  }
+};
 
   const handleSearch = async () => {
     const results = await searchLocation(query);
@@ -82,9 +85,10 @@ export default function Index() {
     const { status } = await Location.requestForegroundPermissionsAsync();
     if (status !== "granted") {
       console.log("Permission to access location was denied");
+      return;
     }
 
-    let location = await Location.getCurrentPositionAsync({});
+    const location = await Location.getCurrentPositionAsync({});
     setUserLocation(location.coords);
 
     const { latitude, longitude } = location.coords;
