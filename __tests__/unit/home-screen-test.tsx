@@ -13,15 +13,17 @@ jest.mock("expo-location", () => ({
 }));
 
 jest.mock("react-native-maps", () => {
-  const MapView = React.forwardRef(
-    (props: { children?: React.ReactNode }, ref: React.Ref<any>) => {
-    React.useImperativeHandle(ref, () => ({
+  const mockReact = require("react");
+  const { View } = require("react-native");
+
+  const MapView = mockReact.forwardRef((props: any, ref: any) => {
+    mockReact.useImperativeHandle(ref, () => ({
       animateToRegion: jest.fn(),
     }));
 
-  return <View>{props.children}</View>;
+    return <View>{props.children}</View>;
   });
-  MapView.displayName = "MapView";
+
   return {
     __esModule: true,
     default: MapView,
