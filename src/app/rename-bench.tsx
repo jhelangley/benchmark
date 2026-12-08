@@ -23,7 +23,7 @@ export default function RenameBench() {
   }
 
   const [lon, lat] = bench.geometry.coordinates;
-  const defaultName = bench.address ?? `${lat.toFixed(4)}, ${lon.toFixed(4)}`;
+  const defaultName = bench.address.split(",")[0] ?? `${lat.toFixed(4)}, ${lon.toFixed(4)}`;
 
   function handleSave() {
     renameSaved(id, draft);
