@@ -12,6 +12,8 @@ export default function ShadePrediction({benchId, time}) {
     if (hour !== "17:00") hourlyPredictions.push({hour, statuses}) // temporarily removing 5pm as it only has one timestamp
   }
 
+  if (hourlyPredictions.length === 0) return null;
+
   return (
     <View><Text>Today's shade prediction:</Text>
       <FlatList

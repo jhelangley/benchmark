@@ -5,12 +5,14 @@ import CafeIcon from "./icons/CafeIcon";
 import ToiletIcon from "./icons/ToiletIcon";
 import WaterIcon from "./icons/WaterIcon";
 import { getSunlightStatus } from "@/services/sunLookup";
+import { rememberBench } from "@/lib/bench-store";
+import { router } from "expo-router";
 
 const markerZIndex = {
-  bench: 1000,
-  cafe: 700,
-  toilets: 900,
-  drinking_water: 800,
+  bench: -1,
+  cafe: -4,
+  toilets: -2,
+  drinking_water: -3,
 };
 
 export default function MapMarker({ feature, time }) {
@@ -52,6 +54,14 @@ export default function MapMarker({ feature, time }) {
   };
 
   const handleOnPress = (type, id) => {
+    if (type === "bench") {
+      rememberBench(feature);
+      router.push({
+        pathname: "/bench",
+        params: { id, time: time.toISOString() },
+      });
+      return;
+    }
     Alert.alert(`You pressed on ${type} ${id}`);
   };
 

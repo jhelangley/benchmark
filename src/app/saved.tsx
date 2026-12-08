@@ -1,0 +1,52 @@
+import { FlatList, Text, StyleSheet } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
+import { useTheme } from "@/hooks/use-theme";
+import { useSaved } from "@/context/saved-context";
+import { rememberBench } from "@/lib/bench-store";
+import MenuButton from "@/components/Profile/menu-button";
+import { useRouter } from "expo-router";
+
+export default function SavedScreen() {
+  const t = useTheme();
+  const router = useRouter();
+  const { saved } = useSaved();
+
+  return (
+    <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>
+      <FlatList
+        style={{ backgroundColor: t.background }}
+        contentInsetAdjustmentBehavior="automatic"
+        contentContainerStyle={styles.content}
+        data={saved}
+        keyExtractor={(b) => b.properties["@id"]}
+        ListEmptyComponent={
+          <Text style={{ color: t.mutedText }}>
+            No saved places yet. Tap &quot;Save this bench&quot; to add it here.
+          </Text>
+        }
+        renderItem={({ item }) => {
+          const [lon, lat] = item.geometry.coordinates;
+          return (
+            <MenuButton
+              label={`Bench · ${lat.toFixed(4)}, ${lon.toFixed(4)}`}
+              icon="star"
+              iconColor={t.star}
+              onPress={() => {
+                rememberBench(item);
+                router.push({
+                  pathname: "/bench",
+                  params: { id: item.properties["@id"] },
+                });
+              }}
+            />
+          );
+        }}
+      ></FlatList>
+    </SafeAreaView>
+  );
+}
+
+const styles = StyleSheet.create({
+  content: { padding: 16, gap: 12 },
+  safe: { flex: 1 },
+});
