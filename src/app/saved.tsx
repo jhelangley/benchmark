@@ -8,7 +8,7 @@ import { useRouter } from "expo-router";
 
 export default function SavedScreen() {
   const t = useTheme();
-  const router = useRouter();
+  const router = useRouter()
   const { saved } = useSaved();
 
   return (
@@ -25,21 +25,25 @@ export default function SavedScreen() {
           </Text>
         }
         renderItem={({ item }) => {
-          const [lon, lat] = item.geometry.coordinates;
-          return (
-            <MenuButton
-              label={`Bench · ${lat.toFixed(4)}, ${lon.toFixed(4)}`}
-              icon="star"
-              iconColor={t.star}
-              onPress={() => {
-                rememberBench(item);
-                router.push({
-                  pathname: "/bench",
-                  params: { id: item.properties["@id"] },
-                });
-              }}
-            />
-          );
+            const [lon, lat] = item.geometry.coordinates
+            const label = item.customName || `Bench: ${item.address.split(",")[0] ?? `${lat.toFixed(4)}, ${lon.toFixed(4)}`}`
+
+            return (
+                <MenuButton
+                    label={label}
+                    icon="star"
+                    iconColor={t.star}
+                    onLongPress={() => {
+                        router.push({pathname: "/rename-bench", params: { id: item.properties["@id"]}
+                        })
+                    }}
+                    onPress={() => {
+                        rememberBench(item)
+                        router.push({pathname: "/bench", params: { id: item.properties["@id"]} 
+                        })
+                    }}
+                />
+            )
         }}
       ></FlatList>
     </SafeAreaView>

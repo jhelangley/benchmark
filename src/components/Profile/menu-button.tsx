@@ -2,21 +2,28 @@ import { Component, ComponentProps } from "react";
 import { Pressable, Text, StyleSheet } from "react-native";
 import { Ionicons } from "@expo/vector-icons"; // icon library for react
 import { useTheme } from "@/hooks/use-theme"
+import * as Haptics from "expo-haptics"
 
 type IconName = ComponentProps<typeof Ionicons>["name"]
 
 type Props = {
     label: string,
+    onLongPress?: () => void;
     onPress?: () => void, // The screen that renders the button passes a function to run on each press.
     icon?: IconName,
     iconColor?: string // ? means optional
 }
 
-export default function MenuButton({label, onPress, icon, iconColor }: Props) {
+export default function MenuButton({label, onLongPress, onPress, icon, iconColor }: Props) {
     const t = useTheme()
     return(
         <Pressable
+            onLongPress={onLongPress ? () => {Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium)
+                onLongPress()
+              } : undefined
+            }
             onPress={onPress}
+              
             accessibilityRole="button"
             accessibilityLabel= {label}
             /* Pressable lets you give style a function, and it calls that
