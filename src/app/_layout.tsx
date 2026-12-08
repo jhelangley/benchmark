@@ -1,15 +1,21 @@
 // Stack is the foundation for navigating between different screens in an app.
 import { AuthProvider, useAuth } from "@/context/auth-context";
 import { ProfileProvider } from "@/context/profile-context";
+import { SavedProvider } from "@/context/saved-context";
 import { useTheme } from "@/hooks/use-theme";
+import { Ionicons } from "@expo/vector-icons";
 import { Stack } from "expo-router";
+import { Pressable } from "react-native";
+import { useRouter } from "expo-router";
 
 export default function RootLayout() {
   return (
     <AuthProvider>
-      <ProfileProvider>
-        <RootNavigator />
-      </ProfileProvider>
+      <SavedProvider>
+        <ProfileProvider>
+          <RootNavigator />
+        </ProfileProvider>
+      </SavedProvider>
     </AuthProvider>
   );
 }
@@ -17,6 +23,7 @@ export default function RootLayout() {
 function RootNavigator() {
   const { signedIn } = useAuth();
   const t = useTheme();
+  const router = useRouter()
 
   return (
     <Stack
@@ -47,8 +54,20 @@ function RootNavigator() {
             headerShown: true,
             title: "Edit Profile",
             presentation: "modal",
+            headerLeft: () => (
+              <Pressable
+                onPress={() => router.back()} 
+                hitSlop={15}
+            >
+                <Ionicons name="close" size={26} color={t.text} />
+              </Pressable>
+            )
           }}
         />
+        <Stack.Screen 
+          name="saved"
+          options={{headerShown: true, title: "Saved Benches"}}
+          />
       </Stack.Protected>
 
       <Stack.Protected guard={!signedIn}>

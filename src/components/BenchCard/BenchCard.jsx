@@ -19,6 +19,7 @@ import SectionHeading from "@/components/Profile/section-heading";
 import { useTheme } from "@/hooks/use-theme";
 import { getRealtimeShade } from "@/services/getRealtimeShade";
 import { useState } from "react";
+import { useSaved } from "@/context/saved-context";
 
 async function openUrl(url) {
   try {
@@ -29,7 +30,10 @@ async function openUrl(url) {
 }
 
 export default function BenchCard({ bench, time }) {
-  const t = useTheme();
+  
+  const t = useTheme()
+  const { isSaved, toggleSaved } = useSaved()
+  const saved = isSaved(bench.properties["@id"])
   const sunlightStatus = getSunlightStatus(bench.properties["@id"], time);
   const longitude = bench.geometry.coordinates[0];
   const latitude = bench.geometry.coordinates[1];
@@ -133,6 +137,11 @@ export default function BenchCard({ bench, time }) {
           label="Use Google Maps"
           icon="navigate-outline"
           onPress={openGoogle}
+        />
+        <MenuButton 
+          label={saved ? "Saved" : "Save this bench"}
+          icon={saved ? "star" : "star-outline"}
+          onPress={() => toggleSaved(bench)}
         />
       </View>
     </View>

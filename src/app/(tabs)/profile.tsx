@@ -31,7 +31,7 @@ export default function ProfileScreen() {
           <MenuButton
             label="Places Saved"
             icon="star"
-            onPress={() => console.log("Places Saved")}
+            onPress={() => router.push("/saved")}
             iconColor={t.star}
           />
           <MenuButton
