@@ -9,10 +9,10 @@ import { rememberBench } from "@/lib/bench-store";
 import { router } from "expo-router";
 
 const markerZIndex = {
-  bench: 1000,
-  cafe: 700,
-  toilets: 900,
-  drinking_water: 800,
+  bench: -1,
+  cafe: -4,
+  toilets: -2,
+  drinking_water: -3,
 };
 
 export default function MapMarker({ feature, time }) {

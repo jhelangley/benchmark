@@ -1,5 +1,5 @@
-import { View, StyleSheet, ScrollView, Button, FlatList, } from "react-native";
-import { useState } from "react";
+import { View, StyleSheet, ScrollView, Button, FlatList } from "react-native";
+import { useEffect, useState } from "react";
 
 import { SafeAreaView } from "react-native-safe-area-context"; // safe view area keeps the screen content below the status bar
 
@@ -22,8 +22,9 @@ import { searchLocation } from "@/services/geocoding";
 import { getAmenities } from "@/services/getAmenities";
 import type { Region } from "react-native-maps";
 import BenchCard from "@/components/BenchCard/BenchCard";
+import * as Location from "expo-location";
 
-type Location = {
+type Place = {
   name: string;
   address: string;
   latitude: number;
@@ -32,33 +33,34 @@ type Location = {
 
 export default function Index() {
   const [features, setFeatures] = useState(featuresData.features);
-  const [time, setTime] = useState(new Date("2026-12-11T13:00:00Z"));
-
+  const [time, setTime] = useState(new Date());
+  const [timeOverride, setTimeOverride] = useState(false);
+  const [userLocation, setUserLocation] =
+    useState<Location.LocationObject | null>(null);
   const t = useTheme();
   const [query, setQuery] = useState("");
-  const [locations, setLocations] = useState <Location[]> ([]);
-  const [destination, setDestination] = useState <Region | null > (null);
-  const [currentRegion, setCurrentRegion] = useState <Region | null > (null);
+  const [locations, setLocations] = useState<Place[]>([]);
+  const [destination, setDestination] = useState<Region | null>(null);
+  const [currentRegion, setCurrentRegion] = useState<Region | null>(null);
 
-  const router = useRouter()
-  const favSpots = mockSpots.slice(0,3)
+  const router = useRouter();
+  const favSpots = mockSpots.slice(0, 3);
 
   const testBench = features.find(
-    feature => feature.properties.amenity === "bench"
+    (feature) => feature.properties.amenity === "bench",
   );
 
   const searchArea = async (latitude: number, longitude: number) => {
     const amenities = await getAmenities(latitude, longitude);
     setFeatures(amenities);
-  }
+  };
 
   const handleSearch = async () => {
     const results = await searchLocation(query);
     setLocations(results);
 
     if (results.length > 0) {
-
-      const { latitude, longitude } = results[0]
+      const { latitude, longitude } = results[0];
 
       setDestination({
         latitude: results[0].latitude,
@@ -67,20 +69,49 @@ export default function Index() {
         longitudeDelta: 0.01,
       });
 
-      await searchArea(latitude, longitude)      
+      await searchArea(latitude, longitude);
     }
   };
 
   const handleSearchThisArea = async () => {
     if (!currentRegion) return;
     await searchArea(currentRegion.latitude, currentRegion.longitude);
-  }
-  
-  /*return (
-    <SafeAreaView style={{ flex: 1 }}>
-    <BenchCard bench={testBench} time={time}/>
-    </SafeAreaView>
-  )*/
+  };
+
+  const getUserLocation = async () => {
+    const { status } = await Location.requestForegroundPermissionsAsync();
+    if (status !== "granted") {
+      console.log("Permission to access location was denied");
+    }
+
+    let location = await Location.getCurrentPositionAsync({});
+    setUserLocation(location.coords);
+
+    const { latitude, longitude } = location.coords;
+
+    setDestination({
+      latitude,
+      longitude,
+      latitudeDelta: 0.01,
+      longitudeDelta: 0.01,
+    });
+
+    await searchArea(latitude, longitude);
+  };
+
+  useEffect(() => {
+    getUserLocation();
+  }, []);
+
+  useEffect(() => {
+    if (timeOverride !== true) {
+      const interval = setInterval(() => {
+        setTime(new Date());
+      }, 60000);
+
+      return () => clearInterval(interval);
+    }
+  });
 
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>
@@ -89,7 +120,7 @@ export default function Index() {
         keyboardShouldPersistTaps="handled"
         keyboardDismissMode="on-drag"
       >
-      <Screenheader title="Benchmark" />
+        <Screenheader title="Benchmark" />
         <View style={styles.box}>
           <Searchbar
             value={query}
@@ -103,10 +134,21 @@ export default function Index() {
               destination={destination}
               setCurrentRegion={setCurrentRegion}
             />
+            <Button onPress={handleSearchThisArea} title="Search this area" />
             <Button
-                    onPress={handleSearchThisArea}
-                    title="Search this area"
-                  />
+              onPress={() => {
+                setTime(new Date("2026-12-11T13:00:00Z"));
+                setTimeOverride(true);
+              }}
+              title="Set time to 1pm, 11/12/26"
+            />
+            <Button
+              onPress={() => {
+                setTimeOverride(false);
+                setTime(new Date());
+              }}
+              title="Set time to now"
+            />
           </View>
         </View>
         <SectionHeading title="Popular Spots Near You:" />
@@ -121,10 +163,14 @@ export default function Index() {
               name={item.name}
               distance={item.distanceMetres}
               image={item.image}
-              onPress={() => router.push({pathname: "/spot/[id]", params: {id: item.id}})}
+              onPress={() =>
+                router.push({ pathname: "/spot/[id]", params: { id: item.id } })
+              }
             />
           )}
-          ListFooterComponent={<SeeMoreCard onPress={() => router.push("/spots")}/>}
+          ListFooterComponent={
+            <SeeMoreCard onPress={() => router.push("/spots")} />
+          }
         />
       </ScrollView>
     </SafeAreaView>

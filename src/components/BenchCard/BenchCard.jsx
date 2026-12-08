@@ -17,6 +17,9 @@ import MapView, { Marker } from "react-native-maps";
 import MenuButton from "@/components/Profile/menu-button";
 import SectionHeading from "@/components/Profile/section-heading";
 import { useTheme } from "@/hooks/use-theme";
+import { getRealtimeShade } from "@/services/getRealtimeShade";
+import { useState } from "react";
+import { useSaved } from "@/context/saved-context";
 
 async function openUrl(url) {
   try {
@@ -27,10 +30,25 @@ async function openUrl(url) {
 }
 
 export default function BenchCard({ bench, time }) {
+  
   const t = useTheme()
+  const { isSaved, toggleSaved } = useSaved()
+  const saved = isSaved(bench.properties["@id"])
   const sunlightStatus = getSunlightStatus(bench.properties["@id"], time);
   const longitude = bench.geometry.coordinates[0];
   const latitude = bench.geometry.coordinates[1];
+
+  const [realtimeShade, setRealtimeShade] = useState("unknown");
+
+  const fetchRealtimeShade = async () => {
+    try {
+      const status = await getRealtimeShade(longitude, latitude);
+      setRealtimeShade(status);
+    } catch (error) {
+      console.error(error);
+      Alert.alert("Could not retrieve real-time shade status.");
+    }
+  };
 
   const openApple = () =>
     openUrl(`http://maps.apple.com/?daddr=${latitude},${longitude}&dirflg=w`);
@@ -65,21 +83,47 @@ export default function BenchCard({ bench, time }) {
       <Text style={[styles.text, { color: t.text}]}>Latitude: {latitude}</Text> */}
 
       <ShadePrediction benchId={bench.properties["@id"]} time={time} />
-      <Text style={[styles.text, { color: t.text}]}>
-        This bench is likely to be{" "}
-        <Text style={{ fontWeight: "bold" }}>
-          {sunlightStatus === "sunny" ? "in the sun" : "in the shade"}
-        </Text>{" "}
-        at this time of day.
-      </Text>
-      <Text style={[styles.text, { color: t.text}]}>
+      {sunlightStatus === "unknown" ? (
+        <Text style={[styles.text, { color: t.text }]}>
+          Shade data not available for this bench.
+        </Text>
+      ) : (
+        <Text style={[styles.text, { color: t.text }]}>
+          This bench is likely to be{" "}
+          <Text style={{ fontWeight: "bold" }}>
+            {sunlightStatus === "sunny" ? "in the sun" : "in the shade"}
+          </Text>{" "}
+          at this time of day.
+        </Text>
+      )}
+      {realtimeShade === "unknown" ? (
+        <Button
+          onPress={fetchRealtimeShade}
+          title="Get real-time shade status"
+        />
+      ) : (
+        <Text style={[styles.text, { color: t.text }]}>
+          {realtimeShade === "night" ? (
+            "It's currently night time at this bench."
+          ) : (
+            <Text>
+              This bench is currently{" "}
+              <Text style={{ fontWeight: "bold" }}>
+                {realtimeShade === "sunny" ? "in the sun" : "in the shade"}
+              </Text>
+              {"."}
+            </Text>
+          )}
+        </Text>
+      )}
+      <Text style={[styles.text, { color: t.text }]}>
         This bench{" "}
         <Text style={{ fontWeight: "bold" }}>
           {bench.properties.backrest === "yes" ? "does" : "does not"}
         </Text>{" "}
         have a backrest.
       </Text>
-      <Text style={[styles.text, { color: t.text}]}>Get directions:</Text>
+      <Text style={[styles.text, { color: t.text }]}>Get directions:</Text>
 
       <View style={styles.buttons}>
         {Platform.OS === "ios" && (
@@ -93,6 +137,11 @@ export default function BenchCard({ bench, time }) {
           label="Use Google Maps"
           icon="navigate-outline"
           onPress={openGoogle}
+        />
+        <MenuButton 
+          label={saved ? "Saved" : "Save this bench"}
+          icon={saved ? "star" : "star-outline"}
+          onPress={() => toggleSaved(bench)}
         />
       </View>
     </View>

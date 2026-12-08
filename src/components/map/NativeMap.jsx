@@ -44,6 +44,7 @@ export default function NativeMap({time, features, destination, setCurrentRegion
         showsTraffic={false}
         ref={mapRef}
         onRegionChangeComplete={(region) => setCurrentRegion(region)}
+        showsUserLocation={true}
       >
         {markers}
       </MapView>
