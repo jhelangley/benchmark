@@ -85,6 +85,11 @@ function RootNavigator() {
           name="saved"
           options={{headerShown: true, title: "Saved Benches"}}
           />
+        
+        <Stack.Screen 
+          name="focus"
+          options={{ headerShown:true, title: "Start Focus"}}
+          />
       </Stack.Protected>
 
       <Stack.Protected guard={!signedIn}>
