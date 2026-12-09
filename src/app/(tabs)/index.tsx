@@ -36,7 +36,7 @@ export default function Index() {
   const [time, setTime] = useState(new Date());
   const [timeOverride, setTimeOverride] = useState(false);
   const [userLocation, setUserLocation] =
-    useState<Location.LocationObject | null>(null);
+    useState<Location.LocationObjectCoords | null>(null);
   const t = useTheme();
   const [query, setQuery] = useState("");
   const [locations, setLocations] = useState<Place[]>([]);
