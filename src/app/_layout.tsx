@@ -8,23 +8,26 @@ import { Ionicons } from "@expo/vector-icons";
 import { Stack } from "expo-router";
 import { Pressable } from "react-native";
 import { useRouter } from "expo-router";
+import { SearchProvider } from "@/context/search-context";
 
 export default function RootLayout() {
   return (
-    <AuthProvider>
-      <SavedProvider>
-        <ProfileProvider>
-          <RootNavigator />
-        </ProfileProvider>
-      </SavedProvider>
-    </AuthProvider>
+    <SearchProvider>
+      <AuthProvider>
+        <SavedProvider>
+          <ProfileProvider>
+            <RootNavigator />
+          </ProfileProvider>
+        </SavedProvider>
+      </AuthProvider>
+    </SearchProvider>
   );
 }
 
 function RootNavigator() {
   const { signedIn } = useAuth();
   const t = useTheme();
-  const router = useRouter()
+  const router = useRouter();
 
   return (
     <Stack
@@ -56,19 +59,16 @@ function RootNavigator() {
             title: "Edit Profile",
             presentation: "modal",
             headerLeft: () => (
-              <Pressable
-                onPress={() => router.back()} 
-                hitSlop={15}
-            >
+              <Pressable onPress={() => router.back()} hitSlop={15}>
                 <Ionicons name="close" size={26} color={t.text} />
               </Pressable>
-            )
+            ),
           }}
         />
-        <Stack.Screen 
+        <Stack.Screen
           name="saved"
-          options={{headerShown: true, title: "Saved Benches"}}
-          />
+          options={{ headerShown: true, title: "Saved Benches" }}
+        />
       </Stack.Protected>
 
       <Stack.Protected guard={!signedIn}>
