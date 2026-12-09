@@ -6,7 +6,6 @@ const faqs = [
   { id: "how-delete", question: "How do I delete my account?" },
   { id: "how-redeem", question: "How do I redeem my coins?" },
   { id: "feedback", question: "I have feedback for Benchmark" },
-  { id: "delete-account", question: "I want to delete my account" },
 ];
 
 export default function FaqSection() {
