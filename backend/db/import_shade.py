@@ -2,7 +2,7 @@ import json
 from pathlib import Path 
 from connect_db import get_connection
 
-file_path = Path(__file__).parent.parent / "data" / "TEST_bench_shade.json"
+file_path = Path(__file__).parent.parent / "data" / "SHADE_DATA_WIDE.json"
 
 with open(file_path, 'r') as file:
     shade = json.load(file)

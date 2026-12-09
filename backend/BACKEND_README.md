@@ -38,26 +38,3 @@ http://127.0.0.1:8000/docs
 
 ### GET /places
 
-#### Example Request
-
-```http
-GET /places?latitude=51.4989916&longitude=-0.1354995&radius=500
-```
-
-latitude=float
-longitude=float
-radius=float
-
-Example:
-[
-    {
-        "id": "node/140681851",
-        "type": "cafe",
-        "name": "Starbucks",
-        "latitude": 51.4989916,
-        "longitude": -0.1354995,
-        "backrest": null,
-        "material": null,
-        "seats": null
-    }
-]

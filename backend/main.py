@@ -1,24 +1,20 @@
-from fastapi import FastAPI, HTTPException, Query
-import uvicorn
-from pydantic import BaseModel
-from fastapi.middleware.cors import CORSMiddleware
-from backend.db.connect_db import get_connection
+from fastapi import FastAPI
+from pydantic import BaseModel, Field
 
-
-from backend.models.process_local import fetch_places as fetch_local
-from backend.models.overpass_dynamic import fetch_places as fetch_dynamic
 from backend.models.registration import register
 from backend.models.login import login
 from backend.models.favorites import add_favorite, remove_favorite, get_favorites
 from backend.models.meditation import add_meditation, get_meditation_stats
+from backend.models.search import save_search
 
 
-# from backend.chatbot.ai_rag_chatbot import router as chat_router
+
+from backend.chatbot.ai_rag_chatbot import router as chat_router
 
 app = FastAPI()
 
 
-# app.include_router(chat_router)
+app.include_router(chat_router)
 
 
 class UserRegister(BaseModel):
@@ -37,10 +33,11 @@ def login_user(user: UserRegister):
 class Favorite(BaseModel):
     account_id: int
     bench_id: str
+    bench_name: str | None = Field(default=None, max_length=100)
 
 @app.post("/favorites/add")
 def favorite_add(favorite: Favorite):
-    return add_favorite(favorite.account_id, favorite.bench_id)
+    return add_favorite(favorite.account_id, favorite.bench_id, favorite.bench_name)
 
 @app.get("/favorites")
 def favorites_get(account_id: int):
@@ -58,36 +55,31 @@ class Meditation(BaseModel):
 
 @app.post("/meditation/add")
 def meditation_add(meditation: Meditation):
-    from backend.models.meditation import add_meditation
     return add_meditation(meditation.account_id, meditation.bench_id, meditation.time_spent)
 
 @app.get("/meditation/stats")
 def meditation_stats(account_id: int):
     return get_meditation_stats(account_id)
 
+class SearchRequest(BaseModel):
+    account_id: int = Field(gt=0)
+    latitude: float = Field(ge=-90, le=90)
+    longitude: float = Field(ge=-180, le=180)
+    radius: int = Field(default=1000, gt=0)
 
 
-MODE = "local"  # Change to "dynamic" for dynamic mode
+@app.post("/search")
+def process_search(data: SearchRequest):
 
-@app.get('/places')
+    search = save_search(
+        data.account_id,
+        data.latitude,
+        data.longitude,
+        data.radius
+    )
 
-def get_places(
-    latitude: float,
-    longitude: float,
-    radius: float
+    return {
+        "message": "Search saved successfully",
+        "search_id": search["search_id"]
+    }
 
-):
-
-    if MODE == 'local':
-        data = fetch_local(
-            latitude,
-            longitude,
-            radius
-        )
-    elif MODE == 'dynamic':
-        data = fetch_dynamic(
-            latitude,
-            longitude,
-            radius
-        )
-    return data
