@@ -18,7 +18,8 @@ export default function MenuButton({label, onLongPress, onPress, icon, iconColor
     const t = useTheme()
     return(
         <Pressable
-            onLongPress={onLongPress ? () => {Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium)
+            onLongPress={onLongPress ? () => {
+              Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium)
                 onLongPress()
               } : undefined
             }
