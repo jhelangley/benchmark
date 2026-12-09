@@ -17,13 +17,14 @@ import { useRouter } from "expo-router";
 import Searchbar from "@/components/Home/search-bar";
 import NativeMap from "@/components/map/NativeMap";
 
-
 import { searchLocation } from "@/services/geocoding";
 import { getAmenities } from "@/services/getAmenities";
 import type { Region } from "react-native-maps";
 
 import * as Location from "expo-location";
 import { useSearch } from "@/context/search-context";
+
+import Map from "@/components/map/Map";
 
 type Place = {
   name: string;
@@ -39,7 +40,7 @@ export default function Index() {
     setNearbyFeatures,
     time,
     setTime,
-    setUserLocation,
+    userLocation, setUserLocation,
     setSearchLocation,
   } = useSearch();
 
@@ -146,11 +147,12 @@ export default function Index() {
             onSubmit={handleSearch}
           />
           <View style={styles.mapContainer}>
-            <NativeMap
+            <Map
               features={features}
               time={time}
               destination={destination}
               setCurrentRegion={setCurrentRegion}
+              userLocation={userLocation}
             />
             <Button onPress={handleSearchThisArea} title="Search this area" />
             <Button
