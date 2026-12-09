@@ -59,7 +59,7 @@ export default function SpotDetail() {
         </View>
         <View style={styles.amenities}>
             <Text style={[styles.amenitiesTitle, { color: t.text }]}>Location:</Text>
-                <Text>{spot.name}</Text>
+                <Text style={{ color: t.text }}>{spot.name}</Text>
             <Text style={[styles.amenitiesTitle, { color: t.text }]}>Amenities:</Text>
           {spot.amenities.length === 0 ? (
             <Text style={{ color: t.mutedText }}>None listed</Text>

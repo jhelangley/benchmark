@@ -1,9 +1,10 @@
-// Stack is the foundation for navigating between different screens in an app.
 import { AuthProvider, useAuth } from "@/context/auth-context";
 import { ProfileProvider } from "@/context/profile-context";
 import { SavedProvider } from "@/context/saved-context";
 import { useTheme } from "@/hooks/use-theme";
 import { Ionicons } from "@expo/vector-icons";
+
+// Stack is the foundation for navigating between different screens in an app.
 import { Stack } from "expo-router";
 import { Pressable } from "react-native";
 import { useRouter } from "expo-router";
@@ -65,8 +66,29 @@ function RootNavigator() {
           }}
         />
         <Stack.Screen 
+          name="rename-bench"
+          options={{
+            headerShown: true,
+            title: "Edit Bench",
+            presentation: "modal",
+            headerLeft: () => (
+              <Pressable
+                onPress={() => router.back()}
+                hitSlop={15}
+                >
+                  <Ionicons name="close" size={26} color={t.text} />
+              </Pressable>
+            )
+          }}
+          />
+        <Stack.Screen 
           name="saved"
           options={{headerShown: true, title: "Saved Benches"}}
+          />
+        
+        <Stack.Screen 
+          name="focus"
+          options={{ headerShown:true, title: "Start Focus"}}
           />
       </Stack.Protected>
 
