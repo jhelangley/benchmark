@@ -20,6 +20,7 @@ import { useTheme } from "@/hooks/use-theme";
 import { getRealtimeShade } from "@/services/getRealtimeShade";
 import { useState } from "react";
 import { useSaved } from "@/context/saved-context";
+import { router, useRouter } from "expo-router";
 
 async function openUrl(url) {
   try {
@@ -32,6 +33,7 @@ async function openUrl(url) {
 export default function BenchCard({ bench, time }) {
   
   const t = useTheme()
+  const router = useRouter()
   const { isSaved, toggleSaved } = useSaved()
   const saved = isSaved(bench.properties["@id"])
   const sunlightStatus = getSunlightStatus(bench.properties["@id"], time);
@@ -143,6 +145,11 @@ export default function BenchCard({ bench, time }) {
           icon={saved ? "star" : "star-outline"}
           onPress={() => toggleSaved(bench)}
         />
+        <MenuButton 
+          label="Focus"
+          icon="timer-outline"
+          onPress={() => router.push("/focus")}
+          />
       </View>
     </View>
   );
