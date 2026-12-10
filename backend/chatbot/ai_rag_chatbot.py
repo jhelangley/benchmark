@@ -145,6 +145,10 @@ def create_prompt(question, context):
     If the requested information is unavailable, explain this
     clearly to the user.
 
+    You do not have access to previous messages or conversation history.
+    Treat each question as an independent request. Do NOT end responses with follow-up questions, 
+    offers of further assistance or invitations to continue the conversation.
+
     Context:
     {context}
 
