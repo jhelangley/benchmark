@@ -12,15 +12,15 @@ import { SearchProvider } from "@/context/search-context";
 
 export default function RootLayout() {
   return (
-    <SearchProvider>
-      <AuthProvider>
+    <AuthProvider>
+      <SearchProvider>
         <SavedProvider>
           <ProfileProvider>
             <RootNavigator />
           </ProfileProvider>
         </SavedProvider>
-      </AuthProvider>
-    </SearchProvider>
+      </SearchProvider>
+    </AuthProvider>
   );
 }
 
