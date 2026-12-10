@@ -13,12 +13,12 @@ from backend.models.favorites import add_favorite, remove_favorite, get_favorite
 from backend.models.meditation import add_meditation, get_meditation_stats
 
 
-# from backend.chatbot.ai_rag_chatbot import router as chat_router
+from backend.chatbot.ai_rag_chatbot import router as chat_router
 
 app = FastAPI()
 
 
-# app.include_router(chat_router)
+app.include_router(chat_router)
 
 
 class UserRegister(BaseModel):
