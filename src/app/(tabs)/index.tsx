@@ -17,12 +17,13 @@ import { useRouter } from "expo-router";
 import Searchbar from "@/components/Home/search-bar";
 import NativeMap from "@/components/map/NativeMap";
 
-import featuresData from "../../../data/TEST_amenity_locations.json";
+
 import { searchLocation } from "@/services/geocoding";
 import { getAmenities } from "@/services/getAmenities";
 import type { Region } from "react-native-maps";
-import BenchCard from "@/components/BenchCard/BenchCard";
+
 import * as Location from "expo-location";
+import { useSearch } from "@/context/search-context";
 
 type Place = {
   name: string;
@@ -32,11 +33,17 @@ type Place = {
 };
 
 export default function Index() {
-  const [features, setFeatures] = useState(featuresData.features);
-  const [time, setTime] = useState(new Date());
+  const {
+    features,
+    setFeatures,
+    setNearbyFeatures,
+    time,
+    setTime,
+    setUserLocation,
+    setSearchLocation,
+  } = useSearch();
+
   const [timeOverride, setTimeOverride] = useState(false);
-  const [userLocation, setUserLocation] =
-    useState<Location.LocationObject | null>(null);
   const t = useTheme();
   const [query, setQuery] = useState("");
   const [locations, setLocations] = useState<Place[]>([]);
@@ -50,13 +57,21 @@ export default function Index() {
     (feature) => feature.properties.amenity === "bench",
   );
 
-const searchArea = async (latitude: number, longitude: number) => {
-  const amenities = await getAmenities(latitude, longitude);
+  const searchArea = async (
+    latitude: number,
+    longitude: number,
+    isNearbySearch = false,
+  ) => {
+    const amenities = await getAmenities(latitude, longitude);
+    if (!amenities) return;
 
-  if (Array.isArray(amenities)) {
     setFeatures(amenities);
-  }
-};
+    setSearchLocation({ latitude, longitude });
+
+    if (isNearbySearch) {
+      setNearbyFeatures(amenities);
+    }
+  };
 
   const handleSearch = async () => {
     const results = await searchLocation(query);
@@ -88,10 +103,10 @@ const searchArea = async (latitude: number, longitude: number) => {
       return;
     }
 
+<<<<<<< HEAD
     const location = await Location.getCurrentPositionAsync({});
-    setUserLocation(location.coords);
-
     const { latitude, longitude } = location.coords;
+    setUserLocation({ latitude, longitude });
 
     setDestination({
       latitude,
@@ -100,7 +115,7 @@ const searchArea = async (latitude: number, longitude: number) => {
       longitudeDelta: 0.01,
     });
 
-    await searchArea(latitude, longitude);
+    await searchArea(latitude, longitude, true);
   };
 
   useEffect(() => {
@@ -115,7 +130,7 @@ const searchArea = async (latitude: number, longitude: number) => {
 
       return () => clearInterval(interval);
     }
-  });
+  }, [timeOverride, setTime]);
 
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: t.background }]}>

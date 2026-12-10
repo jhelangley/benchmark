@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useRef, useState, useEffect } from "react";
 import { FlatList, KeyboardAvoidingView, Platform, Text, View, StyleSheet } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useTheme } from "@/hooks/use-theme";
@@ -6,6 +6,8 @@ import ScreenHeader from "@/components/screen-header";
 import ChatBubble from "@/components/Chat/chat-bubble";
 import ChatInput from "@/components/Chat/chat-input";
 import { sendChatMessage } from "@/lib/chat-api";
+import { useSearch } from "@/context/search-context";
+import { prepareChatData } from '@/services/chatDataPrep';
 
 type Message = { id: string; from: "bot" | "user"; text: string };
 
@@ -18,8 +20,17 @@ const greeting: Message[] = [
   },
 ];
 
+
+
 export default function ChatScreen() {
   const t = useTheme();
+
+  const {
+    nearbyFeatures,
+    userLocation,
+    time
+} = useSearch();
+
 
   /* The three pieces of state are set for the intial bot message at the start of every new chat,
   the current messeage in the reply, and the whether the message is currently being sent */
@@ -44,7 +55,18 @@ export default function ChatScreen() {
     try {
       /* sendChatMessage returns the bots reponse with a 800ms delay hence the await.
       The users message is added as part of the bots repsonse (for now) */
-      const { reply } = await sendChatMessage(text); 
+      const chatData = prepareChatData(
+        nearbyFeatures,
+        time,
+        userLocation
+    );
+    
+    const { reply } = await sendChatMessage(text, {
+        features: chatData,
+        userLocation,
+        time: time.toISOString()
+    });
+    
       setMessages((prev) => [...prev, { id: `b${Date.now()}`, from: "bot", text: reply }]);
     } catch {
       setMessages((prev) => [
