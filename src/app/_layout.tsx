@@ -33,7 +33,7 @@ function RootNavigator() {
     <Stack
       screenOptions={{
         headerShown: false,
-        headerBackTitle: "Back",
+        headerBackButtonDisplayMode: "minimal",
         headerTintColor: t.text,
         headerTitleStyle: { color: t.text },
       }}
