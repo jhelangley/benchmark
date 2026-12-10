@@ -1,5 +1,4 @@
 export type ChatReply = { reply: string };
-import { Share } from "react-native";
 
 export type ChatContext = {
   features: any[];
@@ -10,36 +9,30 @@ export type ChatContext = {
   time: string;
 };
 
-// Replace the body of this function when the Python service is running.
+const CHAT_API_URL = process.env.EXPO_PUBLIC_CHAT_API_URL;
+
 export async function sendChatMessage(
   message: string,
   context: ChatContext,
 ): Promise<ChatReply> {
+
   const body = {
     question: message,
     ...context,
   };
 
-  await Share.share({
-    message: JSON.stringify(body, null, 2),
+  const res = await fetch(`${CHAT_API_URL}/chat`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
   });
 
-  console.log("Chat question:", body.question);
-  console.log("Features sent:", body.features.length);
-  console.log("Location sent:", body.userLocation);
-  console.log("Time sent:", body.time);
+  if (!res.ok) {
+    console.log("Backend status:", res.status);
+    throw new Error("Chat service unavailable");
+  }
 
-  await new Promise((resolve) => setTimeout(resolve, 2000)); // fake thinking time
-  return {
-    reply: `You asked: "${message}". I received ${body.features.length} nearby amenities.`,
-  };
+  const data = await res.json();
 
-  // Real version:
-  // const res = await fetch(`${CHAT_API_URL}/chat`, {
-  //   method: "POST",
-  //   headers: { "Content-Type": "application/json" },
-  //   body: JSON.stringify({ message }),
-  // });
-  // if (!res.ok) throw new Error("Chat service unavailable");
-  // return (await res.json()) as ChatReply;
+  return { reply: data.answer };
 }

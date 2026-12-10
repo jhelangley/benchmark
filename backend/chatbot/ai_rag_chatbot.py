@@ -154,7 +154,7 @@ def create_prompt(question, context):
 
     return prompt
 
-def ask(question):
+def ask(question, features, userLocation, time):
     # Retrieval
     #question_emb = model.encode([question])
     retrieved_context = json.dumps({
@@ -175,6 +175,9 @@ def ask(question):
             "content": prompt
         }]
     )
+
+    print("Input tokens:", response.usage.prompt_tokens)
+    print("Output tokens:", response.usage.completion_tokens)
 
     answer = response.choices[0].message.content
 
