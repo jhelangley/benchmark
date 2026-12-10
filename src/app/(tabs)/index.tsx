@@ -103,7 +103,7 @@ export default function Index() {
       return;
     }
 
-    let location = await Location.getCurrentPositionAsync({});
+    const location = await Location.getCurrentPositionAsync({});
     const { latitude, longitude } = location.coords;
     setUserLocation({ latitude, longitude });
 
